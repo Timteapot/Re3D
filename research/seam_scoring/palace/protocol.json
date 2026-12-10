@@ -1,0 +1,547 @@
+{
+  "schema": "re3d-palace-heldout-score-v1",
+  "raster_hw": [
+    800,
+    800
+  ],
+  "frame": "integer top-left pixel centers, model camera-to-world poses",
+  "alignment": {
+    "method": "all_correspondences_proper_Umeyama_Sim3",
+    "equation": "C_reference = scale * R @ C_estimated + translation",
+    "scale": 0.70308172458056,
+    "rotation": [
+      [
+        0.9867697309884367,
+        -0.15966949453909185,
+        0.02812739800690322
+      ],
+      [
+        -0.12027086849642528,
+        -0.604571408557886,
+        0.7874187768560309
+      ],
+      [
+        -0.10872173745909058,
+        -0.7803839212003049,
+        -0.6157763549665676
+      ]
+    ],
+    "determinant": 0.9999999999999987,
+    "translation": [
+      -0.1604532109810653,
+      -0.18411263679879436,
+      1.6777866377888042
+    ],
+    "reference_median_camera_radius": 3.0
+  },
+  "alignment_fit_views": 187,
+  "anchor_rotation_error_p95_degrees": 0.11065676942601121,
+  "absent_from_original_200": true,
+  "views": [
+    {
+      "name": "2_test_0018.png",
+      "source": {
+        "root": "data",
+        "path": "dataset-research/20261027-nsvf-palace/samples/2_test_0018.png",
+        "bytes": 481298,
+        "sha256": "61934df63bcdaf3dcbf6c2dabcf580067d588df7bc2b0f5098642b5cb2d8a39d"
+      },
+      "official_pose": {
+        "root": "data",
+        "path": "dataset-research/20261027-nsvf-palace/metadata/pose/2_test_0018.txt",
+        "bytes": 200,
+        "sha256": "9bdfceff2e329bb389b8efed7f1f992fe13ca9631cf09ee3a33dc2b08189cc83"
+      },
+      "pose_model_c2w": [
+        [
+          -0.20089324138331532,
+          -0.029539012683226402,
+          0.9791676834415057,
+          -3.724892875698744
+        ],
+        [
+          0.6239157059197502,
+          0.7667376324004804,
+          0.15113766892328528,
+          1.0226069190036118
+        ],
+        [
+          -0.7552291688442411,
+          0.6412806326333313,
+          -0.1356025543130739,
+          2.2606707574339255
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "k_pixel_center": [
+        [
+          875.0,
+          0.0,
+          399.5
+        ],
+        [
+          0.0,
+          875.0,
+          399.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nearest_texture_view": "0_train_0080.png",
+      "nearest_texture_view_angle_deg": 3.9679492855163945,
+      "source_rois": {
+        "window lattice": [
+          397,
+          388,
+          416,
+          415
+        ],
+        "roof tile ribs": [
+          367,
+          468,
+          410,
+          478
+        ],
+        "tile_normal": [
+          0.85,
+          -0.53
+        ]
+      }
+    },
+    {
+      "name": "2_test_0054.png",
+      "source": {
+        "root": "data",
+        "path": "dataset-research/20261027-nsvf-palace/samples/2_test_0054.png",
+        "bytes": 537003,
+        "sha256": "2d27caa0b09c93d0907a55b0216bd9af83862e88c7ace21faaa5dd55173d5a1e"
+      },
+      "official_pose": {
+        "root": "data",
+        "path": "dataset-research/20261027-nsvf-palace/metadata/pose/2_test_0054.txt",
+        "bytes": 197,
+        "sha256": "8295b4bbf2c81bedbb688d2de746f2125c3bc86727be39b7d07c5fee33417f84"
+      },
+      "pose_model_c2w": [
+        [
+          -0.9024571369924991,
+          0.2706223878882783,
+          -0.33516360044752325,
+          1.8832668406552313
+        ],
+        [
+          -0.18226255113270393,
+          0.465097856665917,
+          0.8662934526933507,
+          -2.0289124599815156
+        ],
+        [
+          0.39032227498043104,
+          0.8428804819773766,
+          -0.37040655333792943,
+          3.2625615100023104
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "k_pixel_center": [
+        [
+          875.0,
+          0.0,
+          399.5
+        ],
+        [
+          0.0,
+          875.0,
+          399.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nearest_texture_view": "1_val_0054.png",
+      "nearest_texture_view_angle_deg": 7.475654034509458,
+      "source_rois": {
+        "window lattice": [
+          437,
+          419,
+          461,
+          443
+        ],
+        "roof tile ribs": [
+          445,
+          486,
+          474,
+          498
+        ],
+        "tile_normal": [
+          0.7,
+          -0.72
+        ]
+      }
+    },
+    {
+      "name": "2_test_0072.png",
+      "source": {
+        "root": "data",
+        "path": "dataset-research/20261027-nsvf-palace/samples/2_test_0072.png",
+        "bytes": 518148,
+        "sha256": "e487f1d91444e04a6b78a0fd3ce53d036c77815c2d89a12b5caa7a21dd6d755a"
+      },
+      "official_pose": {
+        "root": "data",
+        "path": "dataset-research/20261027-nsvf-palace/metadata/pose/2_test_0072.txt",
+        "bytes": 197,
+        "sha256": "7351319d777a9b7f0d58d626c901fb48f0748520251bf75ec4d4cafb71a56f4a"
+      },
+      "pose_model_c2w": [
+        [
+          -0.23445871726763773,
+          0.6094199527184374,
+          -0.7573879000392544,
+          3.684866763653887
+        ],
+        [
+          -0.5818419866078464,
+          0.5361720893197915,
+          0.6115385460089034,
+          -0.941891582169116
+        ],
+        [
+          0.7787740445838242,
+          0.5840606234485484,
+          0.2288758956715283,
+          0.7054657104420685
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "k_pixel_center": [
+        [
+          875.0,
+          0.0,
+          399.5
+        ],
+        [
+          0.0,
+          875.0,
+          399.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nearest_texture_view": "1_val_0044.png",
+      "nearest_texture_view_angle_deg": 5.116390353596323,
+      "source_rois": {
+        "window lattice": [
+          389,
+          450,
+          403,
+          473
+        ],
+        "roof tile ribs": [
+          413,
+          514,
+          467,
+          528
+        ],
+        "tile_normal": [
+          0.99,
+          0.13
+        ]
+      }
+    }
+  ],
+  "branches": {
+    "B-v2": {
+      "mesh_counts": {
+        "vertices": 225679,
+        "faces": 451028
+      },
+      "variants": {
+        "all_off": [
+          {
+            "root": "data",
+            "path": "_experiments/palace-sfm187-exclude13-20261027-v1/work/branches/b_openmvs/scene_textured_final.mtl",
+            "bytes": 166,
+            "sha256": "7469fe552b2599c554f69d47477dd33cfafa0c7e3b2453ea54950cb9bd382635"
+          },
+          {
+            "root": "data",
+            "path": "_experiments/palace-sfm187-exclude13-20261027-v1/work/branches/b_openmvs/scene_textured_final.obj",
+            "bytes": 56452809,
+            "sha256": "15c69719e706953ce732ec1fc22c4a07f2e722d0503cb3dae05b829b6ed7ea03"
+          },
+          {
+            "root": "data",
+            "path": "_experiments/palace-sfm187-exclude13-20261027-v1/work/branches/b_openmvs/scene_textured_final_material_00_map_Kd.jpg",
+            "bytes": 1718322,
+            "sha256": "eacf3c5339188d76270fc73af9863c053d4c7ddd34d678065ba02a8982f91365"
+          }
+        ],
+        "local_only": [
+          {
+            "root": "outputs",
+            "path": "palace187-bv2-local-seam-20261118-v1/branches/b_openmvs/scene_textured_final.mtl",
+            "bytes": 166,
+            "sha256": "7469fe552b2599c554f69d47477dd33cfafa0c7e3b2453ea54950cb9bd382635"
+          },
+          {
+            "root": "outputs",
+            "path": "palace187-bv2-local-seam-20261118-v1/branches/b_openmvs/scene_textured_final.obj",
+            "bytes": 56452809,
+            "sha256": "71cca05e3a480ad9636e73f6f515961102c4c2eb6fe1893c0bfa952c0c93df2f"
+          },
+          {
+            "root": "outputs",
+            "path": "palace187-bv2-local-seam-20261118-v1/branches/b_openmvs/scene_textured_final_material_00_map_Kd.jpg",
+            "bytes": 1731510,
+            "sha256": "d21d5790af2c33cf6e461ca436b558d3f9772639b9ddc7a5a6fcae06d6977bca"
+          }
+        ]
+      }
+    },
+    "C": {
+      "mesh_counts": {
+        "vertices": 242825,
+        "faces": 484739
+      },
+      "variants": {
+        "local_only": [
+          {
+            "root": "outputs",
+            "path": "palace187-c-heldout-seam-20261118-v1/models/local_only/scene_textured_final.mtl",
+            "bytes": 166,
+            "sha256": "7469fe552b2599c554f69d47477dd33cfafa0c7e3b2453ea54950cb9bd382635"
+          },
+          {
+            "root": "outputs",
+            "path": "palace187-c-heldout-seam-20261118-v1/models/local_only/scene_textured_final.obj",
+            "bytes": 60825832,
+            "sha256": "10328d34c02e12e7e746498e6f46263828b1a79e88597e88842ba5a24a2e35e0"
+          },
+          {
+            "root": "outputs",
+            "path": "palace187-c-heldout-seam-20261118-v1/models/local_only/scene_textured_final_material_00_map_Kd.jpg",
+            "bytes": 2059239,
+            "sha256": "9b99c27ebc5d52d289d2c9d56bf3d89ec5c7b303156f3e665a0f931e15098d4d"
+          }
+        ],
+        "global_local": [
+          {
+            "root": "outputs",
+            "path": "palace187-c-heldout-seam-20261118-v1/models/global_local/scene_textured_final.mtl",
+            "bytes": 166,
+            "sha256": "7469fe552b2599c554f69d47477dd33cfafa0c7e3b2453ea54950cb9bd382635"
+          },
+          {
+            "root": "outputs",
+            "path": "palace187-c-heldout-seam-20261118-v1/models/global_local/scene_textured_final.obj",
+            "bytes": 60825832,
+            "sha256": "73a4411511e97ca6a23c44262a1888b92b6c96784331f693324e0a16139556aa"
+          },
+          {
+            "root": "outputs",
+            "path": "palace187-c-heldout-seam-20261118-v1/models/global_local/scene_textured_final_material_00_map_Kd.jpg",
+            "bytes": 2061868,
+            "sha256": "f179096746b188a90b83426ae4ff2293d0d85eee356ea5ff929a1d22828428c9"
+          }
+        ]
+      }
+    }
+  },
+  "policy": {
+    "all_off": {
+      "global": 0,
+      "local": 0
+    },
+    "local_only": {
+      "global": 0,
+      "local": 1
+    },
+    "global_local": {
+      "global": 1,
+      "local": 1
+    }
+  },
+  "image_sampling": "800x800, common camera and first surface hit, source alpha >=128 and common texture, 5x5 erosion",
+  "seam_sampling": "matched smooth manifold edges, same 3D locations in both UV maps, mean/P90/P95",
+  "detail_sampling": "fixed boxes, full area and top quartile of photo gradient; tile gradient normal to ribs",
+  "historical_seam_percentiles": {
+    "B-v2": [
+      90,
+      95
+    ],
+    "C": [
+      90
+    ]
+  },
+  "provenance": {
+    "release": "OpenMVS x64 v2.4.0 (33d9484)",
+    "texturemesh_exe": {
+      "root": "core",
+      "path": "vendor/openmvs-2.4.0-33d9484-windows/vc18/x64/Release/TextureMesh.exe",
+      "bytes": 126464,
+      "sha256": "bb04f1d062d401df7783e5a70bc85413812cc325627b7c8cf4e035e12f920f73"
+    },
+    "tool_release_file_count": 86,
+    "camera": {
+      "root": "data",
+      "path": "_experiments/palace-sfm187-exclude13-20261027-v1/work/shared/cameras_refined.npz",
+      "bytes": 19047,
+      "sha256": "0dfbacb1ad6882bcecd757dfa4de46fa51f257b7f8a9e6e42e4d084f2062cbcd"
+    },
+    "intrinsics": {
+      "root": "data",
+      "path": "dataset-research/20261027-nsvf-palace/metadata/intrinsics.txt",
+      "bytes": 59,
+      "sha256": "b586ff088677ded2f0f89fbbdbc76ce2ca6ec3f7cb0b5b01e368b815124fa3e6"
+    },
+    "fixed_input_views": 187,
+    "fixed_input_masks": 187,
+    "source_manifest_checks": "All 374 B/C archived image and mask names, sizes and SHA-256 agree.",
+    "historical_files": [
+      {
+        "root": "outputs",
+        "path": "palace187-bv2-local-vs-off-heldout-20261119-v1/protocol.json",
+        "bytes": 15420,
+        "sha256": "4a9f0e132913de5909b4b6306b2719e10a7a2c0e7576974aed44433ae070ec54"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-bv2-local-vs-off-heldout-20261119-v1/comparison.json",
+        "bytes": 28318,
+        "sha256": "931fae88c90b82a254de392322f0f9aad07a65a8c70518ba9d3c5f07dab7e878"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-c-heldout-seam-20261118-v1/protocol.json",
+        "bytes": 209540,
+        "sha256": "7f4665c2833b630ea461682d2c3ef974e20cd56daa18f7fe6aaffebf83d89bef"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-c-heldout-seam-20261118-v1/comparison.json",
+        "bytes": 33133,
+        "sha256": "fc8c7c23b8273a435597d8842b1b17493a4611276962151f644d2df3c58a7978"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-bv2-heldout-seam-20261118-v1/protocol.json",
+        "bytes": 12773,
+        "sha256": "04d3be679ab7a3de1462b6cb2ab2df673a5fe2840ad82463394c86d83cb02674"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-bv2-heldout-seam-20261118-v1/comparison.json",
+        "bytes": 23737,
+        "sha256": "5a21e582a64a366f7de48238c0b5ce6d5668677e6699ad13d714ac4f14a0c522"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-bv2-global-local-seam-20261118-v1/comparison.json",
+        "bytes": 27879,
+        "sha256": "634cb8cf9d4270d30debd1776991c9ad85baec1dbef268a96116b22e7131a060"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-bv2-local-seam-20261118-v1/protocol.json",
+        "bytes": 129581,
+        "sha256": "b480095c241ef28dbec6d18e9a788fd0b753d1cbdad29428a99f14baf0c21b75"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-bv2-local-vs-off-heldout-20261119-v1/compare.py",
+        "bytes": 10149,
+        "sha256": "029aa02f54f6ae05a125625550d8c7faf5d5a0137cffa17cceb7162e32d85451"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-c-heldout-seam-20261118-v1/compare.py",
+        "bytes": 11095,
+        "sha256": "f1775d3cd76cab8d5b98dfbd47e114a47b7553652efd49682058d8cece79d0c0"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-bv2-heldout-seam-20261118-v1/compare.py",
+        "bytes": 16959,
+        "sha256": "2568f9aefe1275e37f5652fadfcecca5dbcc8856763c59494aee70b50fca4667"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-bv2-global-local-seam-20261118-v1/compare.py",
+        "bytes": 12332,
+        "sha256": "3cdbd1be7d46a1c3e9f36cab74de62d740fd04ed99b4f08e9c9efa112309afc1"
+      },
+      {
+        "root": "outputs",
+        "path": "palace187-bv2-local-seam-20261118-v1/evaluate.py",
+        "bytes": 12751,
+        "sha256": "7f0b9f322a17a57437eb180f0b8d2b23666924ca22bfc1fe43ad9bd4432b737e"
+      },
+      {
+        "root": "core",
+        "path": "scripts/compare_a4_da3_49.py",
+        "bytes": 35684,
+        "sha256": "a9fb2c402dbf1ff9441c3868a03c9aec522a3ab02f929762dfc081321c83a8f1"
+      },
+      {
+        "root": "core",
+        "path": "scripts/extract_scan9_native_texture_cameras.py",
+        "bytes": 15626,
+        "sha256": "4ab1e89325993469f1d653d37b0423eb1af23c18df85888f5b69534efa907167"
+      }
+    ],
+    "logs": {
+      "B-v2": {
+        "all_off": {
+          "root": "data",
+          "path": "_experiments/palace-sfm187-exclude13-20261027-v1/work/branches/b_openmvs/TextureMesh-261027204034009619.log",
+          "bytes": 2123,
+          "sha256": "d1d08cb0c806b01153354443a2dec4f81713be9848d0ab47b1c3e8529a92582d"
+        },
+        "local_only": {
+          "root": "outputs",
+          "path": "palace187-bv2-local-seam-20261118-v1/branches/b_openmvs/TextureMesh-2611180122210080D1.log",
+          "bytes": 2108,
+          "sha256": "6967b39763a78a59a216b1b6a607386ebf0ebab2eaf63cf8ff6d49c54dab2164"
+        }
+      },
+      "C": {
+        "local_only": {
+          "root": "outputs",
+          "path": "palace187-c-heldout-seam-20261118-v1/branches/c_openmvs/TextureMesh-261118023303000711.log",
+          "bytes": 2198,
+          "sha256": "a995009362d9389fb5be3f8a1c72be9e459c23a2f0017ffa1e6975ecc10856d3"
+        },
+        "global_local": {
+          "root": "outputs",
+          "path": "palace187-c-heldout-seam-20261118-v1/branches/c_openmvs/TextureMesh-261118023902002705.log",
+          "bytes": 2202,
+          "sha256": "c7ab2589eb0230d7c00a41ea1cac00d2254df1f9727793895d8de0e041fb4921"
+        }
+      }
+    }
+  }
+}

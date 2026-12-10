@@ -1,0 +1,186 @@
+{
+  "schema": "lighthouse-seam-score-v1",
+  "route": "Lighthouse 300 C",
+  "asset_roles": {
+    "baseline-dir": "Archived 300-view native C mesh and texture, all off",
+    "candidate-dir": "Retained native C mesh and texture, local only",
+    "photos-dir": "Original JPEG holdout images"
+  },
+  "inputs": {
+    "geometry": {
+      "file": "scene_mesh.ply",
+      "bytes": 43010277,
+      "sha256": "cbac133e46231d09f0a4b27bef1bb54b8236f8a713b62e0711869289795d2206"
+    },
+    "models": {
+      "all_off": [
+        {
+          "file": "scene_textured_final.obj",
+          "bytes": 292256681,
+          "sha256": "44185bf558434ca09d50ef6c3af1a21cd639b8bb6daf0e9d72f2a4c53f45a2dc"
+        },
+        {
+          "file": "scene_textured_final.mtl",
+          "bytes": 166,
+          "sha256": "7469fe552b2599c554f69d47477dd33cfafa0c7e3b2453ea54950cb9bd382635"
+        },
+        {
+          "file": "scene_textured_final_material_00_map_Kd.jpg",
+          "bytes": 13958459,
+          "sha256": "13c4b506672c4fa01195e973d68a6e3906203b838132a8afac42645ac8706aae"
+        }
+      ],
+      "local_only": [
+        {
+          "file": "scene_textured_final.obj",
+          "bytes": 292256681,
+          "sha256": "db451d606f812526fb305fcab247c7ca44a7d87448053148fc64be44e0b3aa18"
+        },
+        {
+          "file": "scene_textured_final.mtl",
+          "bytes": 166,
+          "sha256": "7469fe552b2599c554f69d47477dd33cfafa0c7e3b2453ea54950cb9bd382635"
+        },
+        {
+          "file": "scene_textured_final_material_00_map_Kd.jpg",
+          "bytes": 14501848,
+          "sha256": "52eed863d1109c8949efcd75aa4e9499e021453764df165a2647079f97427d34"
+        }
+      ]
+    }
+  },
+  "vertices": 1133935,
+  "faces": 2261759,
+  "views": [
+    "00087.jpg",
+    "00155.jpg"
+  ],
+  "rois_xyxy_exclusive": {
+    "00087.jpg": {
+      "window": [
+        536,
+        476,
+        630,
+        664
+      ],
+      "brick": [
+        315,
+        505,
+        485,
+        645
+      ]
+    },
+    "00155.jpg": {
+      "window": [
+        1684,
+        340,
+        1754,
+        460
+      ],
+      "brick": [
+        1515,
+        520,
+        1830,
+        670
+      ]
+    }
+  },
+  "raster_hw": [
+    1080,
+    2048
+  ],
+  "settings": {
+    "all_off": {
+      "global": 0,
+      "local": 0
+    },
+    "local_only": {
+      "global": 0,
+      "local": 1
+    }
+  },
+  "native_provenance": {
+    "TextureMesh_version": "OpenMVS x64 v2.4.0 (33d9484)",
+    "tool": {
+      "file": "TextureMesh.exe",
+      "bytes": 126464,
+      "sha256": "bb04f1d062d401df7783e5a70bc85413812cc325627b7c8cf4e035e12f920f73"
+    },
+    "candidate_arguments_after_work_dir": [
+      "-i",
+      "scene.mvs",
+      "--mesh-file",
+      "scene_mesh.ply",
+      "-o",
+      "scene_textured_final.mvs",
+      "--export-type",
+      "obj",
+      "--max-texture-size",
+      "8192",
+      "--global-seam-leveling",
+      "0",
+      "--local-seam-leveling",
+      "1",
+      "--sharpness-weight",
+      "0.25",
+      "--outlier-threshold",
+      "0.06",
+      "--ignore-mask-label",
+      "0",
+      "--empty-color",
+      "16777215",
+      "--max-threads",
+      "8"
+    ],
+    "texture_photo_and_mask_file_count": 600,
+    "photo_and_mask_inventory_sha256": "2c75f8583c8df152bfc18efc5042b2b3c567be2eefac8b9c76ad244c5a872864",
+    "inventory_digest_encoding": "ASCII JSON of sorted filenames (file, bytes, sha256), sorted object keys, compact separators, no newline",
+    "baseline_log": {
+      "file": "TextureMesh-261015183531004CA9.log",
+      "bytes": 2127,
+      "sha256": "ec1c00c559132503cfbbcbdce74c4ec5862e5e8dd827e23b91abad5c5c13772f"
+    },
+    "candidate_log": {
+      "file": "TextureMesh-261119064706009BE1.log",
+      "bytes": 2141,
+      "sha256": "9b4401aeb93d47dfd2a8759384a862d45ec489aadf104a5b6f07f4c208327b6a"
+    },
+    "stage": {
+      "baseline": {
+        "pre_leveling_patches": 28297,
+        "packed_patches": 26967,
+        "atlas_size": 8192,
+        "atlas_count": 1
+      },
+      "candidate": {
+        "pre_leveling_patches": 28298,
+        "packed_patches": 26967,
+        "atlas_size": 8192,
+        "atlas_count": 1
+      },
+      "candidate_wall_seconds": 811.1753752
+    },
+    "original_artifact_files": [
+      {
+        "file": "compare.py",
+        "bytes": 14306,
+        "sha256": "8c72353236e463191f6577c8d5b45c05f8e4d5131b6fe97d17f031a8c25f823c"
+      },
+      {
+        "file": "protocol.json",
+        "bytes": 302089,
+        "sha256": "9284a092a414463b23d94b56cf3e837f9bfe64301e2484d70810643fb9dfb6d6"
+      },
+      {
+        "file": "comparison.json",
+        "bytes": 13425,
+        "sha256": "1179278851d89899500a437f4e17af4dc0d2f06a0ccabe05a7cd804d22967f29"
+      }
+    ]
+  },
+  "comparison": {
+    "integer_boolean": "exact",
+    "float_abs_tolerance": 1e-05,
+    "float_rel_tolerance": 0.0
+  }
+}

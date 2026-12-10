@@ -1,0 +1,759 @@
+{
+  "schema": "lighthouse-frozen-poses-v1",
+  "fixed_map": [
+    {
+      "file": "selection-manifest.json",
+      "bytes": 135589,
+      "sha256": "3d42d8e506350e545cd22430bd40ed61672e2598563c27f48ad139440f9da854"
+    },
+    {
+      "file": "input-manifest.json",
+      "bytes": 112315,
+      "sha256": "8044b4e2a3c715be75a84d974e3eccb03900c60b204a9c656dc8ce569d1e4e6a"
+    },
+    {
+      "file": "cameras.txt",
+      "bytes": 188,
+      "sha256": "5c3aa29e1c246d3da11dc3333b8b567b491d76fdcf2228c46ba51d4f2bab638e"
+    },
+    {
+      "file": "images.txt",
+      "bytes": 94211072,
+      "sha256": "4d1f7e1a704fab810873268376f1842a1ea721d2f6771df25988cbdeb5bc091f"
+    },
+    {
+      "file": "points3D.txt",
+      "bytes": 31630163,
+      "sha256": "aea416547fb2134eaeac40f5e10587e0ce4cf5c1b1ffb1d5719e414cae3f39fc"
+    },
+    {
+      "file": "database.db",
+      "bytes": 505298944,
+      "sha256": "d0d84eb88f4dca70601b9db8347e288ccbca0cbd50932570ed6dfa6c1470bcb9"
+    }
+  ],
+  "feature": "PyCOLMAP 3.13 CPU SIFT, 1600x844 resize",
+  "matching": "L2 mutual at ratio 0.80, >=2 independent neighbor votes, dedup track and 2px query cell, disjoint anchor views, query cells and tracks",
+  "fit": "EPNP RANSAC 4px, LM on fit inliers only; verify all independently matched tracks; no PnP refit on holdouts",
+  "fit_verify_anchor_groups": {
+    "00018.jpg": [
+      [
+        "00017.jpg",
+        "00015.jpg",
+        "00013.jpg",
+        "00019.jpg",
+        "00021.jpg",
+        "00023.jpg"
+      ],
+      [
+        "00016.jpg",
+        "00014.jpg",
+        "00012.jpg",
+        "00020.jpg",
+        "00022.jpg",
+        "00024.jpg"
+      ]
+    ],
+    "00052.jpg": [
+      [
+        "00051.jpg",
+        "00049.jpg",
+        "00047.jpg",
+        "00053.jpg",
+        "00055.jpg",
+        "00057.jpg"
+      ],
+      [
+        "00050.jpg",
+        "00048.jpg",
+        "00046.jpg",
+        "00054.jpg",
+        "00056.jpg",
+        "00058.jpg"
+      ]
+    ],
+    "00087.jpg": [
+      [
+        "00086.jpg",
+        "00084.jpg",
+        "00082.jpg",
+        "00088.jpg",
+        "00090.jpg",
+        "00092.jpg"
+      ],
+      [
+        "00085.jpg",
+        "00083.jpg",
+        "00081.jpg",
+        "00089.jpg",
+        "00091.jpg",
+        "00093.jpg"
+      ]
+    ],
+    "00121.jpg": [
+      [
+        "00120.jpg",
+        "00118.jpg",
+        "00116.jpg",
+        "00122.jpg",
+        "00124.jpg",
+        "00126.jpg"
+      ],
+      [
+        "00119.jpg",
+        "00117.jpg",
+        "00115.jpg",
+        "00123.jpg",
+        "00125.jpg",
+        "00127.jpg"
+      ]
+    ],
+    "00155.jpg": [
+      [
+        "00154.jpg",
+        "00152.jpg",
+        "00150.jpg",
+        "00156.jpg",
+        "00158.jpg",
+        "00160.jpg"
+      ],
+      [
+        "00153.jpg",
+        "00151.jpg",
+        "00149.jpg",
+        "00157.jpg",
+        "00159.jpg",
+        "00161.jpg"
+      ]
+    ],
+    "00189.jpg": [
+      [
+        "00188.jpg",
+        "00186.jpg",
+        "00184.jpg",
+        "00190.jpg",
+        "00192.jpg",
+        "00194.jpg"
+      ],
+      [
+        "00187.jpg",
+        "00185.jpg",
+        "00183.jpg",
+        "00191.jpg",
+        "00193.jpg",
+        "00195.jpg"
+      ]
+    ],
+    "00223.jpg": [
+      [
+        "00222.jpg",
+        "00220.jpg",
+        "00218.jpg",
+        "00224.jpg",
+        "00226.jpg",
+        "00228.jpg"
+      ],
+      [
+        "00221.jpg",
+        "00219.jpg",
+        "00217.jpg",
+        "00225.jpg",
+        "00227.jpg",
+        "00229.jpg"
+      ]
+    ],
+    "00258.jpg": [
+      [
+        "00257.jpg",
+        "00255.jpg",
+        "00253.jpg",
+        "00259.jpg",
+        "00261.jpg",
+        "00263.jpg"
+      ],
+      [
+        "00256.jpg",
+        "00254.jpg",
+        "00252.jpg",
+        "00260.jpg",
+        "00262.jpg",
+        "00264.jpg"
+      ]
+    ],
+    "00292.jpg": [
+      [
+        "00291.jpg",
+        "00289.jpg",
+        "00287.jpg",
+        "00293.jpg",
+        "00295.jpg",
+        "00297.jpg"
+      ],
+      [
+        "00290.jpg",
+        "00288.jpg",
+        "00286.jpg",
+        "00294.jpg",
+        "00296.jpg",
+        "00298.jpg"
+      ]
+    ]
+  },
+  "original_pose_plan_scope": "fixed sparse map; all nine must pass before texturing",
+  "score_selection": "Subsequent two-view pilot uses only independently accepted poses.",
+  "gate": {
+    "fit_inliers_min": 30,
+    "fit_inlier_fraction_min": 0.65,
+    "independent_tracks_min": 30,
+    "median_error_px_max": 1.5,
+    "p90_error_px_max": 3.0,
+    "independent_span_x_min": 0.2,
+    "independent_span_y_min": 0.2,
+    "occupied_3x3_cells_min": 3,
+    "positive_depth_fraction_min": 1.0
+  },
+  "image_size_wh": [
+    2048,
+    1080
+  ],
+  "camera_K_colmap_edge": [
+    [
+      1856.3073530599872,
+      0.0,
+      1024.0
+    ],
+    [
+      0.0,
+      1977.0902883164051,
+      540.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "accepted_for_scoring": [
+    "00087.jpg",
+    "00155.jpg"
+  ],
+  "views": [
+    {
+      "name": "00018.jpg",
+      "source": {
+        "file": "00018.jpg",
+        "bytes": 507757,
+        "sha256": "d109e3c496c51bc734009e647d20c23e494ac661799c544062d9758bd15ea73d"
+      },
+      "query_features": 8747,
+      "passed": false,
+      "fit_tracks": 728,
+      "independent_tracks": 550,
+      "fit_inliers": 605,
+      "fit_inlier_fraction": 0.8310439560439561,
+      "fit_inlier_median_px": 1.3239363285748476,
+      "independent_median_px": 1.6655633393692901,
+      "independent_p90_px": 5.4584326992471235,
+      "independent_p95_px": 13.309151249335422,
+      "independent_le_2px_fraction": 0.5854545454545454,
+      "independent_le_4px_fraction": 0.8254545454545454,
+      "image_span_xy": [
+        0.7898087692260742,
+        0.690796323297148
+      ],
+      "occupied_3x3_cells": 8,
+      "independent_positive_depth_fraction": 1.0,
+      "pose_model_c2w": [
+        [
+          0.9472200837343874,
+          0.10972029282132426,
+          -0.3012234557822863,
+          -0.0007002472121869774
+        ],
+        [
+          -0.04300843685123809,
+          0.9746063834830673,
+          0.21975593651519287,
+          -0.5409866905675985
+        ],
+        [
+          0.317685988563917,
+          -0.19520208661092553,
+          0.9278856384560047,
+          -2.941644655345851
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "failed_checks": [
+        "independent_median",
+        "independent_p90"
+      ]
+    },
+    {
+      "name": "00052.jpg",
+      "source": {
+        "file": "00052.jpg",
+        "bytes": 400201,
+        "sha256": "3a28ddd39557c3539092a46dddfe39209d170621969bae6aa32310cca00196eb"
+      },
+      "query_features": 3613,
+      "passed": false,
+      "fit_tracks": 152,
+      "independent_tracks": 103,
+      "fit_inliers": 142,
+      "fit_inlier_fraction": 0.9342105263157895,
+      "fit_inlier_median_px": 1.2099566506297172,
+      "independent_median_px": 1.3006521349208164,
+      "independent_p90_px": 4.895516345880188,
+      "independent_p95_px": 15.581460561129415,
+      "independent_le_2px_fraction": 0.7281553398058253,
+      "independent_le_4px_fraction": 0.8640776699029126,
+      "image_span_xy": [
+        0.9158958697319031,
+        0.48861104956170387
+      ],
+      "occupied_3x3_cells": 6,
+      "independent_positive_depth_fraction": 1.0,
+      "pose_model_c2w": [
+        [
+          0.21312255639167074,
+          0.5071965078295247,
+          0.8350631583315204,
+          -3.713187931159794
+        ],
+        [
+          -0.2655996088494854,
+          0.8525884463386986,
+          -0.4500553176541353,
+          0.33114568834920766
+        ],
+        [
+          -0.9402316862008424,
+          -0.12587550840135306,
+          0.316417023323053,
+          -0.9589099630541732
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "failed_checks": [
+        "independent_p90"
+      ]
+    },
+    {
+      "name": "00087.jpg",
+      "source": {
+        "file": "00087.jpg",
+        "bytes": 732785,
+        "sha256": "08110ee7718ad1c374151f7b1c335602fd945d675ec3ddf232a013a441c3791c"
+      },
+      "query_features": 9611,
+      "passed": true,
+      "fit_tracks": 1047,
+      "independent_tracks": 681,
+      "fit_inliers": 978,
+      "fit_inlier_fraction": 0.9340974212034384,
+      "fit_inlier_median_px": 0.874774503981704,
+      "independent_median_px": 0.8350086174729789,
+      "independent_p90_px": 2.3081043609917957,
+      "independent_p95_px": 4.192193256067484,
+      "independent_le_2px_fraction": 0.8678414096916299,
+      "independent_le_4px_fraction": 0.947136563876652,
+      "image_span_xy": [
+        0.5489128696918488,
+        0.738810472578799
+      ],
+      "occupied_3x3_cells": 6,
+      "independent_positive_depth_fraction": 1.0,
+      "pose_model_c2w": [
+        [
+          -0.9908390895432205,
+          0.12061903819126536,
+          0.06073669614801102,
+          -2.376888603652957
+        ],
+        [
+          0.10229475597819897,
+          0.9639665270813775,
+          -0.24556937424285624,
+          1.3507716413093682
+        ],
+        [
+          -0.0881684837825993,
+          -0.23710668968310727,
+          -0.9674744111215532,
+          4.616717979935214
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "failed_checks": []
+    },
+    {
+      "name": "00121.jpg",
+      "source": {
+        "file": "00121.jpg",
+        "bytes": 562874,
+        "sha256": "bdcbd75e80c6d160531f8aa51aef87319afe6543105fd3278b93fa6f5b42729e"
+      },
+      "query_features": 7963,
+      "passed": false,
+      "fit_tracks": 557,
+      "independent_tracks": 379,
+      "fit_inliers": 448,
+      "fit_inlier_fraction": 0.8043087971274686,
+      "fit_inlier_median_px": 0.5517432394827401,
+      "independent_median_px": 162.2146456220328,
+      "independent_p90_px": 236.2790563872352,
+      "independent_p95_px": 245.55623327184958,
+      "independent_le_2px_fraction": 0.287598944591029,
+      "independent_le_4px_fraction": 0.3113456464379947,
+      "image_span_xy": [
+        0.893915147781372,
+        0.8696114401116755
+      ],
+      "occupied_3x3_cells": 7,
+      "independent_positive_depth_fraction": 1.0,
+      "pose_model_c2w": [
+        [
+          -0.43846401733914864,
+          0.04343748063273509,
+          -0.8976984408893087,
+          4.15485662578646
+        ],
+        [
+          0.2519729561009383,
+          0.9647144685799114,
+          -0.07639125281296441,
+          0.31199298083785065
+        ],
+        [
+          0.8627044307829708,
+          -0.25969054543602543,
+          -0.43393765187935723,
+          4.028332304176493
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "failed_checks": [
+        "independent_median",
+        "independent_p90"
+      ]
+    },
+    {
+      "name": "00155.jpg",
+      "source": {
+        "file": "00155.jpg",
+        "bytes": 661378,
+        "sha256": "5232ca16b2e5148fe05987fae04f560a55eca22e1792695a59afdff8cc9db0f6"
+      },
+      "query_features": 9342,
+      "passed": true,
+      "fit_tracks": 848,
+      "independent_tracks": 576,
+      "fit_inliers": 801,
+      "fit_inlier_fraction": 0.9445754716981132,
+      "fit_inlier_median_px": 0.8833873588966933,
+      "independent_median_px": 1.0717292335995303,
+      "independent_p90_px": 2.583259749656605,
+      "independent_p95_px": 3.3902296852581624,
+      "independent_le_2px_fraction": 0.8194444444444444,
+      "independent_le_4px_fraction": 0.9670138888888888,
+      "image_span_xy": [
+        0.937197551727295,
+        0.7593278687147167
+      ],
+      "occupied_3x3_cells": 7,
+      "independent_positive_depth_fraction": 1.0,
+      "pose_model_c2w": [
+        [
+          0.21073041096055703,
+          0.09822580001814932,
+          -0.9725967232657068,
+          3.407245224840093
+        ],
+        [
+          0.20239437855142486,
+          0.9689961363446218,
+          0.14171451330043183,
+          -0.5122255363799069
+        ],
+        [
+          0.9563624885090264,
+          -0.22671166701339013,
+          0.18431660427870417,
+          -1.1430566348124276
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "failed_checks": []
+    },
+    {
+      "name": "00189.jpg",
+      "source": {
+        "file": "00189.jpg",
+        "bytes": 611465,
+        "sha256": "78e1ae9d860671f77f30846472fc4e742eb0864a5e22b22fa391f2678d22de5a"
+      },
+      "query_features": 9900,
+      "passed": false,
+      "fit_tracks": 612,
+      "independent_tracks": 438,
+      "fit_inliers": 494,
+      "fit_inlier_fraction": 0.8071895424836601,
+      "fit_inlier_median_px": 0.8022787375456719,
+      "independent_median_px": 0.943606192511123,
+      "independent_p90_px": 9.946307040523385,
+      "independent_p95_px": 67.959470804425,
+      "independent_le_2px_fraction": 0.7945205479452054,
+      "independent_le_4px_fraction": 0.863013698630137,
+      "image_span_xy": [
+        0.6833043861389161,
+        0.8963865770547875
+      ],
+      "occupied_3x3_cells": 7,
+      "independent_positive_depth_fraction": 1.0,
+      "pose_model_c2w": [
+        [
+          0.7440127798108428,
+          0.11673015643653159,
+          -0.6578898494857974,
+          0.6901457477603486
+        ],
+        [
+          0.06004297618280055,
+          0.9689572726164535,
+          0.23982628057574457,
+          -0.5309635575545194
+        ],
+        [
+          0.6654621134890055,
+          -0.21793548224643677,
+          0.7139077679145669,
+          -2.045031498002067
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "failed_checks": [
+        "independent_p90"
+      ]
+    },
+    {
+      "name": "00223.jpg",
+      "source": {
+        "file": "00223.jpg",
+        "bytes": 832009,
+        "sha256": "8a8977473eb3c0f10984f23667de9395d47894275d812f9597fa253077e7786d"
+      },
+      "query_features": 8312,
+      "passed": false,
+      "fit_tracks": 336,
+      "independent_tracks": 229,
+      "fit_inliers": 244,
+      "fit_inlier_fraction": 0.7261904761904762,
+      "fit_inlier_median_px": 1.6213490767403322,
+      "independent_median_px": 2.542053748573385,
+      "independent_p90_px": 283.8618183615969,
+      "independent_p95_px": 597.427135409074,
+      "independent_le_2px_fraction": 0.3930131004366812,
+      "independent_le_4px_fraction": 0.6506550218340611,
+      "image_span_xy": [
+        0.9183822536468507,
+        0.9702139375334102
+      ],
+      "occupied_3x3_cells": 9,
+      "independent_positive_depth_fraction": 1.0,
+      "pose_model_c2w": [
+        [
+          0.48239305522773596,
+          0.05563965545974599,
+          0.874186003667624,
+          -2.9624542295672387
+        ],
+        [
+          -0.22998449889945122,
+          0.9710139788866442,
+          0.06510747324766865,
+          0.19742066477333337
+        ],
+        [
+          -0.8452242723289592,
+          -0.2324566229365133,
+          0.4812066582238164,
+          -0.8368049316298382
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "failed_checks": [
+        "independent_median",
+        "independent_p90"
+      ]
+    },
+    {
+      "name": "00258.jpg",
+      "source": {
+        "file": "00258.jpg",
+        "bytes": 726802,
+        "sha256": "6abb650fb0542891b96921d1aaa59038ed755122809d9615f487e67ecef82eb7"
+      },
+      "query_features": 8695,
+      "passed": false,
+      "fit_tracks": 393,
+      "independent_tracks": 167,
+      "fit_inliers": 302,
+      "fit_inlier_fraction": 0.7684478371501272,
+      "fit_inlier_median_px": 2.113742651443042,
+      "independent_median_px": 3.2121511174113504,
+      "independent_p90_px": 8.835908625205581,
+      "independent_p95_px": 1049.3843827401233,
+      "independent_le_2px_fraction": 0.19760479041916168,
+      "independent_le_4px_fraction": 0.6706586826347305,
+      "image_span_xy": [
+        0.7367818856239319,
+        0.79384141171713
+      ],
+      "occupied_3x3_cells": 7,
+      "independent_positive_depth_fraction": 1.0,
+      "pose_model_c2w": [
+        [
+          -0.6352903986987403,
+          0.12062317591316898,
+          -0.7627949650815848,
+          0.2437651663843552
+        ],
+        [
+          0.21178633658695964,
+          0.977071083316049,
+          -0.021877974830350283,
+          0.5293192434884255
+        ],
+        [
+          0.7426659120737067,
+          -0.17544841857430088,
+          -0.6462702186109973,
+          3.092641438302322
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "failed_checks": [
+        "independent_median",
+        "independent_p90"
+      ]
+    },
+    {
+      "name": "00292.jpg",
+      "source": {
+        "file": "00292.jpg",
+        "bytes": 610756,
+        "sha256": "297ab1fee51f5da56d00f1fb97f0473baa905082915f953da3b1434369ae3e5a"
+      },
+      "query_features": 9052,
+      "passed": false,
+      "fit_tracks": 351,
+      "independent_tracks": 209,
+      "fit_inliers": 320,
+      "fit_inlier_fraction": 0.9116809116809117,
+      "fit_inlier_median_px": 1.0271787263696979,
+      "independent_median_px": 1.1826739147072585,
+      "independent_p90_px": 5.004783219067767,
+      "independent_p95_px": 37.05943975066242,
+      "independent_le_2px_fraction": 0.645933014354067,
+      "independent_le_4px_fraction": 0.8373205741626795,
+      "image_span_xy": [
+        0.7061006641387939,
+        0.8271903991699218
+      ],
+      "occupied_3x3_cells": 9,
+      "independent_positive_depth_fraction": 1.0,
+      "pose_model_c2w": [
+        [
+          0.6473496913232414,
+          0.11844616597367584,
+          -0.752933518253664,
+          1.823142220642361
+        ],
+        [
+          0.08940230387589028,
+          0.9692322877212046,
+          0.2293381793343682,
+          -0.4568373156458251
+        ],
+        [
+          0.7569317044525133,
+          -0.21577599079799467,
+          0.6168428621535282,
+          -1.6908113912065839
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "failed_checks": [
+        "independent_p90"
+      ]
+    }
+  ],
+  "historical_files": [
+    {
+      "file": "localize.py",
+      "bytes": 13963,
+      "sha256": "820800a464db482d63c2598ed1cc70a0655c59af3b2de7e8bbce62612910c994"
+    },
+    {
+      "file": "poses.json",
+      "bytes": 15060,
+      "sha256": "4aa9ba8b85c6e4e10cddc772e2b0de39e234b718ce2ea77132de2a61302e6305"
+    },
+    {
+      "file": "localization-protocol.json",
+      "bytes": 7513,
+      "sha256": "a5c08b0b261e219fc55ab0d893898f78e13dc669fb83f5f24813727efa857e6f"
+    },
+    {
+      "file": "correspondences.npz",
+      "bytes": 157098,
+      "sha256": "b3f0a0a59fffaa2c3270d6722afa4bb2355ebfd4b36e4688ed90baf694009421"
+    }
+  ]
+}

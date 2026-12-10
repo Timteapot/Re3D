@@ -1,0 +1,6 @@
+# Direct scoring dependencies in the historical Lighthouse interpreter (Windows x64).
+numpy==2.5.2
+Pillow==12.3.0
+opencv-python==5.0.0.93
+open3d==0.19.0
+plyfile==1.1.5
