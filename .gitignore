@@ -3,6 +3,8 @@ outputs/*
 logs/*
 data/scenes/*
 environments/runtime/
+/vendor/depth-anything-3/
+/models/depth-anything-3/
 !work/.gitkeep
 !outputs/.gitkeep
 !logs/.gitkeep

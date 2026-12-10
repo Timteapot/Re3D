@@ -1,0 +1,28 @@
+{
+  "schema": "re3d-da3-offline-v1",
+  "pipeline_config": "configs/pipeline.json",
+  "da3_python": "environments/runtime/da3-large-1.1/Scripts/python.exe",
+  "model": "models/depth-anything-3/DA3-LARGE-1.1",
+  "source_dir": "vendor/depth-anything-3",
+  "model_source_id": "depth-anything/DA3-LARGE-1.1",
+  "batch_size": 9,
+  "process_res": 504,
+  "output_max_size": 504,
+  "conf_percentile": 0,
+  "device": "cuda",
+  "scale_calibration": {
+    "mode": "image",
+    "minimum_points": 30
+  },
+  "cross_view": {
+    "neighbors": 7,
+    "minimum_support": 1,
+    "edge_minimum_support": 2,
+    "edge_relative_gradient": 0.015,
+    "relative_depth_threshold": 0.05,
+    "reprojection_threshold_pixels": 2.0,
+    "normal_angle_threshold_degrees": 0.0,
+    "minimum_component_area_pixels": 16
+  },
+  "openmvs_threads": 16
+}

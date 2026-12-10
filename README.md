@@ -6,6 +6,7 @@
 - [OpenMVS 与修复版 TextureMesh 恢复说明](docs/build/openmvs.md)
 - [版本与提交变更记录](CHANGELOG.md)
 - [Python 环境重建说明](environments/README.md)
+- [DA3-Large-1.1 独立离线实验入口](docs/build/da3-offline.md)
 
 ## 当前技术管线
 

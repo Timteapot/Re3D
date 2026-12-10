@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import normalized_artifact as export  # noqa: E402
 from run_pipeline import Pipeline, normalization_options  # noqa: E402
+from run_da3_offline import DA3OfflinePipeline, IDENTITY_SCRIPTS, LABEL  # noqa: E402
 
 
 class NormalizationCacheTests(unittest.TestCase):
@@ -190,6 +191,16 @@ class NormalizationWiringTests(unittest.TestCase):
         self.assertEqual(command[command.index("--normal-policy") + 1], "preserve")
         self.assertEqual(command[-1], pipeline.outputs / "C")
         self.assertEqual(marker, pipeline.outputs / "C/artifact_manifest.json")
+
+    def test_da3_binds_shared_export_coordinate_and_opt_in_normal_code(self):
+        for name in ("normalized_artifact.py", "appearance_pixel_frames.py", "validate_scan9_normals.py"):
+            self.assertIn(name, IDENTITY_SCRIPTS)
+        pipeline = object.__new__(DA3OfflinePipeline)
+        pipeline.outputs = Path("synthetic-outputs")
+        for name in ("raw", "calibrated", "optimized", "canonical"):
+            setattr(pipeline, name, Path("synthetic-work") / name)
+        final = pipeline.outputs / LABEL
+        self.assertEqual(pipeline.artifacts_for("46-da3-normalize", final / "artifact_manifest.json"), [final])
 
 
 if __name__ == "__main__":
