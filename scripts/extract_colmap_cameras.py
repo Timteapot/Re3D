@@ -6,6 +6,9 @@ from pathlib import Path
 
 import numpy as np
 
+CAMERA_PIXEL_FRAME = "colmap-edge"
+CAMERA_PIXEL_FRAME_SCHEMA = "re3d-camera-pixel-frame-v1"
+
 
 def qvec_to_rotmat(q: np.ndarray) -> np.ndarray:
     w, x, y, z = q / np.linalg.norm(q)
@@ -77,12 +80,19 @@ def main() -> None:
     intrinsic_stack = np.stack([cameras[images[name][0]] for name in names])
     pose_stack = np.stack([images[name][1] for name in names])
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    np.savez_compressed(args.output, names=np.asarray(names), intrinsics=intrinsic_stack, camera_poses=pose_stack)
+    # Preserve COLMAP K/R/C exactly; downstream array samplers own the explicit
+    # edge-origin -> integer-center conversion. This is metadata, not a K edit.
+    np.savez_compressed(args.output, names=np.asarray(names), intrinsics=intrinsic_stack, camera_poses=pose_stack,
+                        camera_pixel_frame=np.asarray(CAMERA_PIXEL_FRAME),
+                        camera_pixel_frame_schema=np.asarray(CAMERA_PIXEL_FRAME_SCHEMA))
     summary = {
         "registered_images": len(names),
         "camera_count": len(set(images[name][0] for name in names)),
         "source_model": str(args.model),
         "output": str(args.output),
+        "camera_pixel_frame": CAMERA_PIXEL_FRAME,
+        "camera_pixel_frame_schema": CAMERA_PIXEL_FRAME_SCHEMA,
+        "pixel_frame_contract": "Unmodified COLMAP K; top-left pixel center(.5,.5). Appearance array coordinates subtract(.5,.5) once; R/C unchanged.",
     }
     args.output.with_suffix(".json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2))

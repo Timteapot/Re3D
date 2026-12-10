@@ -14,14 +14,13 @@ $ErrorActionPreference = 'Stop'
 $Root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Paths = Get-Content -LiteralPath (Join-Path $Root 'configs\paths.local.json') -Raw | ConvertFrom-Json
 $Python = if ($env:RE3D_MAP_PYTHON) { $env:RE3D_MAP_PYTHON } else { $Paths.mapanything_python }
-$Arguments = @((Join-Path $Root 'scripts\run_pipeline.py'))
 if ($Doctor) {
-    $Arguments += '--doctor'
+    $Arguments = @((Join-Path $Root 'scripts\run_pipeline.py'), '--doctor')
 } else {
     if (-not $Scene) {
         throw 'Scene is required unless -Doctor is specified.'
     }
-    $Arguments += @('--scene', $Scene, '--branches', $Branches)
+    $Arguments = @((Join-Path $Root 'scripts\run_local_pipeline.py'), '--scene', $Scene, '--branches', $Branches)
     if ($Images) { $Arguments += @('--images', $Images) }
     if ($WorkDir) { $Arguments += @('--work-dir', $WorkDir) }
     if ($OutputDir) { $Arguments += @('--output-dir', $OutputDir) }

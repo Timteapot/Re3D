@@ -57,7 +57,8 @@ A/B 均依赖 C 分支生成与相机一致的 DMAP 模板。因此，即使只�
 - COLMAP：低于场景三角化观测中位数 15% 且特征三角化率低于 5% 的视角进入延迟队列；固定核心相机后，以更严格的绝对位姿阈值重试，仍不可靠的视角不进入后续分支；
 - C 与 A/B 共用稠密分辨率契约：`resolution-level=1`、`min-resolution=640`、`max-resolution=1024`；
 - C 的 PatchMatch 使用 6 个视角，并通过 `mask-path`、`ignore-mask-label=0` 排除透明背景；A/B 正式融合使用 `number-views-fuse=2`、`fusion-filter=2`；
-- 网格：去除孤立成分 4、补洞 30、平滑 2；纹理最大尺寸 8192；全局/局部接缝平衡默认关闭，保留锐度权重 `0.25` 和离群阈值 `0.06`。
+- 网格去除孤立成分 4，补洞 30，平滑 2。纹理最大尺寸为 8192，锐度权重为 `0.25`，离群阈值为 `0.06`。
+- 本地 `run.ps1` 为新生成的 B-v2/C 贴图关闭全局接缝平衡、开启局部接缝平衡。A-v4、DA3 和直接使用共享配置的入口沿用原设置。已有贴图按原完成标记复用。要用新设置重新生成贴图，请使用新 Scene。
 
 ## 快速开始
 
@@ -78,7 +79,7 @@ $env:RE3D_MVS_PYTHON = 'D:\envs\mvsanywhere\python.exe'
 $env:RE3D_TEXTUREMESH_EXE = 'D:\openmvs-fixed\vc18\x64\Release\TextureMesh.exe'
 ```
 
-`RE3D_TEXTUREMESH_EXE` 的优先级高于 `configs/paths.local.json`；两者均未指定时，管线默认使用 `vendor/openmvs-2.4.0-33d9484-windows/vc18/x64/Release/TextureMesh.exe`。示例配置使用同一仓库相对路径，不包含本机专用绝对路径。如需实验性重新启用 OpenMVS 全局或局部接缝平衡，管线会拒绝让旧 VC17 OpenMVS 2.4.0 TextureMesh 执行该操作，以避免已知的大面积黑纹理回归。
+`RE3D_TEXTUREMESH_EXE` 的优先级高于 `configs/paths.local.json`。两者均未指定时，管线使用 `vendor/openmvs-2.4.0-33d9484-windows/vc18/x64/Release/TextureMesh.exe`。本地 B-v2/C 接缝处理要求包含修复 `eeedab7` 的 TextureMesh。管线会拒绝使用仓库自带的旧 VC17 TextureMesh 执行接缝处理。
 
 ### 2. 必要依赖与资源
 
@@ -130,6 +131,15 @@ models/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth
 ```
 
 `Scene` 只允许字母、数字、点、下划线和连字符。新场景必须提供 `-Images`；已有场景续跑时可以省略。
+
+正式 GLB 导出保留已有法线。可以单独从已有正式 GLB 制作灰模预览。显式指定 `crease45` 时，仅在源模型缺失法线时补齐 45° 锐边保护法线。预览输出使用无贴图的灰色材质，指定新的输出文件名。
+
+```powershell
+$Paths = Get-Content -Raw .\configs\paths.local.json | ConvertFrom-Json
+$Python = if ($env:RE3D_MAP_PYTHON) { $env:RE3D_MAP_PYTHON } else { $Paths.mapanything_python }
+& $Python .\scripts\preview_gray_model.py --source .\outputs\my_object\C\mesh.glb `
+  --output .\outputs\my_object\C.preview.gray.glb --normal-policy crease45
+```
 
 默认运行数据仍写入仓库下的 `work/<scene>`、`outputs/<scene>` 和 `logs/<scene>`。平台或其他编排器可以为单次运行指定精确目录：
 

@@ -49,6 +49,20 @@ def resolve_texturemesh_path(local_paths: dict) -> Path:
     )
 
 
+def normalization_options(config: dict) -> dict[str, str]:
+    """Older pipeline configs inherit the conservative export policy."""
+    options = config.get("normalization", {})
+    if not isinstance(options, dict):
+        raise ValueError("normalization must be an object")
+    normal_policy = options.get("normal_policy", "preserve")
+    obj_copy = options.get("obj_copy", "copy")
+    if not isinstance(normal_policy, str) or normal_policy not in {"preserve", "crease45"}:
+        raise ValueError("normalization.normal_policy must be preserve or crease45")
+    if not isinstance(obj_copy, str) or obj_copy not in {"copy", "hardlink"}:
+        raise ValueError("normalization.obj_copy must be copy or hardlink")
+    return {"normal_policy": normal_policy, "obj_copy": obj_copy}
+
+
 class Pipeline:
     def __init__(
         self,
@@ -68,6 +82,7 @@ class Pipeline:
         self.images = images.resolve() if images else None
         self.branches = branches
         self.config = read_json(config_path)
+        self.normalization = normalization_options(self.config)
         self.local_paths = read_json(paths_path)
         self.dry_run = dry_run
         self.map_python = resolve_runtime_path(
@@ -157,10 +172,17 @@ class Pipeline:
             )
 
     def step(self, name: str, command: list[Path | str], marker: Path | None = None) -> None:
+        if any(Path(str(value)).name == "normalize_openmvs_output.py" for value in command[1:3]):
+            self.normalization_step(name, command, marker)
+            return
         printable = subprocess.list2cmdline([str(value) for value in command])
         if marker is not None and marker.exists():
             print(f"[skip] {name}: {marker}", flush=True)
             return
+        self._run_step(name, command, marker)
+
+    def _run_step(self, name: str, command: list[Path | str], marker: Path | None = None) -> None:
+        printable = subprocess.list2cmdline([str(value) for value in command])
         print(f"[run] {name}\n  {printable}", flush=True)
         if self.dry_run:
             return
@@ -188,6 +210,75 @@ class Pipeline:
             raise RuntimeError(f"Stage {name} failed with exit code {return_code}; see {log_path}")
         if marker is not None and not marker.exists():
             raise RuntimeError(f"Stage {name} did not create expected artifact: {marker}")
+
+    @staticmethod
+    def _normalization_argument(command: list[Path | str], flag: str, default: str | None = None) -> str:
+        values = [str(value) for value in command]
+        positions = [index for index, value in enumerate(values) if value == flag]
+        if not positions and default is not None:
+            return default
+        if len(positions) != 1 or positions[0] + 1 >= len(values):
+            raise ValueError(f"Normalization requires one {flag} value")
+        return values[positions[0] + 1]
+
+    @staticmethod
+    def _existing_normalization(output: Path) -> bool:
+        """Reject legacy/partial receipts before any attempt to replace them."""
+        if not output.exists():
+            return False
+        if not output.is_dir():
+            raise FileExistsError(f"Normalization output is not a directory: {output}; use a new Scene/output revision")
+        if not any(output.iterdir()):
+            return False
+        from normalized_artifact import validate_receipt
+        try:
+            validate_receipt(output, verify_hashes=False)
+        except Exception as error:
+            raise ValueError(
+                f"Normalization output has no compatible complete receipt: {output}; "
+                "use a new Scene/output revision; existing artifacts are preserved"
+            ) from error
+        return True
+
+    def normalization_step(self, name: str, command: list[Path | str], marker: Path | None = None) -> None:
+        output = Path(self._normalization_argument(command, "--output"))
+        receipt = output / "artifact_manifest.json"
+        if marker is not None and marker.resolve() != receipt.resolve():
+            raise ValueError("Normalization completion marker must be artifact_manifest.json")
+        if self.dry_run:
+            print(f"[plan] {name}: require matching export identity and complete final receipt before reuse", flush=True)
+            self._run_step(name, command, receipt)
+            return
+        from normalized_artifact import build_normalization_identity, validate_receipt
+        existing = self._existing_normalization(output)
+        try:
+            identity = build_normalization_identity(
+                Path(self._normalization_argument(command, "--obj")),
+                Path(self._normalization_argument(command, "--mtl")),
+                Path(self._normalization_argument(command, "--texture")),
+                normal_policy=self._normalization_argument(command, "--normal-policy", "preserve"),
+                obj_copy=self._normalization_argument(command, "--obj-copy", "copy"),
+            )
+            if existing:
+                validate_receipt(output, identity, verify_hashes=True)
+        except Exception as error:
+            if existing:
+                raise ValueError(
+                    f"Normalization input/code/policy or final artifacts changed: {output}; "
+                    "use a new Scene/output revision; existing artifacts are preserved"
+                ) from error
+            raise
+        if existing:
+            print(f"[verified-skip] {name}: {receipt}", flush=True)
+            return
+        self._run_step(name, command, receipt)
+        try:
+            validate_receipt(output, identity, verify_hashes=True)
+        except Exception as error:
+            raise RuntimeError(
+                f"Stage {name} did not produce a compatible complete normalization receipt; "
+                "preserve partial artifacts and use a new Scene/output revision"
+            ) from error
 
     def script(self, name: str) -> Path:
         return ROOT / "scripts" / name
@@ -377,6 +468,17 @@ class Pipeline:
 
     def texture(self, prefix: str, folder: Path, output_label: str) -> None:
         cfg = self.config["texture"]
+        output = self.outputs / output_label
+        # A legacy final output must never trigger backward regeneration of its
+        # missing native producer files before the normalization guard runs.
+        if not self.dry_run and self._existing_normalization(output):
+            for source in (folder / "scene_textured_final.obj", folder / "scene_textured_final.mtl",
+                           folder / "scene_textured_final_material_00_map_Kd.jpg"):
+                if not source.is_file():
+                    raise FileNotFoundError(
+                        f"Existing normalization source is unavailable: {source}; "
+                        "use a new Scene/output revision instead of rebuilding old artifacts"
+                    )
         self.step(
             f"{prefix}-texture",
             [
@@ -412,20 +514,19 @@ class Pipeline:
         )
         self.step(
             f"{prefix}-normalize",
-            [
-                self.map_python,
-                self.script("normalize_openmvs_output.py"),
-                "--obj",
-                folder / "scene_textured_final.obj",
-                "--mtl",
-                folder / "scene_textured_final.mtl",
-                "--texture",
-                folder / "scene_textured_final_material_00_map_Kd.jpg",
-                "--output",
-                self.outputs / output_label,
-            ],
-            self.outputs / output_label / "mesh.glb",
+            self.normalization_command(folder, output),
+            output / "artifact_manifest.json",
         )
+
+    def normalization_command(self, folder: Path, output: Path) -> list[Path | str]:
+        return [
+            self.map_python, self.script("normalize_openmvs_output.py"),
+            "--obj", folder / "scene_textured_final.obj",
+            "--mtl", folder / "scene_textured_final.mtl",
+            "--texture", folder / "scene_textured_final_material_00_map_Kd.jpg",
+            "--normal-policy", self.normalization["normal_policy"],
+            "--obj-copy", self.normalization["obj_copy"], "--output", output,
+        ]
 
     def c_final(self) -> None:
         threads = int(self.config["c"]["openmvs_threads"])
@@ -776,6 +877,15 @@ class Pipeline:
         )
 
     def run(self) -> None:
+        if not self.dry_run:
+            for branch, label, folder in (("a", "A-v4", self.a_openmvs), ("b", "B-v2", self.b_openmvs),
+                                          ("c", "C", self.c_openmvs)):
+                output = self.outputs / label
+                if branch in self.branches and self._existing_normalization(output):
+                    # Validate before missing upstream stages could regenerate
+                    # anything in a legacy or incompatible output revision.
+                    self.normalization_step(f"preflight-{label}-normalize", self.normalization_command(folder, output),
+                                            output / "artifact_manifest.json")
         width, height = self.prepare()
         cameras = self.cameras()
         # C depth maps are the camera-correct DMAP templates for A and B, so C
