@@ -1,0 +1,1143 @@
+{
+  "schema": "re3d-dtu-scan9-historical-scores-v1",
+  "units": "mm",
+  "models": {
+    "A9": {
+      "sampling": {
+        "input_vertices": 110608,
+        "input_faces": 220475,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 1768868,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1084846,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1081567,
+          "excluded_ge20mm": 3279,
+          "excluded_fraction_of_queried": 0.0030225488225978617,
+          "reported_under20mm": {
+            "mean_mm": 3.3204076019773985,
+            "median_mm": 2.6704085980017984,
+            "p90_mm": 7.118552311081103,
+            "p95_mm": 8.357823921017735,
+            "maximum_mm": 19.99957408295798
+          },
+          "full_untruncated": {
+            "mean_mm": 3.3754719696411,
+            "median_mm": 2.681454468095605,
+            "p90_mm": 7.1705685865532995,
+            "p95_mm": 8.43365898954101,
+            "maximum_mm": 23.887895145148775
+          },
+          "supplementary_fraction_le1mm": 0.2313720104051635,
+          "supplementary_fraction_le2mm": 0.4054280515391125
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2510539,
+          "excluded_ge20mm": 98076,
+          "excluded_fraction_of_queried": 0.03759696237275336,
+          "reported_under20mm": {
+            "mean_mm": 4.681954003434926,
+            "median_mm": 3.9011763482705506,
+            "p90_mm": 9.618835564618399,
+            "p95_mm": 12.160307404921078,
+            "maximum_mm": 19.99976821458158
+          },
+          "full_untruncated": {
+            "mean_mm": 5.808687922037246,
+            "median_mm": 4.072068223735079,
+            "p90_mm": 11.230193991585374,
+            "p95_mm": 16.073325881731503,
+            "maximum_mm": 101.30746310871754
+          },
+          "supplementary_fraction_le1mm": 0.12449786572568201,
+          "supplementary_fraction_le2mm": 0.25951970681760245
+        },
+        "overall_mean_mm": 4.001180802706163,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.2313720104051635,
+            "recall": 0.12449786572568201,
+            "fscore": 0.16188682108913352
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.4054280515391125,
+            "recall": 0.25951970681760245,
+            "fscore": 0.31646567041923396
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 1371757,
+          "reconstruction_expanded_BB_for_completeness_target": 1371757,
+          "reconstruction_ObsMask_for_accuracy_query": 1084846,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 8678896,
+          "sha256": "5f8f1b61fb71d5f39262bb397f86836024fc751b76a2f8f0cfd9acf723c2ecb8"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 8678896,
+          "sha256": "f7d9cbd0629b02c000f5ffd6f2f13371446aa61af0752d6ba1b9f1bcbcae9e86"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "a9ade66666ed0d077ae31eac245aac290c06c3e991ce1eae26a67b88ee22a7fe"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 32922296,
+          "sha256": "17a9cea6b0747799fe12237e59dfa21e2abc0bf6decf6afa54df9aee29b7b156"
+        }
+      }
+    },
+    "A49": {
+      "sampling": {
+        "input_vertices": 213126,
+        "input_faces": 424760,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 2807256,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1397850,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1329074,
+          "excluded_ge20mm": 68776,
+          "excluded_fraction_of_queried": 0.049201273384125624,
+          "reported_under20mm": {
+            "mean_mm": 2.6182225391619647,
+            "median_mm": 1.6612816326148536,
+            "p90_mm": 5.811346424042787,
+            "p95_mm": 7.382375354310602,
+            "maximum_mm": 19.99987664392642
+          },
+          "full_untruncated": {
+            "mean_mm": 3.899349843987422,
+            "median_mm": 1.803189568744353,
+            "p90_mm": 7.189265819255671,
+            "p95_mm": 19.3370703733395,
+            "maximum_mm": 42.31908054034683
+          },
+          "supplementary_fraction_le1mm": 0.33213363379475624,
+          "supplementary_fraction_le2mm": 0.5303938190793004
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2597530,
+          "excluded_ge20mm": 11085,
+          "excluded_fraction_of_queried": 0.004249381376707564,
+          "reported_under20mm": {
+            "mean_mm": 2.9073542183987997,
+            "median_mm": 2.0505110488296845,
+            "p90_mm": 6.540253466045093,
+            "p95_mm": 8.112781594350459,
+            "maximum_mm": 19.999979711227297
+          },
+          "full_untruncated": {
+            "mean_mm": 3.0259107750423024,
+            "median_mm": 2.0625755963113686,
+            "p90_mm": 6.630860056515808,
+            "p95_mm": 8.33134676066062,
+            "maximum_mm": 89.06632958908058
+          },
+          "supplementary_fraction_le1mm": 0.26500614310659104,
+          "supplementary_fraction_le2mm": 0.4888567304872509
+        },
+        "overall_mean_mm": 2.762788378780382,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.33213363379475624,
+            "recall": 0.26500614310659104,
+            "fscore": 0.29479681874371777
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.5303938190793004,
+            "recall": 0.4888567304872509,
+            "fscore": 0.5087789030401172
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 2145795,
+          "reconstruction_expanded_BB_for_completeness_target": 2144195,
+          "reconstruction_ObsMask_for_accuracy_query": 1397850,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 11182928,
+          "sha256": "337cad86105047b2500187c50017fa0696b602d3a315d2cab26306d2007a32d0"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 11182928,
+          "sha256": "b3854068d99e1c7251ad65119351a32c7efa94791c37e1c198c89eb2018a2972"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "4af7fd74014d7d32c8ba2f13a4a9e3c58ce27eb8afcfa3e8267416c437feeca1"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 51499208,
+          "sha256": "f116ca34a35baf81af90fedc281d2fc348afc722d14cb5ec5b72d10052e018d0"
+        }
+      }
+    },
+    "DA39": {
+      "sampling": {
+        "input_vertices": 138860,
+        "input_faces": 276894,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 1710532,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1160252,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1160252,
+          "excluded_ge20mm": 0,
+          "excluded_fraction_of_queried": 0.0,
+          "reported_under20mm": {
+            "mean_mm": 1.277077562210522,
+            "median_mm": 1.0156681544047141,
+            "p90_mm": 2.6921059413267736,
+            "p95_mm": 3.4371728453907826,
+            "maximum_mm": 13.326008744277823
+          },
+          "full_untruncated": {
+            "mean_mm": 1.277077562210522,
+            "median_mm": 1.0156681544047141,
+            "p90_mm": 2.6921059413267736,
+            "p95_mm": 3.4371728453907826,
+            "maximum_mm": 13.326008744277823
+          },
+          "supplementary_fraction_le1mm": 0.4937892802598056,
+          "supplementary_fraction_le2mm": 0.7992160323791728
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2530537,
+          "excluded_ge20mm": 78078,
+          "excluded_fraction_of_queried": 0.029930825361350756,
+          "reported_under20mm": {
+            "mean_mm": 2.2676510819368425,
+            "median_mm": 1.7034972857738262,
+            "p90_mm": 4.341294223399673,
+            "p95_mm": 5.712207824177056,
+            "maximum_mm": 19.999976575008663
+          },
+          "full_untruncated": {
+            "mean_mm": 3.3000125046827167,
+            "median_mm": 1.759584988291057,
+            "p90_mm": 4.922360415191067,
+            "p95_mm": 10.797042008926413,
+            "maximum_mm": 102.12488733406475
+          },
+          "supplementary_fraction_le1mm": 0.28818012623556943,
+          "supplementary_fraction_le2mm": 0.562421821541316
+        },
+        "overall_mean_mm": 1.7723643220736822,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.4937892802598056,
+            "recall": 0.28818012623556943,
+            "fscore": 0.36395351515554053
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.7992160323791728,
+            "recall": 0.562421821541316,
+            "fscore": 0.6602292018270602
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 1347589,
+          "reconstruction_expanded_BB_for_completeness_target": 1347278,
+          "reconstruction_ObsMask_for_accuracy_query": 1160252,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 9282144,
+          "sha256": "e212260272742f649d9d36e55396697716ae77fa007f5a66843ea4191b8325ae"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 9282144,
+          "sha256": "9d2468337f906ec43d7ccea009728adc13e855b32d69b5c3449742747fbdc272"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "87f8747df2f1ddfc2a71e5e23abb5555432dac4c559c6c971eaa7b24b78ee11b"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 32342264,
+          "sha256": "3c219e43ee1283004a353d8ba158f3f1343cff869bfc8de04c7917e52f40ba3d"
+        }
+      }
+    },
+    "DA349": {
+      "sampling": {
+        "input_vertices": 327922,
+        "input_faces": 654598,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 2628504,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1345895,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1345895,
+          "excluded_ge20mm": 0,
+          "excluded_fraction_of_queried": 0.0,
+          "reported_under20mm": {
+            "mean_mm": 1.1720197335499138,
+            "median_mm": 0.8872740935869129,
+            "p90_mm": 2.416735977486135,
+            "p95_mm": 3.1595414094093908,
+            "maximum_mm": 17.114576201000173
+          },
+          "full_untruncated": {
+            "mean_mm": 1.1720197335499138,
+            "median_mm": 0.8872740935869129,
+            "p90_mm": 2.416735977486135,
+            "p95_mm": 3.1595414094093908,
+            "maximum_mm": 17.114576201000173
+          },
+          "supplementary_fraction_le1mm": 0.5502576352538645,
+          "supplementary_fraction_le2mm": 0.8383989835759847
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2598672,
+          "excluded_ge20mm": 9943,
+          "excluded_fraction_of_queried": 0.0038116011753363374,
+          "reported_under20mm": {
+            "mean_mm": 1.5294822389177412,
+            "median_mm": 1.1897105795456029,
+            "p90_mm": 2.7549590172319176,
+            "p95_mm": 3.351702283639843,
+            "maximum_mm": 19.998888214500493
+          },
+          "full_untruncated": {
+            "mean_mm": 1.615154880423247,
+            "median_mm": 1.1943854420570341,
+            "p90_mm": 2.7831334258134732,
+            "p95_mm": 3.4300257058149524,
+            "maximum_mm": 52.098892452595884
+          },
+          "supplementary_fraction_le1mm": 0.4187057116515852,
+          "supplementary_fraction_le2mm": 0.7563327666213681
+        },
+        "overall_mean_mm": 1.3507509862338276,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.5502576352538645,
+            "recall": 0.4187057116515852,
+            "fscore": 0.47555155826378126
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.8383989835759847,
+            "recall": 0.7563327666213681,
+            "fscore": 0.795254277344255
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 1996771,
+          "reconstruction_expanded_BB_for_completeness_target": 1989286,
+          "reconstruction_ObsMask_for_accuracy_query": 1345895,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 10767288,
+          "sha256": "1570b5f698d15fc87849d3568cb06d27d251585d63301add7d076d73ee9c4207"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 10767288,
+          "sha256": "807f4e287fb35859ef16ba1557f4d95c6e6dd4bd8e76517c36052b23d062994c"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "712dda8f5a693aead8fa60d5d9a4c5d48814c25be8e254b752b1b644b176f6f4"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 47922632,
+          "sha256": "87a1963faf1db49e5710e9af29737a02b0b7bd4021df44083e19135e58248a74"
+        }
+      }
+    },
+    "C9": {
+      "sampling": {
+        "input_vertices": 136610,
+        "input_faces": 271854,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 1802515,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1212630,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1212630,
+          "excluded_ge20mm": 0,
+          "excluded_fraction_of_queried": 0.0,
+          "reported_under20mm": {
+            "mean_mm": 0.7615160203190642,
+            "median_mm": 0.6235002356963444,
+            "p90_mm": 1.4168999343899844,
+            "p95_mm": 1.8459562078612657,
+            "maximum_mm": 9.975296341952044
+          },
+          "full_untruncated": {
+            "mean_mm": 0.7615160203190642,
+            "median_mm": 0.6235002356963444,
+            "p90_mm": 1.4168999343899844,
+            "p95_mm": 1.8459562078612657,
+            "maximum_mm": 9.975296341952044
+          },
+          "supplementary_fraction_le1mm": 0.7625557672167108,
+          "supplementary_fraction_le2mm": 0.9590419171552741
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2530612,
+          "excluded_ge20mm": 78003,
+          "excluded_fraction_of_queried": 0.029902074472469106,
+          "reported_under20mm": {
+            "mean_mm": 1.568210900264946,
+            "median_mm": 1.0215920569887322,
+            "p90_mm": 2.4828061655707345,
+            "p95_mm": 4.6955496393006175,
+            "maximum_mm": 19.99985189321814
+          },
+          "full_untruncated": {
+            "mean_mm": 2.595160692968647,
+            "median_mm": 1.046320489168971,
+            "p90_mm": 3.0869751894494777,
+            "p95_mm": 10.894690205657625,
+            "maximum_mm": 99.78092556600684
+          },
+          "supplementary_fraction_le1mm": 0.4717902028471047,
+          "supplementary_fraction_le2mm": 0.8226077822906025
+        },
+        "overall_mean_mm": 1.1648634602920052,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.7625557672167108,
+            "recall": 0.4717902028471047,
+            "fscore": 0.5829262602587858
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.9590419171552741,
+            "recall": 0.8226077822906025,
+            "fscore": 0.8856009627932964
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 1403990,
+          "reconstruction_expanded_BB_for_completeness_target": 1398544,
+          "reconstruction_ObsMask_for_accuracy_query": 1212630,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 9701168,
+          "sha256": "5783a3d3f23970f00c612bb80edd45f9b77f4188a422baeb1763524b3b470eea"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 9701168,
+          "sha256": "1f916f617b204238fb6d742971699677b529c92cd6b503b0f0093d0539028eb2"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "1ee31e629b94b5b24d0fb84d41485202e03b0b64d5e81d25186b71e97f949129"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 33695888,
+          "sha256": "1ea35655c3351d78884ddeb83a9178ff4a20b288d78af89fa25b1b0ae478647c"
+        }
+      }
+    },
+    "C49": {
+      "sampling": {
+        "input_vertices": 429288,
+        "input_faces": 856195,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 2555728,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1302573,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1302573,
+          "excluded_ge20mm": 0,
+          "excluded_fraction_of_queried": 0.0,
+          "reported_under20mm": {
+            "mean_mm": 0.613917800068997,
+            "median_mm": 0.4142938045094411,
+            "p90_mm": 1.2107965504402542,
+            "p95_mm": 1.8921967885617674,
+            "maximum_mm": 16.51850585627275
+          },
+          "full_untruncated": {
+            "mean_mm": 0.613917800068997,
+            "median_mm": 0.4142938045094411,
+            "p90_mm": 1.2107965504402542,
+            "p95_mm": 1.8921967885617674,
+            "maximum_mm": 16.51850585627275
+          },
+          "supplementary_fraction_le1mm": 0.862112142659183,
+          "supplementary_fraction_le2mm": 0.9545745228866251
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2600748,
+          "excluded_ge20mm": 7867,
+          "excluded_fraction_of_queried": 0.003015776571092323,
+          "reported_under20mm": {
+            "mean_mm": 0.8358552688472608,
+            "median_mm": 0.5706362647478924,
+            "p90_mm": 1.3535324431409415,
+            "p95_mm": 1.7348460276036128,
+            "maximum_mm": 19.999462652038826
+          },
+          "full_untruncated": {
+            "mean_mm": 0.9040033887681804,
+            "median_mm": 0.5725783541050978,
+            "p90_mm": 1.3670548996915282,
+            "p95_mm": 1.7762909552997401,
+            "maximum_mm": 43.47246059524858
+          },
+          "supplementary_fraction_le1mm": 0.7830135915035373,
+          "supplementary_fraction_le2mm": 0.960791454469134
+        },
+        "overall_mean_mm": 0.7248865344581289,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.862112142659183,
+            "recall": 0.7830135915035373,
+            "fscore": 0.8206613161345243
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.9545745228866251,
+            "recall": 0.960791454469134,
+            "fscore": 0.9576728991600646
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 1927441,
+          "reconstruction_expanded_BB_for_completeness_target": 1904494,
+          "reconstruction_ObsMask_for_accuracy_query": 1302573,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 10420712,
+          "sha256": "2597083152bdd8aefc67167d81d8e0a12765e266d8853efcd0f330c4fa80de12"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 10420712,
+          "sha256": "4aa8b2db665d1505900e116a7523f4268faed302b32ee8d958a69ea90bbd746c"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "db18371a2066b48c90828c7b1dfbf393ec4625bfa09dc30106ddd857291f1939"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 46258712,
+          "sha256": "2ff3395615a6b2cdf954669be09cb7cc3459a5f06f4537390fc87881c373761d"
+        }
+      }
+    },
+    "B49": {
+      "sampling": {
+        "input_vertices": 327548,
+        "input_faces": 653878,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 2285602,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1228689,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1228689,
+          "excluded_ge20mm": 0,
+          "excluded_fraction_of_queried": 0.0,
+          "reported_under20mm": {
+            "mean_mm": 1.0998315018912979,
+            "median_mm": 0.8167570186070209,
+            "p90_mm": 2.372200118829348,
+            "p95_mm": 3.196790817235557,
+            "maximum_mm": 10.266269023067965
+          },
+          "full_untruncated": {
+            "mean_mm": 1.0998315018912979,
+            "median_mm": 0.8167570186070209,
+            "p90_mm": 2.372200118829348,
+            "p95_mm": 3.196790817235557,
+            "maximum_mm": 10.266269023067965
+          },
+          "supplementary_fraction_le1mm": 0.5861279786829702,
+          "supplementary_fraction_le2mm": 0.8581512490141932
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2597004,
+          "excluded_ge20mm": 11611,
+          "excluded_fraction_of_queried": 0.004451020944064187,
+          "reported_under20mm": {
+            "mean_mm": 1.5370613907605575,
+            "median_mm": 1.128038279145634,
+            "p90_mm": 2.9632293334513946,
+            "p95_mm": 4.067789056855195,
+            "maximum_mm": 19.999729847662486
+          },
+          "full_untruncated": {
+            "mean_mm": 1.6581345895316961,
+            "median_mm": 1.1335839184303893,
+            "p90_mm": 3.021053261567791,
+            "p95_mm": 4.241304458585952,
+            "maximum_mm": 77.74515989178651
+          },
+          "supplementary_fraction_le1mm": 0.4462003783616977,
+          "supplementary_fraction_le2mm": 0.7760386258608495
+        },
+        "overall_mean_mm": 1.3184464463259276,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.5861279786829702,
+            "recall": 0.4462003783616977,
+            "fscore": 0.5066808909626848
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.8581512490141932,
+            "recall": 0.7760386258608495,
+            "fscore": 0.8150319939005474
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 1727108,
+          "reconstruction_expanded_BB_for_completeness_target": 1725698,
+          "reconstruction_ObsMask_for_accuracy_query": 1228689,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 9829640,
+          "sha256": "e1c6c6feb2cbcc36583862af670ffbe28fb543e31c06c0b836d1e95ee393e898"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 9829640,
+          "sha256": "07f2843187be9eb0cdc56504c7223ad6dc8f14475ee04a8274af538cd0feaf4d"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "34b6e0a159a000ea2022853b92b12d26cce9d7b4fb87550640508814f90aafcb"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 41450720,
+          "sha256": "18724effce89070da40a4295b5409177b13ddbb93cd77ee915115d01d2109fe5"
+        }
+      }
+    },
+    "DA349-ray": {
+      "sampling": {
+        "input_vertices": 331269,
+        "input_faces": 661268,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 2632028,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1342564,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1342564,
+          "excluded_ge20mm": 0,
+          "excluded_fraction_of_queried": 0.0,
+          "reported_under20mm": {
+            "mean_mm": 1.2141617545883168,
+            "median_mm": 0.9160776192209341,
+            "p90_mm": 2.5069929297655027,
+            "p95_mm": 3.2268351403702433,
+            "maximum_mm": 17.167718246814655
+          },
+          "full_untruncated": {
+            "mean_mm": 1.2141617545883168,
+            "median_mm": 0.9160776192209341,
+            "p90_mm": 2.5069929297655027,
+            "p95_mm": 3.2268351403702433,
+            "maximum_mm": 17.167718246814655
+          },
+          "supplementary_fraction_le1mm": 0.5360034977848356,
+          "supplementary_fraction_le2mm": 0.8269110448365963
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2599563,
+          "excluded_ge20mm": 9052,
+          "excluded_fraction_of_queried": 0.00347004061542236,
+          "reported_under20mm": {
+            "mean_mm": 1.5690850889858778,
+            "median_mm": 1.2445879063614895,
+            "p90_mm": 2.8139982025304096,
+            "p95_mm": 3.397826308196435,
+            "maximum_mm": 19.999695503862714
+          },
+          "full_untruncated": {
+            "mean_mm": 1.6467075497853492,
+            "median_mm": 1.2491998399529842,
+            "p90_mm": 2.8391807756399787,
+            "p95_mm": 3.4639665206953185,
+            "maximum_mm": 52.930435665052435
+          },
+          "supplementary_fraction_le1mm": 0.40081269179238793,
+          "supplementary_fraction_le2mm": 0.7411910151555519
+        },
+        "overall_mean_mm": 1.3916234217870973,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.5360034977848356,
+            "recall": 0.40081269179238793,
+            "fscore": 0.4586534843174073
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.8269110448365963,
+            "recall": 0.7411910151555519,
+            "fscore": 0.7817080946489462
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 1998450,
+          "reconstruction_expanded_BB_for_completeness_target": 1991140,
+          "reconstruction_ObsMask_for_accuracy_query": 1342564,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 10740640,
+          "sha256": "8633afd58d92180a1e5e5fcb67cf30b70d5756e412f29898919ab603b5d781db"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 10740640,
+          "sha256": "888e4e191d993969bc06a035b52ccdefff6cd4ee51afd846b9dbee9d5f1290a8"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "9d69d9f0eea420d7b3dd6c2831850bdfe086d6f90854d42886f21db19aca17df"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 47962928,
+          "sha256": "e95976435a66d27cc449b0f5696f03c43c74a2b2a8d02ec5315e1878b1b91940"
+        }
+      }
+    },
+    "DA349-Cplanes": {
+      "sampling": {
+        "input_vertices": 327922,
+        "input_faces": 654598,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 2628539,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1346230,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1346230,
+          "excluded_ge20mm": 0,
+          "excluded_fraction_of_queried": 0.0,
+          "reported_under20mm": {
+            "mean_mm": 1.168107790980559,
+            "median_mm": 0.878140879041819,
+            "p90_mm": 2.415839598907086,
+            "p95_mm": 3.158808659801881,
+            "maximum_mm": 17.114576201000173
+          },
+          "full_untruncated": {
+            "mean_mm": 1.168107790980559,
+            "median_mm": 0.878140879041819,
+            "p90_mm": 2.415839598907086,
+            "p95_mm": 3.158808659801881,
+            "maximum_mm": 17.114576201000173
+          },
+          "supplementary_fraction_le1mm": 0.5544580049471487,
+          "supplementary_fraction_le2mm": 0.8388544305207877
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2598672,
+          "excluded_ge20mm": 9943,
+          "excluded_fraction_of_queried": 0.0038116011753363374,
+          "reported_under20mm": {
+            "mean_mm": 1.5268276372575613,
+            "median_mm": 1.1847768118488413,
+            "p90_mm": 2.753465551282331,
+            "p95_mm": 3.3512193221613478,
+            "maximum_mm": 19.9994071803815
+          },
+          "full_untruncated": {
+            "mean_mm": 1.6124295963742379,
+            "median_mm": 1.1894601924699502,
+            "p90_mm": 2.781761498556483,
+            "p95_mm": 3.4293663677626025,
+            "maximum_mm": 51.95332015649658
+          },
+          "supplementary_fraction_le1mm": 0.42056110234741423,
+          "supplementary_fraction_le2mm": 0.757469768440341
+        },
+        "overall_mean_mm": 1.3474677141190603,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.5544580049471487,
+            "recall": 0.42056110234741423,
+            "fscore": 0.4783156925261648
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.8388544305207877,
+            "recall": 0.757469768440341,
+            "fscore": 0.7960875010918852
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 1996954,
+          "reconstruction_expanded_BB_for_completeness_target": 1989460,
+          "reconstruction_ObsMask_for_accuracy_query": 1346230,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 10769968,
+          "sha256": "2a5abb2498a05dc3318dd066f0c58a1f973c695b36b17584c80ed03d37aafbbb"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 10769968,
+          "sha256": "d2f81bc74864b6421544cd4db9c0e61a41428a56885e4a4f317fc00c995a5f1d"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "6aa2d2cc2994df90f3a636722727585f12ba54b6590c9a48e71fe154e7adeaa8"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 47927024,
+          "sha256": "3385e0ba4996e69391f7122867fe6bcad62d77d2c936385690bd7d85f5028bbb"
+        }
+      }
+    },
+    "A49-Cplanes": {
+      "sampling": {
+        "input_vertices": 213126,
+        "input_faces": 424760,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 2807414,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1397746,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1328900,
+          "excluded_ge20mm": 68846,
+          "excluded_fraction_of_queried": 0.049255014859638305,
+          "reported_under20mm": {
+            "mean_mm": 2.6157540173443907,
+            "median_mm": 1.6560646316651755,
+            "p90_mm": 5.811807054600615,
+            "p95_mm": 7.383254557831446,
+            "maximum_mm": 19.99987664392642
+          },
+          "full_untruncated": {
+            "mean_mm": 3.898427328295202,
+            "median_mm": 1.7975211055491969,
+            "p90_mm": 7.191502557494141,
+            "p95_mm": 19.377649973710916,
+            "maximum_mm": 42.31908054034683
+          },
+          "supplementary_fraction_le1mm": 0.3321218590502137,
+          "supplementary_fraction_le2mm": 0.531182346434903
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2597532,
+          "excluded_ge20mm": 11083,
+          "excluded_fraction_of_queried": 0.004248614686337386,
+          "reported_under20mm": {
+            "mean_mm": 2.90358442271682,
+            "median_mm": 2.04432249095442,
+            "p90_mm": 6.539852745112077,
+            "p95_mm": 8.112012175748948,
+            "maximum_mm": 19.99993868314434
+          },
+          "full_untruncated": {
+            "mean_mm": 3.0221223016832126,
+            "median_mm": 2.056508852493368,
+            "p90_mm": 6.630828434736945,
+            "p95_mm": 8.330041070673223,
+            "maximum_mm": 89.05102744669517
+          },
+          "supplementary_fraction_le1mm": 0.26415320006976883,
+          "supplementary_fraction_le2mm": 0.48992434682772273
+        },
+        "overall_mean_mm": 2.7596692200306054,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.3321218590502137,
+            "recall": 0.26415320006976883,
+            "fscore": 0.2942636977327653
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.531182346434903,
+            "recall": 0.48992434682772273,
+            "fscore": 0.5097198281837219
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 2145894,
+          "reconstruction_expanded_BB_for_completeness_target": 2144308,
+          "reconstruction_ObsMask_for_accuracy_query": 1397746,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 11182096,
+          "sha256": "4cb67c16d7ba48d4776afafa220bfde4049c49d92ae5d59989fbfda5bfcb1ab2"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 11182096,
+          "sha256": "6517bf9788d2dfaa62b066c73718f6353a2e60fbb55955edef2486fff24ae1c5"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "5e30052649d183a015c9ad9d43fdd38fbed6d448b64f1badeb1a9d6de765b712"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 51501584,
+          "sha256": "ce2b47b7346104e9951077655bff332f0036827af199a4d09a90195b1afbf287"
+        }
+      }
+    },
+    "DA349-fixed-dense": {
+      "sampling": {
+        "input_vertices": 367137,
+        "input_faces": 732975,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 2609690,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1314265,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1314265,
+          "excluded_ge20mm": 0,
+          "excluded_fraction_of_queried": 0.0,
+          "reported_under20mm": {
+            "mean_mm": 1.1856440487543998,
+            "median_mm": 0.9006455064233336,
+            "p90_mm": 2.432361234975796,
+            "p95_mm": 3.179215207582978,
+            "maximum_mm": 16.880408869540133
+          },
+          "full_untruncated": {
+            "mean_mm": 1.1856440487543998,
+            "median_mm": 0.9006455064233336,
+            "p90_mm": 2.432361234975796,
+            "p95_mm": 3.179215207582978,
+            "maximum_mm": 16.880408869540133
+          },
+          "supplementary_fraction_le1mm": 0.5436042198491172,
+          "supplementary_fraction_le2mm": 0.8332003058743861
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2598723,
+          "excluded_ge20mm": 9892,
+          "excluded_fraction_of_queried": 0.0037920505708968167,
+          "reported_under20mm": {
+            "mean_mm": 1.5345097203708344,
+            "median_mm": 1.1944828964787406,
+            "p90_mm": 2.7736072518946604,
+            "p95_mm": 3.3828784738679567,
+            "maximum_mm": 19.999829741424357
+          },
+          "full_untruncated": {
+            "mean_mm": 1.619731254323863,
+            "median_mm": 1.1992342086519079,
+            "p90_mm": 2.802049715928096,
+            "p95_mm": 3.463377068107758,
+            "maximum_mm": 52.098892452595884
+          },
+          "supplementary_fraction_le1mm": 0.41724171638973173,
+          "supplementary_fraction_le2mm": 0.75415728269599
+        },
+        "overall_mean_mm": 1.3600768845626172,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.5436042198491172,
+            "recall": 0.41724171638973173,
+            "fscore": 0.472113892918968
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.8332003058743861,
+            "recall": 0.75415728269599,
+            "fscore": 0.7917108068707053
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 1959227,
+          "reconstruction_expanded_BB_for_completeness_target": 1951969,
+          "reconstruction_ObsMask_for_accuracy_query": 1314265,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 10514248,
+          "sha256": "05a609024ae62c83e4e848fe6f1ac27a7c06a1d86470fdf4bf0d62bd6b92a5e0"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 10514248,
+          "sha256": "2fb1ef0999dbe55a3be3b2d505d1979447907e24c13cb50eb1e8115532257f52"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "50ef6d4e7b87daf1efcab962d0cdfe2448e0893b0a57fb71ddd1e0bcb6ef02ea"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 47021576,
+          "sha256": "1dbab6eb356b99909a46cc1e326e684dd4ff183e7afb698d36a4d525ff707275"
+        }
+      }
+    },
+    "DA349-fused-cloud": {
+      "sampling": {
+        "input_points": 970397,
+        "raw_point_samples": 970397
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 828755,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 828755,
+          "excluded_ge20mm": 0,
+          "excluded_fraction_of_queried": 0.0,
+          "reported_under20mm": {
+            "mean_mm": 1.0015097148991314,
+            "median_mm": 0.7857221577724925,
+            "p90_mm": 2.1043032087225946,
+            "p95_mm": 2.5608553103449045,
+            "maximum_mm": 17.237347600053127
+          },
+          "full_untruncated": {
+            "mean_mm": 1.0015097148991314,
+            "median_mm": 0.7857221577724925,
+            "p90_mm": 2.1043032087225946,
+            "p95_mm": 2.5608553103449045,
+            "maximum_mm": 17.237347600053127
+          },
+          "supplementary_fraction_le1mm": 0.6003101037097816,
+          "supplementary_fraction_le2mm": 0.8836133718650264
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2601296,
+          "excluded_ge20mm": 7319,
+          "excluded_fraction_of_queried": 0.0028057034096637488,
+          "reported_under20mm": {
+            "mean_mm": 0.8449524441289985,
+            "median_mm": 0.5005045509207391,
+            "p90_mm": 1.4753385159595958,
+            "p95_mm": 1.9783316571426615,
+            "maximum_mm": 19.99925518568581
+          },
+          "full_untruncated": {
+            "mean_mm": 0.9088828318449816,
+            "median_mm": 0.5016778073736715,
+            "p90_mm": 1.4929386889420837,
+            "p95_mm": 2.023427583367265,
+            "maximum_mm": 47.277154431268194
+          },
+          "supplementary_fraction_le1mm": 0.7940090814474348,
+          "supplementary_fraction_le2mm": 0.9486512958025619
+        },
+        "overall_mean_mm": 0.923231079514065,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.6003101037097816,
+            "recall": 0.7940090814474348,
+            "fscore": 0.6837052507119783
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.8836133718650264,
+            "recall": 0.9486512958025619,
+            "fscore": 0.9149780432924912
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 925636,
+          "reconstruction_expanded_BB_for_completeness_target": 925353,
+          "reconstruction_ObsMask_for_accuracy_query": 828755,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "arrays": {
+        "accuracy_distance_mm.npy": {
+          "bytes": 6630168,
+          "sha256": "35721f75eee48c6f6c6f151769392e4080af2e2d172e7bfbb160e71013f20c6f"
+        },
+        "accuracy_reconstruction_indices.npy": {
+          "bytes": 6630168,
+          "sha256": "eca9e4f0d67bb97188a5b261bdeff93fc20cd2b45e39b1ae468bdd270ff01566"
+        },
+        "completeness_distance_mm.npy": {
+          "bytes": 20869048,
+          "sha256": "3dc0999d4431b69b835b4d1802373f8955c4bf3f6cb65b02393aa16b6de83d4d"
+        },
+        "reconstruction_thinned_mm.npy": {
+          "bytes": 22215392,
+          "sha256": "42909e00b1fa4861f3d6ed4a8afe96b5d6d746fab66a6ed26b9f2705897d8ddf"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Calibration and geometry scoring, verified on CPython 3.12.14 / Windows x64.
+numpy==2.5.2
+opencv-python==5.0.0.93
+scipy==1.18.1
+plyfile==1.1.5

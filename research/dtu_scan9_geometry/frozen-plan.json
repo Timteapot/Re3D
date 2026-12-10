@@ -1,0 +1,1958 @@
+{
+  "schema": "re3d-dtu-scan9-portable-plan-v1",
+  "scan": 9,
+  "frozen_at": "2026-11-06T16:39:37.197852+00:00",
+  "original_plan": {
+    "root": "archive",
+    "path": ".cache/scan9-official-eval-20261106-v1/evaluation-plan.json",
+    "bytes": 5499,
+    "sha256": "203651f08e282bca6b77bf3f3b0f3d18504671e75d6ae61c4e5413380e10c6b8"
+  },
+  "original_protocol": {
+    "root": "archive",
+    "path": "outputs/scan9-official-geometry-eval-20261106-v1/protocol.json",
+    "bytes": 70043,
+    "sha256": "1e7e3f4704cf6bbb1a2ca875e4adf1b691ac16b64e235f8e9f2cbddc9063f22c"
+  },
+  "scope": "Evaluate preserved existing geometry only. No inference/reconstruction/platform changes or parameter sweep.",
+  "candidate_selection": "Four already-generated distinct hypotheses: DA3 camera-ray export, DA3/A-v4 C-plane correction, DA3 fixed-cloud meshing. Not a grid search; fused cloud is separate stage evidence, not a surface ranking.",
+  "sources": {
+    "official": "https://roboimagedata.compute.dtu.dk/?page_id=36",
+    "official_archive": "https://roboimagedata2.compute.dtu.dk/data/MVS/SampleSet.zip",
+    "author_code": "https://github.com/jzhangbs/DTUeval-python/blob/45b4fecbe02e8333f6653c6b655c3160eb8404a4/eval.py",
+    "author_code_git_blob": "2cd40f441d3623496a45d44c6acf3b3cee36000a",
+    "author_readme": "https://github.com/jzhangbs/DTUeval-python/blob/45b4fecbe02e8333f6653c6b655c3160eb8404a4/README.md"
+  },
+  "settings": {
+    "profile": "dtu2014_jzhangbs_python",
+    "spacing_mm": 0.2,
+    "outlier_exclusive_mm": 20,
+    "patch_mm": 60,
+    "seed": 20261106,
+    "query_workers": 16,
+    "max_sampled_points": 20000000
+  },
+  "gt": {
+    "points": {
+      "root": "reference",
+      "path": "gt/Points/Points/stl/stl009_total.ply",
+      "bytes": 89633687,
+      "sha256": "472ebff7731b0149a7cb906ffc0f10e66fa42cd04b585a6b999944333796100a"
+    },
+    "obs_mask": {
+      "root": "reference",
+      "path": "gt/SampleSet/SampleSet/MVS Data/ObsMask/ObsMask9_10.mat",
+      "bytes": 616744,
+      "sha256": "17a91d3575d0c76692b9e1fccb6ea3d8c02749a595409a7ea890f97f647ff12c"
+    },
+    "plane": {
+      "root": "reference",
+      "path": "gt/SampleSet/SampleSet/MVS Data/ObsMask/Plane9.mat",
+      "bytes": 207,
+      "sha256": "4f5c878ab3ac820f3dfba37cba15f1cc53485de5c026c1e5ecb92f1d337e28c0"
+    },
+    "asset_receipt": {
+      "root": "reference",
+      "path": "gt_cache/gt-acquisition-summary.json",
+      "bytes": 16136,
+      "sha256": "71ff44f8a94c472edb4fcc794d1a08d6e63030d1c0fb93d8cb73ed69932de95d"
+    },
+    "official_readme": {
+      "root": "reference",
+      "path": "gt/SampleSet/SampleSet/ReadMe.txt",
+      "bytes": 3648,
+      "sha256": "2d437c34541be6110f2bbfafb399681e823d8ed775f461575e9ba941a3e08ea3"
+    },
+    "official_matlab": {
+      "BaseEvalMain_web.m": {
+        "root": "reference",
+        "path": "gt/SampleSet/SampleSet/Matlab evaluation code/BaseEvalMain_web.m",
+        "bytes": 2288,
+        "sha256": "f63f79138bc3039e7b9ce2768b1dda31d94fb4849d08dd4b9afffb101dd03487"
+      },
+      "PointCompareMain.m": {
+        "root": "reference",
+        "path": "gt/SampleSet/SampleSet/Matlab evaluation code/PointCompareMain.m",
+        "bytes": 2103,
+        "sha256": "bf8c6ba59e3a6b4aaf175a7ebdde3e8f87cb9ea78cf7ef387e5a12ba717e3e58"
+      },
+      "ComputeStat_web.m": {
+        "root": "reference",
+        "path": "gt/SampleSet/SampleSet/Matlab evaluation code/ComputeStat_web.m",
+        "bytes": 2414,
+        "sha256": "4fb782bd65c9046aba2025792d44377efa6153e7df983e5683550544ca9158a9"
+      },
+      "reducePts_haa.m": {
+        "root": "reference",
+        "path": "gt/SampleSet/SampleSet/Matlab evaluation code/reducePts_haa.m",
+        "bytes": 900,
+        "sha256": "e0e2592ccbef07581af8f3021fe071c9b1111f1e516ae937a7215ed4f1069d62"
+      },
+      "MaxDistCP.m": {
+        "root": "reference",
+        "path": "gt/SampleSet/SampleSet/Matlab evaluation code/MaxDistCP.m",
+        "bytes": 1444,
+        "sha256": "17194c53f20dc4f8d8107ee38553ce3757fa1ab0e6616d4d08990790e8d0ca22"
+      }
+    }
+  },
+  "alignments": {
+    "colmap9": {
+      "estimated_cameras": {
+        "root": "archive",
+        "path": "work/da3-large11-scan9-9v-20261105-v1/shared/cameras_refined.npz",
+        "bytes": 1598,
+        "sha256": "624163cb5eca9317a781e9f2652ecebdb68a2dbae7db53c5d19a2d7e38335b61"
+      },
+      "matched_names": null,
+      "fit": {
+        "schema": "re3d-dtu-camera-only-sim3-v1",
+        "method": "equal-weight Umeyama fit of all matched camera centres; proper rotation; no surface ICP",
+        "source_units": "SfM arbitrary",
+        "target_units": "mm",
+        "target_coordinate_frame": "DTU_STL_left_camera",
+        "matched_names": [
+          "00000007.jpg",
+          "00000008.jpg",
+          "00000009.jpg",
+          "00000014.jpg",
+          "00000015.jpg",
+          "00000016.jpg",
+          "00000022.jpg",
+          "00000023.jpg",
+          "00000024.jpg"
+        ],
+        "matched_camera_count": 9,
+        "outlier_rejection": false,
+        "transform_4x4_estimated_to_official_mm": [
+          [
+            14.43448345850847,
+            18.698911130049563,
+            -35.88770197416128,
+            500.7521164221383
+          ],
+          [
+            -32.009649194154896,
+            28.587253413717292,
+            2.020406859202706,
+            -58.71554377542156
+          ],
+          [
+            24.75800454202336,
+            26.058595663620927,
+            23.535537943432107,
+            240.1428563774791
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "scale_mm_per_estimated_unit": 42.96429614400386,
+        "rotation_estimated_to_official": [
+          [
+            0.33596462071968475,
+            0.4352197710251376,
+            -0.8352912812507416
+          ],
+          [
+            -0.7450290605685204,
+            0.6653723202610164,
+            0.04702525214030943
+          ],
+          [
+            0.5762460173685078,
+            0.6065174575717491,
+            0.5477929363615736
+          ]
+        ],
+        "translation_mm": [
+          500.7521164221383,
+          -58.71554377542156,
+          240.1428563774791
+        ],
+        "center_residual_mm": {
+          "mean": 0.7791354358644534,
+          "median": 0.7387251567153719,
+          "p90": 1.1185934411963503,
+          "maximum": 1.2462606512153314,
+          "rms": 0.8354274221815836
+        },
+        "orientation_residual_degrees": {
+          "mean": 0.6642533083052702,
+          "median": 0.6578629677845171,
+          "p90": 0.7213678898873658,
+          "maximum": 0.7257019316492507,
+          "rms": 0.6661918325319132
+        },
+        "per_camera": [
+          {
+            "name": "00000007.jpg",
+            "center_residual_mm": 1.086676638691605,
+            "orientation_residual_degrees": 0.5816695467301032,
+            "estimated_center_aligned_mm": [
+              450.10155586145515,
+              -215.46156204597705,
+              206.28897647099666
+            ],
+            "official_center_mm": [
+              450.59219844356187,
+              -215.83627674194418,
+              207.1832498466084
+            ],
+            "focal_ratio_estimated_over_official": [
+              0.99601859674646,
+              0.9989515281985598
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.206405992567966,
+              -19.069121800386256
+            ]
+          },
+          {
+            "name": "00000008.jpg",
+            "center_residual_mm": 1.0408247503473724,
+            "orientation_residual_degrees": 0.6101797316719061,
+            "estimated_center_aligned_mm": [
+              437.49296498025313,
+              -99.53443480834127,
+              157.57940073529826
+            ],
+            "official_center_mm": [
+              438.3249335228502,
+              -99.1502387159036,
+              158.0728962951772
+            ],
+            "focal_ratio_estimated_over_official": [
+              0.996018526611854,
+              0.9989517502367679
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20533531385422,
+              -19.071655730809994
+            ]
+          },
+          {
+            "name": "00000009.jpg",
+            "center_residual_mm": 0.7923439125446184,
+            "orientation_residual_degrees": 0.704029731795138,
+            "estimated_center_aligned_mm": [
+              383.2436076734527,
+              2.1914733050847275,
+              109.80816324486256
+            ],
+            "official_center_mm": [
+              383.0557691983328,
+              2.9334862663394,
+              109.60336493348956
+            ],
+            "focal_ratio_estimated_over_official": [
+              0.996018788429507,
+              0.9989517100430564
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20730910028908,
+              -19.070220168536025
+            ]
+          },
+          {
+            "name": "00000014.jpg",
+            "center_residual_mm": 0.736280097456533,
+            "orientation_residual_degrees": 0.7257019316492507,
+            "estimated_center_aligned_mm": [
+              474.12723613587116,
+              45.07133893030052,
+              188.69228441875597
+            ],
+            "official_center_mm": [
+              473.71367109811797,
+              45.58038776136325,
+              188.35770762779092
+            ],
+            "focal_ratio_estimated_over_official": [
+              0.9960188006697738,
+              0.9989518074650657
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20587806943979,
+              -19.06953763493982
+            ]
+          },
+          {
+            "name": "00000015.jpg",
+            "center_residual_mm": 0.49565127839825285,
+            "orientation_residual_degrees": 0.6355682929530855,
+            "estimated_center_aligned_mm": [
+              519.3121307758671,
+              -59.48008204401756,
+              236.74048700280497
+            ],
+            "official_center_mm": [
+              519.6753092434166,
+              -59.39914652931241,
+              237.06793323189558
+            ],
+            "focal_ratio_estimated_over_official": [
+              0.9960184563816132,
+              0.9989514453735066
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20588269036466,
+              -19.069170193699733
+            ]
+          },
+          {
+            "name": "00000016.jpg",
+            "center_residual_mm": 0.7387251567153719,
+            "orientation_residual_degrees": 0.6267599432568757,
+            "estimated_center_aligned_mm": [
+              531.2665353235831,
+              -173.32156547649117,
+              284.60169454751235
+            ],
+            "official_center_mm": [
+              531.1950113490991,
+              -173.99636833337402,
+              284.89365393266877
+            ],
+            "focal_ratio_estimated_over_official": [
+              0.9960185519978676,
+              0.998951826997208
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.205008632438762,
+              -19.071936683499757
+            ]
+          },
+          {
+            "name": "00000022.jpg",
+            "center_residual_mm": 1.2462606512153314,
+            "orientation_residual_degrees": 0.7162232494596605,
+            "estimated_center_aligned_mm": [
+              593.8218540576655,
+              -119.35293041616825,
+              373.5125325961835
+            ],
+            "official_center_mm": [
+              593.2589660164867,
+              -119.98253001061437,
+              372.59605727489065
+            ],
+            "focal_ratio_estimated_over_official": [
+              0.996018060350263,
+              0.9989510172531516
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20625369606978,
+              -19.069058489786812
+            ]
+          },
+          {
+            "name": "00000023.jpg",
+            "center_residual_mm": 0.19319946854101225,
+            "orientation_residual_degrees": 0.6578629677845171,
+            "estimated_center_aligned_mm": [
+              579.7191508358276,
+              -6.593859669137792,
+              325.97823498231696
+            ],
+            "official_center_mm": [
+              579.7115703829461,
+              -6.779324286822853,
+              325.92464909830284
+            ],
+            "focal_ratio_estimated_over_official": [
+              0.9960183317254407,
+              0.9989516122548348
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.203475342099978,
+              -19.069966437696962
+            ]
+          },
+          {
+            "name": "00000024.jpg",
+            "center_residual_mm": 0.6822569688699831,
+            "orientation_residual_degrees": 0.7202843794468945,
+            "estimated_center_aligned_mm": [
+              537.6840121552688,
+              98.04172824595369,
+              278.0839333985806
+            ],
+            "official_center_mm": [
+              537.2416185444332,
+              98.1901166114748,
+              277.5861951564879
+            ],
+            "focal_ratio_estimated_over_official": [
+              0.9960183776391193,
+              0.9989516337855214
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20380830514864,
+              -19.07007806234469
+            ]
+          }
+        ],
+        "estimated_cameras": {
+          "root": "archive",
+          "path": "work/da3-large11-scan9-9v-20261105-v1/shared/cameras_refined.npz",
+          "bytes": 1598,
+          "sha256": "624163cb5eca9317a781e9f2652ecebdb68a2dbae7db53c5d19a2d7e38335b61"
+        },
+        "official_cameras": {
+          "root": "reference",
+          "path": "calibration/cameras_official_matched.npz",
+          "bytes": 20724,
+          "sha256": "1d7f60f1af40f77a79a26d1142a8e4a9782e0aae0772458057bcad317aae9b06"
+        },
+        "alignment_implementation": {
+          "root": "archive",
+          "path": "scripts/align_scan9_official_cameras.py",
+          "bytes": 7778,
+          "sha256": "82d1d099cd68fe8746b050b9c4af6bbd6a091dd828a2db87041f60e7496ef7e5"
+        },
+        "boundary": "Coordinate alignment only; photo identity must be independently verified. Camera residuals are diagnostics, not geometry accuracy. All models in this gauge must use this same frozen transform."
+      }
+    },
+    "colmap49": {
+      "estimated_cameras": {
+        "root": "archive",
+        "path": "work/da3-large11-scan9-49v-20261105-v1/shared/cameras_refined.npz",
+        "bytes": 5474,
+        "sha256": "38b9434f673d183e313ca69525220782fed6a57f6782079c583b4812fa47cd86"
+      },
+      "matched_names": null,
+      "fit": {
+        "schema": "re3d-dtu-camera-only-sim3-v1",
+        "method": "equal-weight Umeyama fit of all matched camera centres; proper rotation; no surface ICP",
+        "source_units": "SfM arbitrary",
+        "target_units": "mm",
+        "target_coordinate_frame": "DTU_STL_left_camera",
+        "matched_names": [
+          "00000000.jpg",
+          "00000001.jpg",
+          "00000002.jpg",
+          "00000003.jpg",
+          "00000004.jpg",
+          "00000005.jpg",
+          "00000006.jpg",
+          "00000007.jpg",
+          "00000008.jpg",
+          "00000009.jpg",
+          "00000010.jpg",
+          "00000011.jpg",
+          "00000012.jpg",
+          "00000013.jpg",
+          "00000014.jpg",
+          "00000015.jpg",
+          "00000016.jpg",
+          "00000017.jpg",
+          "00000018.jpg",
+          "00000019.jpg",
+          "00000020.jpg",
+          "00000021.jpg",
+          "00000022.jpg",
+          "00000023.jpg",
+          "00000024.jpg",
+          "00000025.jpg",
+          "00000026.jpg",
+          "00000027.jpg",
+          "00000028.jpg",
+          "00000029.jpg",
+          "00000030.jpg",
+          "00000031.jpg",
+          "00000032.jpg",
+          "00000033.jpg",
+          "00000034.jpg",
+          "00000035.jpg",
+          "00000036.jpg",
+          "00000037.jpg",
+          "00000038.jpg",
+          "00000039.jpg",
+          "00000040.jpg",
+          "00000041.jpg",
+          "00000042.jpg",
+          "00000043.jpg",
+          "00000044.jpg",
+          "00000045.jpg",
+          "00000046.jpg",
+          "00000047.jpg",
+          "00000048.jpg"
+        ],
+        "matched_camera_count": 49,
+        "outlier_rejection": false,
+        "transform_4x4_estimated_to_official_mm": [
+          [
+            82.91112207116689,
+            0.8100616079964129,
+            -42.20057892892813,
+            464.11932313698486
+          ],
+          [
+            -26.882141556122477,
+            72.72707543591275,
+            -51.41908389636114,
+            -1.83059337422924
+          ],
+          [
+            32.54067496383623,
+            58.016510784221424,
+            65.04604656831694,
+            313.2204521659107
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "scale_mm_per_estimated_unit": 93.03654779088362,
+        "rotation_estimated_to_official": [
+          [
+            0.891167224492514,
+            0.008706918165291044,
+            -0.45359141037543144
+          ],
+          [
+            -0.2889417352043729,
+            0.781704364175033,
+            -0.5526761806761659
+          ],
+          [
+            0.34976227876573035,
+            0.6235883871639775,
+            0.6991451006385108
+          ]
+        ],
+        "translation_mm": [
+          464.11932313698486,
+          -1.83059337422924,
+          313.2204521659107
+        ],
+        "center_residual_mm": {
+          "mean": 0.8257462205381548,
+          "median": 0.8010295475791668,
+          "p90": 1.3495197675179436,
+          "maximum": 1.7459453124156004,
+          "rms": 0.9315951115028329
+        },
+        "orientation_residual_degrees": {
+          "mean": 0.6435270806484163,
+          "median": 0.6529857916099393,
+          "p90": 0.7035907000883739,
+          "maximum": 0.7774712873257277,
+          "rms": 0.6462551599757933
+        },
+        "per_camera": [
+          {
+            "name": "00000000.jpg",
+            "center_residual_mm": 0.2971179446797793,
+            "orientation_residual_degrees": 0.6168761060106014,
+            "estimated_center_aligned_mm": [
+              190.5950103768862,
+              -1.2241849273073901,
+              24.426305931841114
+            ],
+            "official_center_mm": [
+              190.8334619493168,
+              -1.1601863796147927,
+              24.261005881782623
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000256508143304,
+              1.002071424834792
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.205273256239252,
+              -19.070917573494285
+            ]
+          },
+          {
+            "name": "00000001.jpg",
+            "center_residual_mm": 1.1167813806029316,
+            "orientation_residual_degrees": 0.5984308355921524,
+            "estimated_center_aligned_mm": [
+              295.860251486378,
+              -65.25408892669981,
+              62.89385697415162
+            ],
+            "official_center_mm": [
+              296.43283858146094,
+              -64.31180625812074,
+              62.71652101304568
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000257806226516,
+              1.0020714715519252
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.2043296532064,
+              -19.06864823811202
+            ]
+          },
+          {
+            "name": "00000002.jpg",
+            "center_residual_mm": 1.317045027809641,
+            "orientation_residual_degrees": 0.5603231110837148,
+            "estimated_center_aligned_mm": [
+              351.99512998356636,
+              -170.96924505234296,
+              112.12030265358473
+            ],
+            "official_center_mm": [
+              353.01764011464576,
+              -170.38749090120473,
+              112.71245360119144
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000250266543185,
+              1.0020706873217264
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.206221275948337,
+              -19.070353816355237
+            ]
+          },
+          {
+            "name": "00000003.jpg",
+            "center_residual_mm": 1.7347167250640212,
+            "orientation_residual_degrees": 0.5097013152913217,
+            "estimated_center_aligned_mm": [
+              343.505833900056,
+              -291.45644043682717,
+              160.01684613872857
+            ],
+            "official_center_mm": [
+              344.27636123789273,
+              -292.01212819920653,
+              161.46830776364496
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000259017993567,
+              1.0020717178817053
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20401692115024,
+              -19.06997315245792
+            ]
+          },
+          {
+            "name": "00000004.jpg",
+            "center_residual_mm": 1.2490694732428853,
+            "orientation_residual_degrees": 0.5425256734560944,
+            "estimated_center_aligned_mm": [
+              272.3299807188067,
+              -394.46552607491884,
+              193.54409355196339
+            ],
+            "official_center_mm": [
+              272.13270531502525,
+              -394.8082363780307,
+              194.72891700387135
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000257221239102,
+              1.002071418024484
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20590715301853,
+              -19.07070782533799
+            ]
+          },
+          {
+            "name": "00000005.jpg",
+            "center_residual_mm": 0.9909324353544638,
+            "orientation_residual_degrees": 0.6471990824121722,
+            "estimated_center_aligned_mm": [
+              346.90582595048085,
+              -427.39327226570043,
+              280.25675425279815
+            ],
+            "official_center_mm": [
+              345.91504816218156,
+              -427.3890349834485,
+              280.2737398669886
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000254511829538,
+              1.0020713692930519
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.204069658040112,
+              -19.071227748822594
+            ]
+          },
+          {
+            "name": "00000006.jpg",
+            "center_residual_mm": 1.4237522395729985,
+            "orientation_residual_degrees": 0.5414622544074442,
+            "estimated_center_aligned_mm": [
+              418.3235939525911,
+              -328.95410426819836,
+              248.24109117472506
+            ],
+            "official_center_mm": [
+              417.96833896341445,
+              -329.7405431515947,
+              249.37351256936424
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.000025803708427,
+              1.0020713780763386
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.206882130383747,
+              -19.070360586623337
+            ]
+          },
+          {
+            "name": "00000007.jpg",
+            "center_residual_mm": 1.1025756530162252,
+            "orientation_residual_degrees": 0.5598132335019538,
+            "estimated_center_aligned_mm": [
+              450.12407007857877,
+              -215.57854369128273,
+              206.21883158717986
+            ],
+            "official_center_mm": [
+              450.59219844356187,
+              -215.83627674194418,
+              207.1832498466084
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.000025739760599,
+              1.002071269203744
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.206405992567966,
+              -19.069121800386256
+            ]
+          },
+          {
+            "name": "00000008.jpg",
+            "center_residual_mm": 1.150089647418256,
+            "orientation_residual_degrees": 0.572884057363091,
+            "estimated_center_aligned_mm": [
+              437.5081637060151,
+              -99.65652089855655,
+              157.44101686448332
+            ],
+            "official_center_mm": [
+              438.3249335228502,
+              -99.1502387159036,
+              158.0728962951772
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.00002566934383,
+              1.0020714919353806
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20533531385422,
+              -19.071655730809994
+            ]
+          },
+          {
+            "name": "00000009.jpg",
+            "center_residual_mm": 0.859183264848112,
+            "orientation_residual_degrees": 0.6222276864299783,
+            "estimated_center_aligned_mm": [
+              382.7319810499417,
+              2.137750448915865,
+              109.5906516952792
+            ],
+            "official_center_mm": [
+              383.0557691983328,
+              2.9334862663394,
+              109.60336493348956
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000259322148175,
+              1.0020714516161435
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20730910028908,
+              -19.070220168536025
+            ]
+          },
+          {
+            "name": "00000010.jpg",
+            "center_residual_mm": 0.2781847288547138,
+            "orientation_residual_degrees": 0.6485995135676232,
+            "estimated_center_aligned_mm": [
+              292.7618162442452,
+              78.47044611067717,
+              67.8794363622035
+            ],
+            "official_center_mm": [
+              292.74949523777946,
+              78.66695464609975,
+              67.68291834350366
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000254408586013,
+              1.0020713154908842
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.204716204959595,
+              -19.07146452373331
+            ]
+          },
+          {
+            "name": "00000011.jpg",
+            "center_residual_mm": 0.6254720595848146,
+            "orientation_residual_degrees": 0.6843541612677592,
+            "estimated_center_aligned_mm": [
+              184.3827010741241,
+              232.4400944458953,
+              77.95698188153145
+            ],
+            "official_center_mm": [
+              184.32368206493706,
+              231.84107406811748,
+              77.78696235064528
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000261112136017,
+              1.0020716414168023
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.206570467356414,
+              -19.06949281463835
+            ]
+          },
+          {
+            "name": "00000012.jpg",
+            "center_residual_mm": 0.560540449556679,
+            "orientation_residual_degrees": 0.6967159056278363,
+            "estimated_center_aligned_mm": [
+              299.8789056139642,
+              196.73636013577595,
+              105.96131790256928
+            ],
+            "official_center_mm": [
+              299.54695602217566,
+              196.38533144824598,
+              105.67707518123484
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000260222459214,
+              1.002071636309962
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20526679345903,
+              -19.068915976700737
+            ]
+          },
+          {
+            "name": "00000013.jpg",
+            "center_residual_mm": 0.42162034844681995,
+            "orientation_residual_degrees": 0.6910507435318413,
+            "estimated_center_aligned_mm": [
+              398.8030369842449,
+              132.6366290703555,
+              143.82067560524442
+            ],
+            "official_center_mm": [
+              398.5299366713316,
+              132.59465345557646,
+              143.50221370002654
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000261949777531,
+              1.002071898553137
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20458798993559,
+              -19.069320712301874
+            ]
+          },
+          {
+            "name": "00000014.jpg",
+            "center_residual_mm": 0.4965262178031244,
+            "orientation_residual_degrees": 0.6564240392581865,
+            "estimated_center_aligned_mm": [
+              473.70005112393136,
+              45.08487045831352,
+              188.38626255113792
+            ],
+            "official_center_mm": [
+              473.71367109811797,
+              45.58038776136325,
+              188.35770762779092
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.000025944504329,
+              1.0020715493424033
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20587806943979,
+              -19.06953763493982
+            ]
+          },
+          {
+            "name": "00000015.jpg",
+            "center_residual_mm": 1.093205235434038,
+            "orientation_residual_degrees": 0.5593531929274762,
+            "estimated_center_aligned_mm": [
+              518.9559402890784,
+              -59.262418797632506,
+              236.2561995799478
+            ],
+            "official_center_mm": [
+              519.6753092434166,
+              -59.39914652931241,
+              237.06793323189558
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000255988310418,
+              1.0020711861200267
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20588269036466,
+              -19.069170193699733
+            ]
+          },
+          {
+            "name": "00000016.jpg",
+            "center_residual_mm": 1.0767895763247899,
+            "orientation_residual_degrees": 0.5711269020191858,
+            "estimated_center_aligned_mm": [
+              531.093266367126,
+              -173.2704609316844,
+              284.1048686675318
+            ],
+            "official_center_mm": [
+              531.1950113490991,
+              -173.99636833337402,
+              284.89365393266877
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000256948319757,
+              1.0020715689355448
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.205008632438762,
+              -19.071936683499757
+            ]
+          },
+          {
+            "name": "00000017.jpg",
+            "center_residual_mm": 0.6568124503880853,
+            "orientation_residual_degrees": 0.6529857916099393,
+            "estimated_center_aligned_mm": [
+              508.6922334691931,
+              -287.4114112027401,
+              327.81356899990163
+            ],
+            "official_center_mm": [
+              508.14738788195166,
+              -287.7712421655627,
+              327.7423822086937
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000260242132717,
+              1.002071766468001
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.205182884518877,
+              -19.070526059835174
+            ]
+          },
+          {
+            "name": "00000018.jpg",
+            "center_residual_mm": 1.0487958970540912,
+            "orientation_residual_degrees": 0.6857282892762672,
+            "estimated_center_aligned_mm": [
+              454.00384305932346,
+              -392.4063422595572,
+              363.9693429160798
+            ],
+            "official_center_mm": [
+              453.04985748590235,
+              -392.450259232022,
+              363.5358043838691
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.000025388851393,
+              1.0020713119637374
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.203782729171962,
+              -19.070898563108585
+            ]
+          },
+          {
+            "name": "00000019.jpg",
+            "center_residual_mm": 1.7459453124156004,
+            "orientation_residual_degrees": 0.7774712873257277,
+            "estimated_center_aligned_mm": [
+              466.0035043876697,
+              -438.3449889217015,
+              488.64153272030535
+            ],
+            "official_center_mm": [
+              465.5610220495613,
+              -438.3200427062749,
+              486.95277219828216
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000260153513247,
+              1.00207163671809
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20557366421326,
+              -19.069400084221115
+            ]
+          },
+          {
+            "name": "00000020.jpg",
+            "center_residual_mm": 1.411788814150102,
+            "orientation_residual_degrees": 0.7325871068201832,
+            "estimated_center_aligned_mm": [
+              535.1824902536401,
+              -341.3976186839488,
+              456.6027673778895
+            ],
+            "official_center_mm": [
+              534.4751411363033,
+              -341.64675820581897,
+              455.40663428303577
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000255743756312,
+              1.0020713623982385
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20431541486903,
+              -19.069848133953315
+            ]
+          },
+          {
+            "name": "00000021.jpg",
+            "center_residual_mm": 1.692938897700564,
+            "orientation_residual_degrees": 0.7485117400811759,
+            "estimated_center_aligned_mm": [
+              578.5731862103537,
+              -232.96907357558203,
+              417.8406274331761
+            ],
+            "official_center_mm": [
+              577.739718619931,
+              -233.5902418185494,
+              416.5043924609533
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000255178232476,
+              1.0020711767293697
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.206032760405378,
+              -19.070289526487613
+            ]
+          },
+          {
+            "name": "00000022.jpg",
+            "center_residual_mm": 1.0785407408368248,
+            "orientation_residual_degrees": 0.6802866119046556,
+            "estimated_center_aligned_mm": [
+              593.7255888212599,
+              -119.17863033301823,
+              373.1431026076295
+            ],
+            "official_center_mm": [
+              593.2589660164867,
+              -119.98253001061437,
+              372.59605727489065
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000252012063937,
+              1.0020707566626452
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20625369606978,
+              -19.069058489786812
+            ]
+          },
+          {
+            "name": "00000023.jpg",
+            "center_residual_mm": 0.6406546808473518,
+            "orientation_residual_degrees": 0.5955354763730752,
+            "estimated_center_aligned_mm": [
+              579.4175122762267,
+              -6.429774271112532,
+              325.4754464308117
+            ],
+            "official_center_mm": [
+              579.7115703829461,
+              -6.779324286822853,
+              325.92464909830284
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000254736733576,
+              1.0020713535225279
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.203475342099978,
+              -19.069966437696962
+            ]
+          },
+          {
+            "name": "00000024.jpg",
+            "center_residual_mm": 0.18442469004885306,
+            "orientation_residual_degrees": 0.6602944559392934,
+            "estimated_center_aligned_mm": [
+              537.2196635379483,
+              98.18412425077294,
+              277.76921028046155
+            ],
+            "official_center_mm": [
+              537.2416185444332,
+              98.1901166114748,
+              277.5861951564879
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000255197717542,
+              1.0020713751204553
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20380830514864,
+              -19.07007806234469
+            ]
+          },
+          {
+            "name": "00000025.jpg",
+            "center_residual_mm": 0.7332050018085149,
+            "orientation_residual_degrees": 0.7104309551192504,
+            "estimated_center_aligned_mm": [
+              469.6377955362773,
+              189.93587875838097,
+              232.42843864222112
+            ],
+            "official_center_mm": [
+              469.365700176117,
+              189.65619119179144,
+              231.80769025941896
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000254980576482,
+              1.0020713117651687
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.205484571198895,
+              -19.071656293639194
+            ]
+          },
+          {
+            "name": "00000026.jpg",
+            "center_residual_mm": 0.5884237341118512,
+            "orientation_residual_degrees": 0.6985072494100097,
+            "estimated_center_aligned_mm": [
+              379.6172797303549,
+              262.9353365176762,
+              191.81427794718064
+            ],
+            "official_center_mm": [
+              379.37836274975945,
+              262.69105082300564,
+              191.3352313245763
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.000025161189639,
+              1.0020709780128638
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20435538458753,
+              -19.070118286425668
+            ]
+          },
+          {
+            "name": "00000027.jpg",
+            "center_residual_mm": 0.6580183574762958,
+            "orientation_residual_degrees": 0.7018806363306547,
+            "estimated_center_aligned_mm": [
+              272.9315766858608,
+              313.8878599065046,
+              158.50552667070636
+            ],
+            "official_center_mm": [
+              272.54730377661906,
+              313.4458005993526,
+              158.20568327998555
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000259530104472,
+              1.0020716121424873
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.2048282765345,
+              -19.0689288753897
+            ]
+          },
+          {
+            "name": "00000028.jpg",
+            "center_residual_mm": 0.49890664261373224,
+            "orientation_residual_degrees": 0.6817876134771691,
+            "estimated_center_aligned_mm": [
+              168.16732068563675,
+              426.9307963949113,
+              218.03331063512132
+            ],
+            "official_center_mm": [
+              167.8661846716025,
+              426.53623152122054,
+              217.9828775155958
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000252165702335,
+              1.0020707720581647
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.206700387229603,
+              -19.069635322025306
+            ]
+          },
+          {
+            "name": "00000029.jpg",
+            "center_residual_mm": 0.4593262045693232,
+            "orientation_residual_degrees": 0.6865693365986277,
+            "estimated_center_aligned_mm": [
+              284.8792412934487,
+              399.4340344696444,
+              243.03261747115528
+            ],
+            "official_center_mm": [
+              284.65730999209774,
+              399.19563894463255,
+              242.70874306133095
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000257498948164,
+              1.0020713508520898
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.205850312521875,
+              -19.069372121506262
+            ]
+          },
+          {
+            "name": "00000030.jpg",
+            "center_residual_mm": 0.2925657972782785,
+            "orientation_residual_degrees": 0.6735199404721813,
+            "estimated_center_aligned_mm": [
+              391.43644691439863,
+              349.1318209490945,
+              275.8928668743789
+            ],
+            "official_center_mm": [
+              391.32018024436695,
+              349.13349957788944,
+              275.6244008814074
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.000025452679592,
+              1.002071242854885
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20535295158936,
+              -19.07115665186575
+            ]
+          },
+          {
+            "name": "00000031.jpg",
+            "center_residual_mm": 0.20743420872487026,
+            "orientation_residual_degrees": 0.6464364155783472,
+            "estimated_center_aligned_mm": [
+              483.021687986756,
+              278.57986874772445,
+              315.48058158295066
+            ],
+            "official_center_mm": [
+              483.1717280525718,
+              278.60931938521855,
+              315.34040458929445
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.00002526884188,
+              1.0020709326543202
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20588672874601,
+              -19.070069381303938
+            ]
+          },
+          {
+            "name": "00000032.jpg",
+            "center_residual_mm": 0.40406321000944784,
+            "orientation_residual_degrees": 0.6267751836486202,
+            "estimated_center_aligned_mm": [
+              555.527916964741,
+              190.7937908430471,
+              359.79907404274724
+            ],
+            "official_center_mm": [
+              555.6436001405025,
+              191.1084040056866,
+              360.0246910598866
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.000025752563323,
+              1.0020713600075295
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.206384832230015,
+              -19.070147174176327
+            ]
+          },
+          {
+            "name": "00000033.jpg",
+            "center_residual_mm": 0.9036350345427548,
+            "orientation_residual_degrees": 0.6017724970354702,
+            "estimated_center_aligned_mm": [
+              605.702803856346,
+              89.55154548427738,
+              406.9159776525081
+            ],
+            "official_center_mm": [
+              605.9478502613151,
+              90.12192803643303,
+              407.5726147511107
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000258265406405,
+              1.0020716530288856
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20386118899569,
+              -19.069884420790686
+            ]
+          },
+          {
+            "name": "00000034.jpg",
+            "center_residual_mm": 0.21642074392980895,
+            "orientation_residual_degrees": 0.6260673737835928,
+            "estimated_center_aligned_mm": [
+              631.2146458464631,
+              -19.6322072351226,
+              454.55222621491276
+            ],
+            "official_center_mm": [
+              631.2990585135931,
+              -19.73393227779637,
+              454.72358681634773
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000259482349145,
+              1.002071633294184
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.205994680749086,
+              -19.07076918763414
+            ]
+          },
+          {
+            "name": "00000035.jpg",
+            "center_residual_mm": 0.8010295475791668,
+            "orientation_residual_degrees": 0.6978929129030951,
+            "estimated_center_aligned_mm": [
+              630.760502599008,
+              -133.30491551439974,
+              500.8771637663896
+            ],
+            "official_center_mm": [
+              630.5829321777746,
+              -133.52734256379216,
+              500.1284025966589
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000255192039682,
+              1.0020711172662997
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.205444944172314,
+              -19.068724595192293
+            ]
+          },
+          {
+            "name": "00000036.jpg",
+            "center_residual_mm": 1.0054094157440991,
+            "orientation_residual_degrees": 0.7127226965302192,
+            "estimated_center_aligned_mm": [
+              604.2215117191604,
+              -245.049906775377,
+              543.3512161629337
+            ],
+            "official_center_mm": [
+              604.0155949976395,
+              -245.17380056998206,
+              542.3749494346656
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000253618838564,
+              1.0020712229983217
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20521348084128,
+              -19.071890640590823
+            ]
+          },
+          {
+            "name": "00000037.jpg",
+            "center_residual_mm": 0.7995423937234687,
+            "orientation_residual_degrees": 0.6888337933458624,
+            "estimated_center_aligned_mm": [
+              553.1715058259146,
+              -350.0714000789934,
+              579.8749115147084
+            ],
+            "official_center_mm": [
+              552.854723845166,
+              -350.08429259917614,
+              579.1409149214211
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000258908946325,
+              1.0020714704996665
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.206261204557336,
+              -19.06967046752743
+            ]
+          },
+          {
+            "name": "00000038.jpg",
+            "center_residual_mm": 1.267498240211013,
+            "orientation_residual_degrees": 0.6033190885217309,
+            "estimated_center_aligned_mm": [
+              512.0611715722769,
+              -391.34213247581994,
+              718.5906123774033
+            ],
+            "official_center_mm": [
+              512.6386868778002,
+              -392.4120329608086,
+              718.9488592378856
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000250682874006,
+              1.0020707294886675
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20556818129205,
+              -19.06954530261669
+            ]
+          },
+          {
+            "name": "00000039.jpg",
+            "center_residual_mm": 0.6115022079235858,
+            "orientation_residual_degrees": 0.6747728359655151,
+            "estimated_center_aligned_mm": [
+              580.0916227243414,
+              -296.33392861527676,
+              688.0001138386967
+            ],
+            "official_center_mm": [
+              580.3956912291654,
+              -295.93952733532166,
+              687.6452548173386
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.000025537952312,
+              1.0020711522829135
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.205306433522765,
+              -19.068770501064705
+            ]
+          },
+          {
+            "name": "00000040.jpg",
+            "center_residual_mm": 0.723088505733331,
+            "orientation_residual_degrees": 0.6832943858530975,
+            "estimated_center_aligned_mm": [
+              626.389343522728,
+              -190.22861015176937,
+              650.37900139932
+            ],
+            "official_center_mm": [
+              626.6515226702512,
+              -189.6516389984697,
+              650.0308299329594
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000257098938323,
+              1.0020714562181379
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.205911959380614,
+              -19.071385500404404
+            ]
+          },
+          {
+            "name": "00000041.jpg",
+            "center_residual_mm": 0.9767223950652942,
+            "orientation_residual_degrees": 0.6866837116725305,
+            "estimated_center_aligned_mm": [
+              649.1210937519824,
+              -78.4864309767606,
+              607.5493369028319
+            ],
+            "official_center_mm": [
+              649.4118368136577,
+              -77.57275318929295,
+              607.3631971440539
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000253709945979,
+              1.002070909030333
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20623931766295,
+              -19.068871865952815
+            ]
+          },
+          {
+            "name": "00000042.jpg",
+            "center_residual_mm": 1.1336595317279505,
+            "orientation_residual_degrees": 0.6695429063172779,
+            "estimated_center_aligned_mm": [
+              647.5810532634623,
+              34.25334911972976,
+              561.5254099624319
+            ],
+            "official_center_mm": [
+              647.7055004356664,
+              35.37340543174563,
+              561.6485793300582
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.000025863106389,
+              1.002071654088593
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.205108224270475,
+              -19.071020840922074
+            ]
+          },
+          {
+            "name": "00000043.jpg",
+            "center_residual_mm": 1.2119269103512271,
+            "orientation_residual_degrees": 0.5900004240834432,
+            "estimated_center_aligned_mm": [
+              621.6153762812044,
+              143.42228280649513,
+              513.5414664171268
+            ],
+            "official_center_mm": [
+              621.7063727735493,
+              144.20386000390772,
+              514.4632166863967
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000249569877406,
+              1.002070718372684
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20493999711414,
+              -19.070040305520592
+            ]
+          },
+          {
+            "name": "00000044.jpg",
+            "center_residual_mm": 1.3339525058599038,
+            "orientation_residual_degrees": 0.5455003439955518,
+            "estimated_center_aligned_mm": [
+              572.085611692039,
+              244.60946229605193,
+              466.14385919585754
+            ],
+            "official_center_mm": [
+              572.3893530786357,
+              245.06973368139762,
+              467.3584870029615
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000259709024162,
+              1.0020717480742969
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20487726352451,
+              -19.07058130744508
+            ]
+          },
+          {
+            "name": "00000045.jpg",
+            "center_residual_mm": 0.8168657182509385,
+            "orientation_residual_degrees": 0.5884949514574217,
+            "estimated_center_aligned_mm": [
+              501.69395174683285,
+              333.0136945087229,
+              421.9811054570703
+            ],
+            "official_center_mm": [
+              501.934671132538,
+              333.45090177707647,
+              422.62776888072915
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000253578205078,
+              1.0020712422059446
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.20313906167769,
+              -19.0695471068708
+            ]
+          },
+          {
+            "name": "00000046.jpg",
+            "center_residual_mm": 0.1872558200001473,
+            "orientation_residual_degrees": 0.6402441279300126,
+            "estimated_center_aligned_mm": [
+              412.83899285250993,
+              406.2882122909689,
+              382.1740654753776
+            ],
+            "official_center_mm": [
+              412.93546284571516,
+              406.44713477110497,
+              382.19646922154436
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.00002591212388,
+              1.0020715778904201
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.204590564379487,
+              -19.068696989652153
+            ]
+          },
+          {
+            "name": "00000047.jpg",
+            "center_residual_mm": 0.2342744457830527,
+            "orientation_residual_degrees": 0.6304961843574641,
+            "estimated_center_aligned_mm": [
+              308.8864527376455,
+              460.14108132879034,
+              347.99353209873516
+            ],
+            "official_center_mm": [
+              309.10225986291533,
+              460.23105013947463,
+              348.0082770549505
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000250321270918,
+              1.002070930989114
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.203636692713644,
+              -19.070246845986162
+            ]
+          },
+          {
+            "name": "00000048.jpg",
+            "center_residual_mm": 0.14333434229576836,
+            "orientation_residual_degrees": 0.6548128143065028,
+            "estimated_center_aligned_mm": [
+              195.05829950825375,
+              493.17994814025604,
+              321.25547529096804
+            ],
+            "official_center_mm": [
+              194.99625960120235,
+              493.06808148555547,
+              321.1908097268669
+            ],
+            "focal_ratio_estimated_over_official": [
+              1.0000251790992658,
+              1.0020710207382326
+            ],
+            "principal_point_delta_estimated_minus_official_px": [
+              -23.203930106555845,
+              -19.069914227594836
+            ]
+          }
+        ],
+        "estimated_cameras": {
+          "root": "archive",
+          "path": "work/da3-large11-scan9-49v-20261105-v1/shared/cameras_refined.npz",
+          "bytes": 5474,
+          "sha256": "38b9434f673d183e313ca69525220782fed6a57f6782079c583b4812fa47cd86"
+        },
+        "official_cameras": {
+          "root": "reference",
+          "path": "calibration/cameras_official_matched.npz",
+          "bytes": 20724,
+          "sha256": "1d7f60f1af40f77a79a26d1142a8e4a9782e0aae0772458057bcad317aae9b06"
+        },
+        "alignment_implementation": {
+          "root": "archive",
+          "path": "scripts/align_scan9_official_cameras.py",
+          "bytes": 7778,
+          "sha256": "82d1d099cd68fe8746b050b9c4af6bbd6a091dd828a2db87041f60e7496ef7e5"
+        },
+        "boundary": "Coordinate alignment only; photo identity must be independently verified. Camera residuals are diagnostics, not geometry accuracy. All models in this gauge must use this same frozen transform."
+      }
+    }
+  },
+  "models": [
+    {
+      "id": "A9",
+      "branch": "A-v4",
+      "role": "baseline",
+      "representation": "mesh",
+      "gauge_id": "colmap9",
+      "input": {
+        "root": "archive",
+        "path": "work/a4-vs-da3-scan9-9v-20261105-v1/branches/a_openmvs/scene_mesh.ply",
+        "bytes": 4193659,
+        "sha256": "755cec74d83af7a6f78995504e1bf07b2d56fd148ee6d124c97d0f989ed252a7"
+      }
+    },
+    {
+      "id": "A49",
+      "branch": "A-v4",
+      "role": "baseline",
+      "representation": "mesh",
+      "gauge_id": "colmap49",
+      "input": {
+        "root": "archive",
+        "path": "work/a4-vs-da3-scan9-49v-20261105-v1/branches/a_openmvs/scene_mesh.ply",
+        "bytes": 8079580,
+        "sha256": "d7aebade99da5b3213c47877a0f1ed7aa6a64d27c7305547b635306dc40206b2"
+      }
+    },
+    {
+      "id": "DA39",
+      "branch": "DA3-Large-1.1",
+      "role": "baseline",
+      "representation": "mesh",
+      "gauge_id": "colmap9",
+      "input": {
+        "root": "archive",
+        "path": "work/da3-large11-scan9-9v-20261105-v1/branches/da3_openmvs/scene_mesh.ply",
+        "bytes": 5266130,
+        "sha256": "4536cfaf88cc9a4ad4ab40e4861fff5b7cff43356bc6879e174f5e9e1a931213"
+      }
+    },
+    {
+      "id": "DA349",
+      "branch": "DA3-Large-1.1",
+      "role": "baseline",
+      "representation": "mesh",
+      "gauge_id": "colmap49",
+      "input": {
+        "root": "archive",
+        "path": "work/da3-large11-scan9-49v-20261105-v1/branches/da3_openmvs/scene_mesh.ply",
+        "bytes": 12445026,
+        "sha256": "7a994064708530688157d41bceacbd8e75a0c8cd5ff6ff27c28e9308984a3d75"
+      }
+    },
+    {
+      "id": "C9",
+      "branch": "C",
+      "role": "baseline",
+      "representation": "mesh",
+      "gauge_id": "colmap9",
+      "input": {
+        "root": "archive",
+        "path": "work/c-scan9-9v-from-existing-dense-20261106-v2/branches/c_openmvs/scene_mesh.ply",
+        "bytes": 5173610,
+        "sha256": "d1cf137bf8b741ed8e5f2a921aeea8390d7b3cde30e54c3382a249a35b2ccc00"
+      }
+    },
+    {
+      "id": "C49",
+      "branch": "C",
+      "role": "baseline",
+      "representation": "mesh",
+      "gauge_id": "colmap49",
+      "input": {
+        "root": "archive",
+        "path": "outputs/scan9_hf/C/mesh.obj",
+        "bytes": 109122184,
+        "sha256": "0dadb6648acaf9cf5f51518d904a51a57df27c0e2a91369d3d55b48fc2322ccf"
+      }
+    },
+    {
+      "id": "B49",
+      "branch": "B-v2",
+      "role": "baseline",
+      "representation": "mesh",
+      "gauge_id": "colmap49",
+      "input": {
+        "root": "archive",
+        "path": "outputs/scan9_hf/B-v2/mesh.obj",
+        "bytes": 82906960,
+        "sha256": "2a937d8e03eafa78c0c6321128a097a5ff998b14c30f5de7ca9c2caadc3e65cb"
+      }
+    },
+    {
+      "id": "DA349-ray",
+      "branch": "DA3-Large-1.1",
+      "role": "candidate",
+      "representation": "mesh",
+      "gauge_id": "colmap49",
+      "input": {
+        "root": "archive",
+        "path": "outputs/multiview-quality-repair-ray-handoff-scan9-49v-20261106-v1/DA3-conservative/mesh.ply",
+        "bytes": 12571900,
+        "sha256": "d8930cf64f5b1218fad1aa1a6d39eefd5104db95fa507ad3c4ef05b86205db8c"
+      }
+    },
+    {
+      "id": "DA349-Cplanes",
+      "branch": "DA3-Large-1.1",
+      "role": "candidate",
+      "representation": "mesh",
+      "gauge_id": "colmap49",
+      "input": {
+        "root": "archive",
+        "path": "outputs/multiview-quality-repair-c-planes-scan9-49v-20261106-v1/DA3/mesh.ply",
+        "bytes": 16380085,
+        "sha256": "1aad51148b328b702a596fa515e57c1596789d3db1af3cd55f2d8e7bc18bcaf5"
+      }
+    },
+    {
+      "id": "A49-Cplanes",
+      "branch": "A-v4",
+      "role": "candidate",
+      "representation": "mesh",
+      "gauge_id": "colmap49",
+      "input": {
+        "root": "archive",
+        "path": "outputs/multiview-quality-repair-c-planes-scan9-49v-20261106-v1/A-v4/mesh.ply",
+        "bytes": 10637087,
+        "sha256": "94c2840d8ff8594411a08822a1e05f30f56ff0efbb78e6e297904721ef8c0b23"
+      }
+    },
+    {
+      "id": "DA349-fixed-dense",
+      "branch": "DA3-Large-1.1",
+      "role": "candidate",
+      "representation": "mesh",
+      "gauge_id": "colmap49",
+      "input": {
+        "root": "archive",
+        "path": "outputs/multiview-quality-repair-fixed-dense-scan9-49v-20261106-v1/mesh.ply",
+        "bytes": 13934507,
+        "sha256": "ac71aba9cd66ccf6e735f94411b4533ce960f765e82e9f2805d0e006569a43ff"
+      }
+    },
+    {
+      "id": "DA349-fused-cloud",
+      "branch": "DA3-Large-1.1",
+      "role": "stage",
+      "representation": "pointcloud",
+      "gauge_id": "colmap49",
+      "input": {
+        "root": "archive",
+        "path": "work/da3-large11-scan9-49v-20261105-v1/branches/da3_openmvs/scene_dense.ply",
+        "bytes": 74397320,
+        "sha256": "a9d7810bd97600a868135b8b77e120ce722e36659a72fc13ef5d50534fe493c5"
+      }
+    }
+  ],
+  "alignment_policy": "one camera-only fit per SfM gauge frozen before evaluation; actual run consumes the saved matrix with no per-model fit or ICP",
+  "limitations": [
+    "Author-Python reproduction of DTU 2014 on official assets; not bitwise official MATLAB certification. np.around, expanded-BB bounds and author mesh sampling are deliberately retained, including their differences from MATLAB rounding/block search.",
+    "0.2 mm is reconstruction sampling/thinning spacing, not an accuracy tolerance. Released STL is used as supplied, without thinning it again.",
+    "Official-style reported means exclude distances >=20 mm; they do not clamp them to20. Kept/excluded denominators, full-distance tails and supplementary threshold coverage must be read together, especially for incomplete reconstructions.",
+    "Accuracy uses reconstruction points inside ObsMask. Completeness uses STL points above Plane and all expanded-BB reconstruction targets, not only ObsMask-selected targets. Plane is not a generic mesh crop.",
+    "Mesh surface samples plus vertices are thinned like clouds, but mesh and native fused-cloud representations measure different surface hypotheses. Primary comparisons must keep representation comparable; stage/cloud tables are separate.",
+    "Seeded radius thinning removes the author's run-to-run randomness, but input sampling/triangulation/order can still affect results. One deterministic run is not a confidence interval.",
+    "Camera-center Sim3 is shared by every candidate in a gauge, with pose diagnostics and frozen source identities; no candidate-specific ICP or GT-surface fit. Alignment/calibration uncertainty remains part of measured distance.",
+    "Missing inputs, empty evaluable sets or all-excluded means are unavailable/null, never zero quality. F-score@1/2 mm is supplementary, not claimed as the official DTU headline score."
+  ],
+  "historical_runtime": {
+    "python": "3.12.14 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:37:13) [MSC v.1942 64 bit (AMD64)]",
+    "packages": {
+      "numpy": "2.5.2",
+      "scipy": "1.18.1",
+      "plyfile": "1.1.5"
+    }
+  },
+  "official_cameras": {
+    "root": "reference",
+    "path": "calibration/cameras_official_matched.npz",
+    "bytes": 20724,
+    "sha256": "1d7f60f1af40f77a79a26d1142a8e4a9782e0aae0772458057bcad317aae9b06",
+    "array_sha256": {
+      "names": "4511a19239abe10c4c59dc711cd0ea2fb437aa295d997ac201d9a860cbefbebb",
+      "intrinsics": "413b76c366fad037fe23a2102207cb36a12554282058af818edc130e740ded68",
+      "camera_poses": "824fedc759167fe7f76d3498d0d85e2570a4cb45029d83e436541e7e7f38420c",
+      "projection_matrices": "354d55e667f45af4c8e05189c996002c0b744783cdb880984c8d99fea15e44c4",
+      "projection_matrix_scales": "dad8e882b611cf66533e3c2726320d57816e83ee0311862b8a20f2608e3e0c9a",
+      "official_view_ids": "63e29ea02ff28e8254ccb2d973a08609a94c066a66d96fec3d303af7682788e2",
+      "light_ids": "207f7d326074f1fb8d43688a07a783b3fd248a019ca012e061e38944bb52e547",
+      "units": "7ec29b3a08d8f9c0fcd71e3ae50c00615e4aa6596ede95d15b214df0fefb7281",
+      "coordinate_frame": "d59b1e914e4ac1e0ff1354d5e4c220d763a88abc13da221937e92f199e99f399",
+      "image_hw": "35ba258c67a00512bc62b5e4afe2b6e0529a3828a32491d276b4a5c5e01134ee"
+    }
+  },
+  "image_mapping_receipt": {
+    "root": "reference",
+    "path": "image_identity/image-mapping-receipt.json",
+    "bytes": 290730,
+    "sha256": "d4cfea1a1c5781c1306d57d6a0056ee6194bd1e94b1d0d7b4a201ca0d1b71e33"
+  },
+  "mapping_validation": {
+    "status": "verified",
+    "completion_status": "completed",
+    "verified_original_image_names": [
+      "00000000.jpg",
+      "00000001.jpg",
+      "00000002.jpg",
+      "00000003.jpg",
+      "00000004.jpg",
+      "00000005.jpg",
+      "00000006.jpg",
+      "00000007.jpg",
+      "00000008.jpg",
+      "00000009.jpg",
+      "00000010.jpg",
+      "00000011.jpg",
+      "00000012.jpg",
+      "00000013.jpg",
+      "00000014.jpg",
+      "00000015.jpg",
+      "00000016.jpg",
+      "00000017.jpg",
+      "00000018.jpg",
+      "00000019.jpg",
+      "00000020.jpg",
+      "00000021.jpg",
+      "00000022.jpg",
+      "00000023.jpg",
+      "00000024.jpg",
+      "00000025.jpg",
+      "00000026.jpg",
+      "00000027.jpg",
+      "00000028.jpg",
+      "00000029.jpg",
+      "00000030.jpg",
+      "00000031.jpg",
+      "00000032.jpg",
+      "00000033.jpg",
+      "00000034.jpg",
+      "00000035.jpg",
+      "00000036.jpg",
+      "00000037.jpg",
+      "00000038.jpg",
+      "00000039.jpg",
+      "00000040.jpg",
+      "00000041.jpg",
+      "00000042.jpg",
+      "00000043.jpg",
+      "00000044.jpg",
+      "00000045.jpg",
+      "00000046.jpg",
+      "00000047.jpg",
+      "00000048.jpg"
+    ],
+    "verified_image_count": 49
+  }
+}

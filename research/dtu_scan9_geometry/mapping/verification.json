@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "jpeg_images": 49,
+  "official_png_images": 56,
+  "thumbnail_matrix_comparisons": 2401,
+  "thumbnail_matrix_sha256": "e56184f2a5018eba66739b8c22d05d15d7a078268f66192bed20b5ba93a12031",
+  "observed_official_ids_in_jpeg_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "maximum_full_frame_winner_rgb_mae": 1.8680729166666667,
+  "minimum_full_frame_runner_up_gap": 20.035094270833333,
+  "minimum_thumbnail_runner_up_gap": 19.096299913194443,
+  "historical_per_view_fields_checked": 392,
+  "maximum_per_view_score_difference": 0.0,
+  "maximum_unapplied_diagnostic_shift_difference_pixels": 2.986831702855852e-06,
+  "camera001_lighting_mae_ranked": [
+    {
+      "name": "rect_001_3_r5000.png",
+      "mae": 1.2918987847222223
+    },
+    {
+      "name": "rect_001_2_r5000.png",
+      "mae": 4.079593576388889
+    },
+    {
+      "name": "rect_001_4_r5000.png",
+      "mae": 5.086227430555556
+    },
+    {
+      "name": "rect_001_max.png",
+      "mae": 11.685358333333333
+    },
+    {
+      "name": "rect_001_5_r5000.png",
+      "mae": 14.287194965277777
+    },
+    {
+      "name": "rect_001_1_r5000.png",
+      "mae": 16.120572569444445
+    },
+    {
+      "name": "rect_001_6_r5000.png",
+      "mae": 21.4373484375
+    },
+    {
+      "name": "rect_001_0_r5000.png",
+      "mae": 45.71158802083333
+    }
+  ],
+  "camera001_lighting_winner_gap": 2.7876947916666666,
+  "maximum_historical_lighting_mae_difference": 1.7923990895951647e-06
+}

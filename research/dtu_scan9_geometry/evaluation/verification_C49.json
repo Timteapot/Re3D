@@ -1,0 +1,231 @@
+{
+  "scan": 9,
+  "passed": true,
+  "float_absolute_tolerance": 1e-09,
+  "relative_tolerance": 0,
+  "runtime": {
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.5.2",
+      "scipy": "1.18.1",
+      "plyfile": "1.1.5"
+    }
+  },
+  "plan_sha256": "5bb1a2384da7bd82f2745978e58f7a358f14b51bcf212c0031361c293fcce233",
+  "gt_input_hashes": {
+    "points": "472ebff7731b0149a7cb906ffc0f10e66fa42cd04b585a6b999944333796100a",
+    "obs_mask": "17a91d3575d0c76692b9e1fccb6ea3d8c02749a595409a7ea890f97f647ff12c",
+    "plane": "4f5c878ab3ac820f3dfba37cba15f1cc53485de5c026c1e5ecb92f1d337e28c0"
+  },
+  "official_cameras": {
+    "file_sha256": "1d7f60f1af40f77a79a26d1142a8e4a9782e0aae0772458057bcad317aae9b06",
+    "historical_archive_bytes_equal": true,
+    "verified_camera_image_count": 49
+  },
+  "alignments": {
+    "colmap49": {
+      "matched_camera_count": 49,
+      "matched_names": [
+        "00000000.jpg",
+        "00000001.jpg",
+        "00000002.jpg",
+        "00000003.jpg",
+        "00000004.jpg",
+        "00000005.jpg",
+        "00000006.jpg",
+        "00000007.jpg",
+        "00000008.jpg",
+        "00000009.jpg",
+        "00000010.jpg",
+        "00000011.jpg",
+        "00000012.jpg",
+        "00000013.jpg",
+        "00000014.jpg",
+        "00000015.jpg",
+        "00000016.jpg",
+        "00000017.jpg",
+        "00000018.jpg",
+        "00000019.jpg",
+        "00000020.jpg",
+        "00000021.jpg",
+        "00000022.jpg",
+        "00000023.jpg",
+        "00000024.jpg",
+        "00000025.jpg",
+        "00000026.jpg",
+        "00000027.jpg",
+        "00000028.jpg",
+        "00000029.jpg",
+        "00000030.jpg",
+        "00000031.jpg",
+        "00000032.jpg",
+        "00000033.jpg",
+        "00000034.jpg",
+        "00000035.jpg",
+        "00000036.jpg",
+        "00000037.jpg",
+        "00000038.jpg",
+        "00000039.jpg",
+        "00000040.jpg",
+        "00000041.jpg",
+        "00000042.jpg",
+        "00000043.jpg",
+        "00000044.jpg",
+        "00000045.jpg",
+        "00000046.jpg",
+        "00000047.jpg",
+        "00000048.jpg"
+      ],
+      "scale_mm_per_estimated_unit": 93.03654779088362,
+      "transform_4x4_estimated_to_official_mm": [
+        [
+          82.91112207116689,
+          0.8100616079964129,
+          -42.20057892892813,
+          464.11932313698486
+        ],
+        [
+          -26.882141556122477,
+          72.72707543591275,
+          -51.41908389636114,
+          -1.83059337422924
+        ],
+        [
+          32.54067496383623,
+          58.016510784221424,
+          65.04604656831694,
+          313.2204521659107
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "center_residual_mm": {
+        "mean": 0.8257462205381548,
+        "median": 0.8010295475791668,
+        "p90": 1.3495197675179436,
+        "maximum": 1.7459453124156004,
+        "rms": 0.9315951115028329
+      },
+      "orientation_residual_degrees": {
+        "mean": 0.6435270806484163,
+        "median": 0.6529857916099393,
+        "p90": 0.7035907000883739,
+        "maximum": 0.7774712873257277,
+        "rms": 0.6462551599757933
+      },
+      "maximum_matrix_absolute_difference": 0.0,
+      "estimated_camera_sha256": "38b9434f673d183e313ca69525220782fed6a57f6782079c583b4812fa47cd86"
+    }
+  },
+  "models": {
+    "C49": {
+      "input_sha256": "0dadb6648acaf9cf5f51518d904a51a57df27c0e2a91369d3d55b48fc2322ccf",
+      "gauge": "colmap49",
+      "sampling": {
+        "input_vertices": 429288,
+        "input_faces": 856195,
+        "zero_area_faces_skipped_for_interior_sampling": 0,
+        "raw_surface_plus_vertex_samples": 2555728,
+        "mesh_sampler": "author triangle grid at0.2mm plus all supplied vertices, ignoring UV/material/normal"
+      },
+      "metrics": {
+        "accuracy_reconstruction_to_STL": {
+          "queried_points": 1302573,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 1302573,
+          "excluded_ge20mm": 0,
+          "excluded_fraction_of_queried": 0.0,
+          "reported_under20mm": {
+            "mean_mm": 0.613917800068997,
+            "median_mm": 0.4142938045094411,
+            "p90_mm": 1.2107965504402542,
+            "p95_mm": 1.8921967885617674,
+            "maximum_mm": 16.51850585627275
+          },
+          "full_untruncated": {
+            "mean_mm": 0.613917800068997,
+            "median_mm": 0.4142938045094411,
+            "p90_mm": 1.2107965504402542,
+            "p95_mm": 1.8921967885617674,
+            "maximum_mm": 16.51850585627275
+          },
+          "supplementary_fraction_le1mm": 0.862112142659183,
+          "supplementary_fraction_le2mm": 0.9545745228866251
+        },
+        "completeness_STL_to_reconstruction": {
+          "queried_points": 2608615,
+          "unavailable_queries": 0,
+          "kept_strictly_below20mm": 2600748,
+          "excluded_ge20mm": 7867,
+          "excluded_fraction_of_queried": 0.003015776571092323,
+          "reported_under20mm": {
+            "mean_mm": 0.8358552688472608,
+            "median_mm": 0.5706362647478924,
+            "p90_mm": 1.3535324431409415,
+            "p95_mm": 1.7348460276036128,
+            "maximum_mm": 19.999462652038826
+          },
+          "full_untruncated": {
+            "mean_mm": 0.9040033887681804,
+            "median_mm": 0.5725783541050978,
+            "p90_mm": 1.3670548996915282,
+            "p95_mm": 1.7762909552997401,
+            "maximum_mm": 43.47246059524858
+          },
+          "supplementary_fraction_le1mm": 0.7830135915035373,
+          "supplementary_fraction_le2mm": 0.960791454469134
+        },
+        "overall_mean_mm": 0.7248865344581289,
+        "supplementary": {
+          "fscore_at1mm_not_official_headline": {
+            "precision": 0.862112142659183,
+            "recall": 0.7830135915035373,
+            "fscore": 0.8206613161345243
+          },
+          "fscore_at2mm_not_official_headline": {
+            "precision": 0.9545745228866251,
+            "recall": 0.960791454469134,
+            "fscore": 0.9576728991600646
+          }
+        },
+        "domains": {
+          "reconstruction_after_thinning": 1927441,
+          "reconstruction_expanded_BB_for_completeness_target": 1904494,
+          "reconstruction_ObsMask_for_accuracy_query": 1302573,
+          "STL_total_as_released": 3319757,
+          "STL_above_Plane_completeness_query": 2608615
+        }
+      },
+      "verification": {
+        "float_fields": 33,
+        "exact_fields": 18,
+        "maximum_absolute_difference": 0.0,
+        "field_at_maximum": null,
+        "mismatches": []
+      },
+      "arrays": {
+        "accuracy_reconstruction_indices.npy": {
+          "sha256": "4aa8b2db665d1505900e116a7523f4268faed302b32ee8d958a69ea90bbd746c",
+          "matches_archived_npy": true
+        },
+        "accuracy_distance_mm.npy": {
+          "sha256": "2597083152bdd8aefc67167d81d8e0a12765e266d8853efcd0f330c4fa80de12",
+          "matches_archived_npy": true
+        },
+        "completeness_distance_mm.npy": {
+          "sha256": "db18371a2066b48c90828c7b1dfbf393ec4625bfa09dc30106ddd857291f1939",
+          "matches_archived_npy": true
+        },
+        "reconstruction_thinned_mm.npy": {
+          "sha256": "2ff3395615a6b2cdf954669be09cb7cc3459a5f06f4537390fc87881c373761d",
+          "matches_archived_npy": true
+        }
+      },
+      "passed": true
+    }
+  }
+}

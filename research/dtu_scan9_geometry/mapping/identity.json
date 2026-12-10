@@ -1,0 +1,2686 @@
+{
+  "schema": "re3d-dtu-scan9-portable-image-mapping-v1",
+  "status": "verified",
+  "completion_status": "completed",
+  "verified": true,
+  "all49": true,
+  "image_count": 49,
+  "index_convention": "official_view_id/official_camera_index are one-based rect_###/pos_###; explicit zero-based alias is separate",
+  "provenance": {
+    "official_rectified_archive": "https://roboimagedata2.compute.dtu.dk/data/MVS/Rectified.zip",
+    "historical_jpeg_publisher_and_revision": "unknown",
+    "jpeg_encoder_recipe": "unknown",
+    "archive_folder": "image_identity",
+    "archive_sha256": {
+      "build_image_mapping.py": "e76b9ece4ddf544ee5cebc44f0bdbce85d3adf53d4b6d50a620f3003a0b5b2e8",
+      "image-mapping-receipt.json": "d4cfea1a1c5781c1306d57d6a0056ee6194bd1e94b1d0d7b4a201ca0d1b71e33",
+      "image-content-match-matrix.npz": "ad080f47bc3ada291d37f874d3551a1e1b18d9fbc0984985dfc249e8d8f3138b",
+      "local-jpeg-inventory.json": "69f34238cf12cd8158544501eeb8d345e2593295508f9bb888f0b6fa5d156036",
+      "official-camera001-lighting-anchor.json": "3975770f49b698d31031ee39b21a4ec94deb05bca193e96332c4e04fecb63c62",
+      "extracted-official-members.json": "9f873fda9c4bc13bb6c40ee3dcbf5601d42a93936e1a733b3c1f44463fc5014b",
+      "rectified-http-equivalence.json": "f6b32463d79db9bf16c7833cfd0bcfba3857adb0d971b3fc763a051c79b440ab",
+      "hf-root-tree.json": "4718c1e7f1e438850c59f08659c88b94ff18c3c2d53b8bb2dca759e1097e6999"
+    }
+  },
+  "calibration_scope": {
+    "public_common_projection_set": "SampleSet/MVS Data/Calibration/cal18/pos_###.txt",
+    "official_ReadMe": "Calibration provides projection matrices for first49/64 image-acquisition positions, already in STL-left reference frame",
+    "explicit_scan9_to_cal18_assignment_table_found": false,
+    "boundary": "Use common public P with this disclosure; downstream camera-center/orientation/GT projection consistency is diagnostic and is never substituted for image content identity."
+  },
+  "jpeg_encoding_profiles": [
+    {
+      "size": [
+        1600,
+        1200
+      ],
+      "mode": "RGB",
+      "jpeg_sampling": 2,
+      "jpeg_quantization": {
+        "0": [
+          2,
+          1,
+          1,
+          2,
+          2,
+          4,
+          5,
+          6,
+          1,
+          1,
+          1,
+          2,
+          3,
+          6,
+          6,
+          6,
+          1,
+          1,
+          2,
+          2,
+          4,
+          6,
+          7,
+          6,
+          1,
+          2,
+          2,
+          3,
+          5,
+          9,
+          8,
+          6,
+          2,
+          2,
+          4,
+          6,
+          7,
+          11,
+          10,
+          8,
+          2,
+          4,
+          6,
+          6,
+          8,
+          10,
+          11,
+          9,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12,
+          12,
+          10,
+          7,
+          9,
+          10,
+          10,
+          11,
+          10,
+          10,
+          10
+        ],
+        "1": [
+          2,
+          2,
+          2,
+          5,
+          10,
+          10,
+          10,
+          10,
+          2,
+          2,
+          3,
+          7,
+          10,
+          10,
+          10,
+          10,
+          2,
+          3,
+          6,
+          10,
+          10,
+          10,
+          10,
+          10,
+          5,
+          7,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    }
+  ],
+  "verification": {
+    "matrix_hw": [
+      96,
+      128
+    ],
+    "matrix_resizing": "fixed OpenCV INTER_AREA, RGB; no alignment/warp/photometric fit",
+    "full_raster_validation_scope": "all49 matched winners plus all49 thumbnail-selected runner-up views, each at1600x1200",
+    "unique_bijection": true,
+    "thresholds_fixed_before_matrix": {
+      "maximum_full_frame_winner_rgb_mae": 3,
+      "minimum_thumbnail_other_view_mae_gap": 5
+    },
+    "maximum_matched_mae": 1.8680729166666667,
+    "minimum_view_uniqueness_gap": 20.035094270833333,
+    "minimum_thumbnail_view_uniqueness_gap": 19.096299913194443,
+    "local_i_to_official_i_plus_1_observed_after_matching_not_assumed": true,
+    "pose_alignment_or_Sim3_used_for_identity": false,
+    "thumbnail_matrix_shape": [
+      49,
+      49
+    ],
+    "thumbnail_matrix_sha256_float64_le_c_order": "e56184f2a5018eba66739b8c22d05d15d7a078268f66192bed20b5ba93a12031",
+    "comparison_tolerances": {
+      "historical_full_score_absolute": 1e-10,
+      "historical_lighting_mae_absolute": 0.0001,
+      "relative": 0
+    }
+  },
+  "lighting_anchor": {
+    "best_lighting": "rect_001_3_r5000.png",
+    "next_lighting": "rect_001_2_r5000.png",
+    "best_vs_next_full_rgb_mae_gap": 2.7876949310302734,
+    "other_48_views_all_lighting_alternatives_exhaustively_tested": false,
+    "images": [
+      {
+        "name": "rect_001_0_r5000.png",
+        "member": "Rectified/scan9/rect_001_0_r5000.png",
+        "crc32": "0356f327",
+        "bytes": 2521520,
+        "sha256": "39fc381b05a5596916c35c6e628414d0ed5a364cce9cd4c81e330f9eb0297aad",
+        "best_local_jpeg": "00000000.jpg",
+        "historical_full_rgb_mae": 45.71158981323242
+      },
+      {
+        "name": "rect_001_1_r5000.png",
+        "member": "Rectified/scan9/rect_001_1_r5000.png",
+        "crc32": "b1ebc30e",
+        "bytes": 2172852,
+        "sha256": "0d84d4362c09c6d1044e913e234d65192f15bb68d99545309c8dbf3beb671c26",
+        "best_local_jpeg": "00000000.jpg",
+        "historical_full_rgb_mae": 16.120573043823242
+      },
+      {
+        "name": "rect_001_2_r5000.png",
+        "member": "Rectified/scan9/rect_001_2_r5000.png",
+        "crc32": "576032d8",
+        "bytes": 2166362,
+        "sha256": "07965e484cb918eeacf54f1b9fb96a5ac778aa604b11a18f9538ca6b3e9032d6",
+        "best_local_jpeg": "00000000.jpg",
+        "historical_full_rgb_mae": 4.079593658447266
+      },
+      {
+        "name": "rect_001_3_r5000.png",
+        "member": "Rectified/scan9/rect_001_3_r5000.png",
+        "crc32": "e1ca9d38",
+        "bytes": 2156646,
+        "sha256": "82327b20414994d172cdc79b797e6cd95e045ec32e6356d1161186fb194621e3",
+        "best_local_jpeg": "00000000.jpg",
+        "historical_full_rgb_mae": 1.2918987274169922
+      },
+      {
+        "name": "rect_001_4_r5000.png",
+        "member": "Rectified/scan9/rect_001_4_r5000.png",
+        "crc32": "2824a561",
+        "bytes": 2153894,
+        "sha256": "b4a0b2969ea9228247864d90508389658498e16094797ef2988df82e881e712e",
+        "best_local_jpeg": "00000000.jpg",
+        "historical_full_rgb_mae": 5.0862274169921875
+      },
+      {
+        "name": "rect_001_5_r5000.png",
+        "member": "Rectified/scan9/rect_001_5_r5000.png",
+        "crc32": "c6a05635",
+        "bytes": 2164096,
+        "sha256": "306cd1cb44cc46e86a51fa57ae63f22fa787f7bbd5392adac00e6b23951505c4",
+        "best_local_jpeg": "00000000.jpg",
+        "historical_full_rgb_mae": 14.28719425201416
+      },
+      {
+        "name": "rect_001_6_r5000.png",
+        "member": "Rectified/scan9/rect_001_6_r5000.png",
+        "crc32": "caac51d0",
+        "bytes": 2269266,
+        "sha256": "80b36e7807d1b6b9155f1be4d21fe31bb602bb490360c487d7f414b6fe1ae119",
+        "best_local_jpeg": "00000000.jpg",
+        "historical_full_rgb_mae": 21.437349319458008
+      },
+      {
+        "name": "rect_001_max.png",
+        "member": "Rectified/scan9/rect_001_max.png",
+        "crc32": "cc708ede",
+        "bytes": 2157503,
+        "sha256": "f140849b4304e2b978d3b793a9fc474efcbe01c58aba3f8b5a5822716a2ce4fb",
+        "best_local_jpeg": "00000000.jpg",
+        "historical_full_rgb_mae": 11.685358047485352
+      }
+    ]
+  },
+  "images": [
+    {
+      "local_name": "00000000.jpg",
+      "original_name": "00000000.jpg",
+      "official_view_id": 1,
+      "official_camera_index": 1,
+      "official_camera_index_zero_based": 0,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000000.jpg",
+        "bytes": 517611,
+        "sha256": "dbe47b85fb1f316444525b06772fb0ea1b4108ec78ea1830880c354630da22cc",
+        "decoded_rgb_sha256": "ec96ab93bf0ce6c3a3c84a4ff77e82505ebb3c89964ce4ceaacbe2c374b22b83",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_001_3_r5000.png",
+        "member": "Rectified/scan9/rect_001_3_r5000.png",
+        "bytes": 2156646,
+        "sha256": "82327b20414994d172cdc79b797e6cd95e045ec32e6356d1161186fb194621e3",
+        "crc32": "e1ca9d38",
+        "decoded_rgb_sha256": "c66b06abd5e30edfdf9ebca532045b7b544bfcd7e347302439a562c8bbff8564"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.2918987847222223,
+        "same_raster_full_rgb_rmse_0_255": 2.233309351550345,
+        "same_raster_psnr_db": 41.15182591961049,
+        "next_best_other_view_id": 12,
+        "next_best_other_view_full_rgb_mae": 45.854943229166665,
+        "view_uniqueness_gap_full_rgb_mae": 44.563044444444444,
+        "thumbnail_best_rgb_mae": 0.12760416666666666,
+        "thumbnail_runner_up_rgb_mae": 41.976101345486114,
+        "thumbnail_view_uniqueness_gap": 41.84849717881945,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            400,
+            400,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.01320833498994034,
+            0.0027029885800118336
+          ],
+          "phase_response": 0.9643619422912597,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000001.jpg",
+      "original_name": "00000001.jpg",
+      "official_view_id": 2,
+      "official_camera_index": 2,
+      "official_camera_index_zero_based": 1,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000001.jpg",
+        "bytes": 553797,
+        "sha256": "8bcd2bb152bfc487db16f73452b399199d3946203dd74afeb8a254501d696fa2",
+        "decoded_rgb_sha256": "779e7c85830e0b40de407dc23d172b632713e5ed836be132f98431ac88aca45c",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_002_3_r5000.png",
+        "member": "Rectified/scan9/rect_002_3_r5000.png",
+        "bytes": 2327602,
+        "sha256": "0e4b38128f3da1dc2bf85724d5197040a914718e537d8b5c09fb7fa6681f1cdb",
+        "crc32": "c405f41c",
+        "decoded_rgb_sha256": "0f3f25bb05d3231952e40b91f42459f13d5fabd772d6a2f73c0066eb1806c61b"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.4105324652777778,
+        "same_raster_full_rgb_rmse_0_255": 2.2881336022934597,
+        "same_raster_psnr_db": 40.94117602929402,
+        "next_best_other_view_id": 10,
+        "next_best_other_view_full_rgb_mae": 48.801619270833335,
+        "view_uniqueness_gap_full_rgb_mae": 47.39108680555556,
+        "thumbnail_best_rgb_mae": 0.1415473090277778,
+        "thumbnail_runner_up_rgb_mae": 44.98155381944444,
+        "thumbnail_view_uniqueness_gap": 44.840006510416664,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            800,
+            400,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.006074239969336759,
+            -0.003895156087395435
+          ],
+          "phase_response": 0.9798190060615539,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000002.jpg",
+      "original_name": "00000002.jpg",
+      "official_view_id": 3,
+      "official_camera_index": 3,
+      "official_camera_index_zero_based": 2,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000002.jpg",
+        "bytes": 530786,
+        "sha256": "3853f1c6db859fd45ecd6d54f1a871938804df5812c9276bbe252896d3e78d5d",
+        "decoded_rgb_sha256": "30bf09b0f723d53c9d65a8bcdb20d5246ec3402dc124f6addd68552e499a6f83",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_003_3_r5000.png",
+        "member": "Rectified/scan9/rect_003_3_r5000.png",
+        "bytes": 2262233,
+        "sha256": "dbac35bf599a69b9389ea563df8e83ad4080aca944db97e09c3b9ff643a64cb0",
+        "crc32": "1c1825f2",
+        "decoded_rgb_sha256": "f428b2766e53b965ef34e054b3969981af85de1cdac5eb3fe80a246f1436204a"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.438036111111111,
+        "same_raster_full_rgb_rmse_0_255": 2.30407572153251,
+        "same_raster_psnr_db": 40.880868654425164,
+        "next_best_other_view_id": 9,
+        "next_best_other_view_full_rgb_mae": 43.3531609375,
+        "view_uniqueness_gap_full_rgb_mae": 41.91512482638889,
+        "thumbnail_best_rgb_mae": 0.14198133680555555,
+        "thumbnail_runner_up_rgb_mae": 39.6513671875,
+        "thumbnail_view_uniqueness_gap": 39.50938585069444,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            800,
+            800,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.0015259837300334311,
+            -0.025533131123381736
+          ],
+          "phase_response": 0.959553581237793,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000003.jpg",
+      "original_name": "00000003.jpg",
+      "official_view_id": 4,
+      "official_camera_index": 4,
+      "official_camera_index_zero_based": 3,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000003.jpg",
+        "bytes": 493036,
+        "sha256": "0a8cdad6c6a467fd18d62b20ada90de3b865631b987893ca4def79a39551b78c",
+        "decoded_rgb_sha256": "f8de57b3daa15e24425da55eada5b82b0455bf82a07c43cd5bc740496408ef4e",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_004_3_r5000.png",
+        "member": "Rectified/scan9/rect_004_3_r5000.png",
+        "bytes": 2097853,
+        "sha256": "d2aaa201af823bf3b1080f28f4dc3ac340aa9db2b584e3be474ac02f414298f9",
+        "crc32": "12f594f6",
+        "decoded_rgb_sha256": "738086b002f8abc5c2386c918bce0f2353c73b01cb6471fb4674100dcc78441b"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.2703387152777779,
+        "same_raster_full_rgb_rmse_0_255": 2.1046654111890457,
+        "same_raster_psnr_db": 41.66714233326449,
+        "next_best_other_view_id": 7,
+        "next_best_other_view_full_rgb_mae": 42.693630034722226,
+        "view_uniqueness_gap_full_rgb_mae": 41.423291319444445,
+        "thumbnail_best_rgb_mae": 0.12556966145833334,
+        "thumbnail_runner_up_rgb_mae": 40.31873914930556,
+        "thumbnail_view_uniqueness_gap": 40.19316948784722,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            800,
+            800,
+            1200,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.010720062839595812,
+            0.008439037032644592
+          ],
+          "phase_response": 0.9635535736083984,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000004.jpg",
+      "original_name": "00000004.jpg",
+      "official_view_id": 5,
+      "official_camera_index": 5,
+      "official_camera_index_zero_based": 4,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000004.jpg",
+        "bytes": 397926,
+        "sha256": "19c240473311d6c4b3df58d2b513d474cac5a5fcd23a446f88e161066db7b6a0",
+        "decoded_rgb_sha256": "548712a081845c64c9302dcf5203727401f6bf16ce17c70fe3ba6fa0810f1c7e",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_005_3_r5000.png",
+        "member": "Rectified/scan9/rect_005_3_r5000.png",
+        "bytes": 1718738,
+        "sha256": "2d801173832fcc60a82bdc64e6b7cc0a4dd17484c90c38e10c5108fbb2fbea8b",
+        "crc32": "eab0589a",
+        "decoded_rgb_sha256": "bd5464fd17234fbb5b2ba0e769960a77129a8ce80c4e1483f3f6d498544fb93c"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.0363324652777777,
+        "same_raster_full_rgb_rmse_0_255": 1.8889568972642605,
+        "same_raster_psnr_db": 42.60636264498945,
+        "next_best_other_view_id": 6,
+        "next_best_other_view_full_rgb_mae": 21.07980277777778,
+        "view_uniqueness_gap_full_rgb_mae": 20.043470312500002,
+        "thumbnail_best_rgb_mae": 0.10310872395833333,
+        "thumbnail_runner_up_rgb_mae": 19.20266384548611,
+        "thumbnail_view_uniqueness_gap": 19.09955512152778,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            0,
+            800,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.004922619164091202,
+            -0.01257026499189351
+          ],
+          "phase_response": 0.9594768818378449,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000005.jpg",
+      "original_name": "00000005.jpg",
+      "official_view_id": 6,
+      "official_camera_index": 6,
+      "official_camera_index_zero_based": 5,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000005.jpg",
+        "bytes": 402084,
+        "sha256": "ce076106cd8ed6aa427ca4c2148bd48c4fd4a23a31ef6b0f36dffd7f7123e843",
+        "decoded_rgb_sha256": "7327128bcaeed3aada0f8fc4e47608fe8cd1c8af689c0d288daa1f54f9ac85af",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_006_3_r5000.png",
+        "member": "Rectified/scan9/rect_006_3_r5000.png",
+        "bytes": 1753777,
+        "sha256": "9ed9037dd3b781677c417f5208259c44f8d3cbc4686654610bbe34327d2b699a",
+        "crc32": "b848f4ed",
+        "decoded_rgb_sha256": "a3697a017b9a4472a88c334eb29b678558399802b9da03a154ae525355b35bdc"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.0470611111111112,
+        "same_raster_full_rgb_rmse_0_255": 1.8848958304550059,
+        "same_raster_psnr_db": 42.625056533849886,
+        "next_best_other_view_id": 5,
+        "next_best_other_view_full_rgb_mae": 21.082155381944446,
+        "view_uniqueness_gap_full_rgb_mae": 20.035094270833333,
+        "thumbnail_best_rgb_mae": 0.1081271701388889,
+        "thumbnail_runner_up_rgb_mae": 19.204427083333332,
+        "thumbnail_view_uniqueness_gap": 19.096299913194443,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            0,
+            800,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.003324583557287042,
+            -0.01730268639244059
+          ],
+          "phase_response": 0.9593253488063812,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000006.jpg",
+      "original_name": "00000006.jpg",
+      "official_view_id": 7,
+      "official_camera_index": 7,
+      "official_camera_index_zero_based": 6,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000006.jpg",
+        "bytes": 470238,
+        "sha256": "7ff371a0926203867bbf49fa4877e41ae623ae538597e4baa06b5450f2b26a60",
+        "decoded_rgb_sha256": "924d55a4b372cf1ec8210f730857515e88b41a80f245337bc85315d0904a2df2",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_007_3_r5000.png",
+        "member": "Rectified/scan9/rect_007_3_r5000.png",
+        "bytes": 2008179,
+        "sha256": "8be11e080b239bf2efd6e36c0fe3895b241547acc2f6ef2a0afb73b414768e82",
+        "crc32": "c954c9d1",
+        "decoded_rgb_sha256": "8511ed341c1b504107a6c813a293dbfbd2d0d6a3333231d98b763247b02404b8"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.2183137152777779,
+        "same_raster_full_rgb_rmse_0_255": 2.0530798764701452,
+        "same_raster_psnr_db": 41.882686684244455,
+        "next_best_other_view_id": 18,
+        "next_best_other_view_full_rgb_mae": 42.69165381944445,
+        "view_uniqueness_gap_full_rgb_mae": 41.47334010416667,
+        "thumbnail_best_rgb_mae": 0.12114800347222222,
+        "thumbnail_runner_up_rgb_mae": 39.967122395833336,
+        "thumbnail_view_uniqueness_gap": 39.845974392361114,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            400,
+            800,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.0032377455665653088,
+            0.005149442404785987
+          ],
+          "phase_response": 0.9694843549728394,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000007.jpg",
+      "original_name": "00000007.jpg",
+      "official_view_id": 8,
+      "official_camera_index": 8,
+      "official_camera_index_zero_based": 7,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000007.jpg",
+        "bytes": 538844,
+        "sha256": "690c13d2cd2145680b295b04385ddcf2c66d61afff33e8af51153deab2a96019",
+        "decoded_rgb_sha256": "c1a4824f8dcd7c1090512357fd91a34b77df314f1195c6d49412261d142be766",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_008_3_r5000.png",
+        "member": "Rectified/scan9/rect_008_3_r5000.png",
+        "bytes": 2300291,
+        "sha256": "5297dedebb75dc3a379166d8fcd422e02a1ef29ef01840f7dfd031e67747ecf0",
+        "crc32": "54e7560c",
+        "decoded_rgb_sha256": "12dc062b163cedbb85145e35f8cb23f3198554566197d9f514d88d654b08bea6"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.3909491319444445,
+        "same_raster_full_rgb_rmse_0_255": 2.2361996919998,
+        "same_raster_psnr_db": 41.14059194226962,
+        "next_best_other_view_id": 17,
+        "next_best_other_view_full_rgb_mae": 42.19927482638889,
+        "view_uniqueness_gap_full_rgb_mae": 40.80832569444444,
+        "thumbnail_best_rgb_mae": 0.1417914496527778,
+        "thumbnail_runner_up_rgb_mae": 38.277018229166664,
+        "thumbnail_view_uniqueness_gap": 38.135226779513886,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            800,
+            800,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.015558562118144437,
+            -0.04243004952246565
+          ],
+          "phase_response": 0.951971340560913,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000008.jpg",
+      "original_name": "00000008.jpg",
+      "official_view_id": 9,
+      "official_camera_index": 9,
+      "official_camera_index_zero_based": 8,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000008.jpg",
+        "bytes": 564479,
+        "sha256": "9b8d64ff1df61dca2026cfe6256e0d893b928f5ea9e0584f12603fdeec82c464",
+        "decoded_rgb_sha256": "1701eb239095f888d093d1f5593707e0955c786f2d6a35cb82a4e5e909af0fc3",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_009_3_r5000.png",
+        "member": "Rectified/scan9/rect_009_3_r5000.png",
+        "bytes": 2346356,
+        "sha256": "9204a0e37adca2d278a823476fe76f720108f6488e9708dea2bdbc3d7b0b8cef",
+        "crc32": "eefcebad",
+        "decoded_rgb_sha256": "e155d7702f27d5c9aa837676eb279d0bc6e57d105258314ee0a8ce1f8400246c"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.5067430555555557,
+        "same_raster_full_rgb_rmse_0_255": 2.4127335091367037,
+        "same_raster_psnr_db": 40.480616490045634,
+        "next_best_other_view_id": 3,
+        "next_best_other_view_full_rgb_mae": 43.34555017361111,
+        "view_uniqueness_gap_full_rgb_mae": 41.838807118055556,
+        "thumbnail_best_rgb_mae": 0.15380859375,
+        "thumbnail_runner_up_rgb_mae": 39.64165581597222,
+        "thumbnail_view_uniqueness_gap": 39.48784722222222,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            800,
+            800,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.0007502579487663752,
+            0.0030342720426688174
+          ],
+          "phase_response": 0.981818185043335,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000009.jpg",
+      "original_name": "00000009.jpg",
+      "official_view_id": 10,
+      "official_camera_index": 10,
+      "official_camera_index_zero_based": 9,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000009.jpg",
+        "bytes": 607467,
+        "sha256": "858865b8f5a0a973320454abed7b2d5f05720b25cc42add597bfb74dacf82967",
+        "decoded_rgb_sha256": "7184b6d8228a66436272516917106c528328d35c1f69ee6c1e228d860cbdfef5",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_010_3_r5000.png",
+        "member": "Rectified/scan9/rect_010_3_r5000.png",
+        "bytes": 2496827,
+        "sha256": "e2206af069be88ae7889c3a16bc595e50e2ccc8432322e7a95a9410d8aff81d3",
+        "crc32": "c29c00e3",
+        "decoded_rgb_sha256": "14f805b6b0997662dfd156bacc8df3c272a8328b89c42957e9f0f7925b95e457"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.5629147569444444,
+        "same_raster_full_rgb_rmse_0_255": 2.4515413589662773,
+        "same_raster_psnr_db": 40.34201911965547,
+        "next_best_other_view_id": 14,
+        "next_best_other_view_full_rgb_mae": 49.529696875,
+        "view_uniqueness_gap_full_rgb_mae": 47.966782118055555,
+        "thumbnail_best_rgb_mae": 0.1552463107638889,
+        "thumbnail_runner_up_rgb_mae": 44.47612847222222,
+        "thumbnail_view_uniqueness_gap": 44.320882161458336,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            800,
+            400,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.010067806236918386,
+            0.00442087938230884
+          ],
+          "phase_response": 0.9762129276275635,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000010.jpg",
+      "original_name": "00000010.jpg",
+      "official_view_id": 11,
+      "official_camera_index": 11,
+      "official_camera_index_zero_based": 10,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000010.jpg",
+        "bytes": 594050,
+        "sha256": "89f1ab63b23b1aceda0688d0feb3d29a880186319190c1c88a6f78e7db26d477",
+        "decoded_rgb_sha256": "d8fa82f77075fd5f117e35e3c55037aae2e9bec1e49c74c16ed420ba7dd4c9d5",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_011_3_r5000.png",
+        "member": "Rectified/scan9/rect_011_3_r5000.png",
+        "bytes": 2461693,
+        "sha256": "eedd26ae188d65c628a4931fd9c43f2511d2633d76d7e84d8e41b5ce7586c025",
+        "crc32": "0340ce29",
+        "decoded_rgb_sha256": "7a32135882fa133571294b3f915702c15a21b873f42275e25b41d1291ef03e7e"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.5013300347222223,
+        "same_raster_full_rgb_rmse_0_255": 2.413625996584576,
+        "same_raster_psnr_db": 40.477404111210305,
+        "next_best_other_view_id": 13,
+        "next_best_other_view_full_rgb_mae": 41.5549125,
+        "view_uniqueness_gap_full_rgb_mae": 40.05358246527778,
+        "thumbnail_best_rgb_mae": 0.14759657118055555,
+        "thumbnail_runner_up_rgb_mae": 36.595675998263886,
+        "thumbnail_view_uniqueness_gap": 36.44807942708333,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            800,
+            800,
+            1200,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.02254080836189587,
+            -0.005349885412698541
+          ],
+          "phase_response": 0.9751779379844665,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000011.jpg",
+      "original_name": "00000011.jpg",
+      "official_view_id": 12,
+      "official_camera_index": 12,
+      "official_camera_index_zero_based": 11,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000011.jpg",
+        "bytes": 576631,
+        "sha256": "fe1bc6294f0a130c8e3389ce87d7c37703ac81becda3e20f42a89ab8ccde3ad2",
+        "decoded_rgb_sha256": "476e24a1bb216546cdf92c44205adccbc5cc0be8d283465539415f946a0fce20",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_012_3_r5000.png",
+        "member": "Rectified/scan9/rect_012_3_r5000.png",
+        "bytes": 2354631,
+        "sha256": "3bcfa819e5f8c8426c291bd8d148ab5ac7b1d57459dd55819d1f70494e98458c",
+        "crc32": "3fe8d535",
+        "decoded_rgb_sha256": "1ac32d012da8b20e1b45c6cf8d88450d8e8fbc1ae7fb2fce62e95711ad7f481e"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.4628100694444444,
+        "same_raster_full_rgb_rmse_0_255": 2.441414307208927,
+        "same_raster_psnr_db": 40.37797390262422,
+        "next_best_other_view_id": 1,
+        "next_best_other_view_full_rgb_mae": 45.861018055555554,
+        "view_uniqueness_gap_full_rgb_mae": 44.39820798611111,
+        "thumbnail_best_rgb_mae": 0.1442599826388889,
+        "thumbnail_runner_up_rgb_mae": 41.98109266493056,
+        "thumbnail_view_uniqueness_gap": 41.83683268229167,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            800,
+            800,
+            1200,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.0010891920772451158,
+            -0.009752257608425907
+          ],
+          "phase_response": 0.9688079409599304,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000012.jpg",
+      "original_name": "00000012.jpg",
+      "official_view_id": 13,
+      "official_camera_index": 13,
+      "official_camera_index_zero_based": 12,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000012.jpg",
+        "bytes": 626049,
+        "sha256": "bcf1f969b3240f0609bab9668faf20321e244ef7d97f05bb1ed59336415cb69f",
+        "decoded_rgb_sha256": "943f84af621f2326005127e1241be274651b4f528b409236bb66d441ab305bbf",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_013_3_r5000.png",
+        "member": "Rectified/scan9/rect_013_3_r5000.png",
+        "bytes": 2548285,
+        "sha256": "c811941b599485a8b9e013b5256f547a2ce176f8849c69d0fe6b7fea1e2fc79e",
+        "crc32": "48c016e0",
+        "decoded_rgb_sha256": "7d530530ffd30988156be49e0b9c8347f46bf7de3b5ef58a58895ed738a48c34"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.5886369791666666,
+        "same_raster_full_rgb_rmse_0_255": 2.5155513187967364,
+        "same_raster_psnr_db": 40.11813997613628,
+        "next_best_other_view_id": 11,
+        "next_best_other_view_full_rgb_mae": 41.55484166666667,
+        "view_uniqueness_gap_full_rgb_mae": 39.9662046875,
+        "thumbnail_best_rgb_mae": 0.15565321180555555,
+        "thumbnail_runner_up_rgb_mae": 36.5888671875,
+        "thumbnail_view_uniqueness_gap": 36.43321397569444,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            800,
+            800,
+            1200,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.01173984408404749,
+            -0.009083073370504735
+          ],
+          "phase_response": 0.9636570240020752,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000013.jpg",
+      "original_name": "00000013.jpg",
+      "official_view_id": 14,
+      "official_camera_index": 14,
+      "official_camera_index_zero_based": 13,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000013.jpg",
+        "bytes": 661695,
+        "sha256": "87a784cf93330d45eaf954862fba4d5e2abfb64edf9f453b5ceeca53c126fb28",
+        "decoded_rgb_sha256": "6e0e9ae3aa422546849cf61ea7277fbb12e5a62b3a5f30d314b9d8ffaacd2d0e",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_014_3_r5000.png",
+        "member": "Rectified/scan9/rect_014_3_r5000.png",
+        "bytes": 2689107,
+        "sha256": "c24b0c3c62a8fdee725e9742e5b0e0a735f6408f80e11beb3ba6b992af09ee97",
+        "crc32": "de8a4a7e",
+        "decoded_rgb_sha256": "9c5fc97e8506797233d0aff0be97ba3e6c76d14131c4de860a823d3e46daaef5"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.704203125,
+        "same_raster_full_rgb_rmse_0_255": 2.5956560265823616,
+        "same_raster_psnr_db": 39.84586081417858,
+        "next_best_other_view_id": 10,
+        "next_best_other_view_full_rgb_mae": 49.534084201388886,
+        "view_uniqueness_gap_full_rgb_mae": 47.82988107638889,
+        "thumbnail_best_rgb_mae": 0.16615125868055555,
+        "thumbnail_runner_up_rgb_mae": 44.47254774305556,
+        "thumbnail_view_uniqueness_gap": 44.306396484375,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            800,
+            800,
+            1200,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.0069266277843382795,
+            0.006648697504147094
+          ],
+          "phase_response": 0.9563806852340698,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000014.jpg",
+      "original_name": "00000014.jpg",
+      "official_view_id": 15,
+      "official_camera_index": 15,
+      "official_camera_index_zero_based": 14,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000014.jpg",
+        "bytes": 645646,
+        "sha256": "9d99944be733737cf1921e57b74987ca1248927beeff1cd5da119da258ab2621",
+        "decoded_rgb_sha256": "9c4380072fc837a02682166f26c2b67cad7810623cb2a7c45ec7f69f98b78151",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_015_3_r5000.png",
+        "member": "Rectified/scan9/rect_015_3_r5000.png",
+        "bytes": 2643374,
+        "sha256": "dc3edd0021913f844e236118ed393dbf5ba15939aa223c50c646bcdd21547ee8",
+        "crc32": "389a9be5",
+        "decoded_rgb_sha256": "37c6e1ad50b926bb9e60ef5d50fc1172189ff0748d811a6ea16cf6714b398042"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.7179769097222222,
+        "same_raster_full_rgb_rmse_0_255": 2.63671825565839,
+        "same_raster_psnr_db": 39.7095290867579,
+        "next_best_other_view_id": 10,
+        "next_best_other_view_full_rgb_mae": 56.76710138888889,
+        "view_uniqueness_gap_full_rgb_mae": 55.049124479166665,
+        "thumbnail_best_rgb_mae": 0.1742892795138889,
+        "thumbnail_runner_up_rgb_mae": 52.38490125868056,
+        "thumbnail_view_uniqueness_gap": 52.21061197916667,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            800,
+            400,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.0007963996299054088,
+            -0.005966301058805357
+          ],
+          "phase_response": 0.9776059607505798,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000015.jpg",
+      "original_name": "00000015.jpg",
+      "official_view_id": 16,
+      "official_camera_index": 16,
+      "official_camera_index_zero_based": 15,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000015.jpg",
+        "bytes": 597938,
+        "sha256": "7c7ffb49c02c85970b6ef634c6f6db2c2242e7d7456c3262d4b27e4d536927fb",
+        "decoded_rgb_sha256": "453c53d3d7d9754b99481028ed0e2bfe905a11447208e138fdb4810d96471da9",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_016_3_r5000.png",
+        "member": "Rectified/scan9/rect_016_3_r5000.png",
+        "bytes": 2519146,
+        "sha256": "61d06322ab3a5ea2791b3d118e1122b5f546e9e6598b6e18620e956d3f0591b3",
+        "crc32": "7f6b89c6",
+        "decoded_rgb_sha256": "64cf418682d89bb676be76432e6190df8aa1e6d9c60d87c1311109b8a7e529a9"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.6107916666666666,
+        "same_raster_full_rgb_rmse_0_255": 2.49699785019709,
+        "same_raster_psnr_db": 40.18244023980948,
+        "next_best_other_view_id": 9,
+        "next_best_other_view_full_rgb_mae": 51.16513385416667,
+        "view_uniqueness_gap_full_rgb_mae": 49.554342187500005,
+        "thumbnail_best_rgb_mae": 0.16463216145833334,
+        "thumbnail_runner_up_rgb_mae": 46.92138671875,
+        "thumbnail_view_uniqueness_gap": 46.756754557291664,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            800,
+            400,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.02501237269302692,
+            0.0009778193337410812
+          ],
+          "phase_response": 0.957815535736084,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000016.jpg",
+      "original_name": "00000016.jpg",
+      "official_view_id": 17,
+      "official_camera_index": 17,
+      "official_camera_index_zero_based": 16,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000016.jpg",
+        "bytes": 558736,
+        "sha256": "a1e2cc4efbf47e590d0d4e4d3068bf49eefbd152efdaf29bd0e71d08c2303119",
+        "decoded_rgb_sha256": "6e8a1e4eff7cdb6a778c7402cf39b6474ce52f65bd08d30124df95b880ffd6fb",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_017_3_r5000.png",
+        "member": "Rectified/scan9/rect_017_3_r5000.png",
+        "bytes": 2423859,
+        "sha256": "b5c955b27966ddbf9f708362cc3bee8e2d536171a61125a09731b99017af529c",
+        "crc32": "7158a385",
+        "decoded_rgb_sha256": "b72509dde7a7ef2c69be8a8e59b591b68d02093b50bc2a9f3cfbe2adaa801927"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.4618057291666666,
+        "same_raster_full_rgb_rmse_0_255": 2.303168070228967,
+        "same_raster_psnr_db": 40.8842909865225,
+        "next_best_other_view_id": 8,
+        "next_best_other_view_full_rgb_mae": 42.20365434027778,
+        "view_uniqueness_gap_full_rgb_mae": 40.74184861111111,
+        "thumbnail_best_rgb_mae": 0.1493869357638889,
+        "thumbnail_runner_up_rgb_mae": 38.27826605902778,
+        "thumbnail_view_uniqueness_gap": 38.12887912326389,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            800,
+            800,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.0007036814000969116,
+            0.002464299656850244
+          ],
+          "phase_response": 0.9660057988405227,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000017.jpg",
+      "original_name": "00000017.jpg",
+      "official_view_id": 18,
+      "official_camera_index": 18,
+      "official_camera_index_zero_based": 17,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000017.jpg",
+        "bytes": 483703,
+        "sha256": "1e25a1635876b0fa8d282a401cbf569ba36462375c074f91217914305989e64b",
+        "decoded_rgb_sha256": "d0ee6bce2cf7cbe891b76a67f759f2b0bb6593d369693ec0d78e82d4ed1469ef",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_018_3_r5000.png",
+        "member": "Rectified/scan9/rect_018_3_r5000.png",
+        "bytes": 2119814,
+        "sha256": "93e92f69113aa1f55c7bb24886523bc5bb8d4ec79863067b261521de4fa9bd0f",
+        "crc32": "1d281e6c",
+        "decoded_rgb_sha256": "889694f681755b6b2cd5eec8947418a6653cbfccd1c773dccc02fc84ebd45091"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.2474085069444445,
+        "same_raster_full_rgb_rmse_0_255": 2.055300185901482,
+        "same_raster_psnr_db": 41.873298378261204,
+        "next_best_other_view_id": 7,
+        "next_best_other_view_full_rgb_mae": 42.7074,
+        "view_uniqueness_gap_full_rgb_mae": 41.459991493055554,
+        "thumbnail_best_rgb_mae": 0.1325412326388889,
+        "thumbnail_runner_up_rgb_mae": 39.98280164930556,
+        "thumbnail_view_uniqueness_gap": 39.85026041666667,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            0,
+            400,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.011147597884644256,
+            -0.014021496406883216
+          ],
+          "phase_response": 0.9737460792541504,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000018.jpg",
+      "original_name": "00000018.jpg",
+      "official_view_id": 19,
+      "official_camera_index": 19,
+      "official_camera_index_zero_based": 18,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000018.jpg",
+        "bytes": 438635,
+        "sha256": "85a44c0e81c40007b01b39bde3862a84affefbd3b76d018ceab47719ca6d42fa",
+        "decoded_rgb_sha256": "4220b9d7d3f7521116732d80e0f46c860c0fea2da5393459fd6fbabbad033d1a",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_019_3_r5000.png",
+        "member": "Rectified/scan9/rect_019_3_r5000.png",
+        "bytes": 1965453,
+        "sha256": "157311ea58f60174661a3e098a9c9e3bea7b8e6b921d6876004a6ada35529806",
+        "crc32": "323aebfb",
+        "decoded_rgb_sha256": "a709611a2d090d946c15cb43024d1678ebf5bab22ebc1924d540113992cfc7a9"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.171272048611111,
+        "same_raster_full_rgb_rmse_0_255": 1.9767181784322325,
+        "same_raster_psnr_db": 42.21190848518966,
+        "next_best_other_view_id": 7,
+        "next_best_other_view_full_rgb_mae": 44.92973090277778,
+        "view_uniqueness_gap_full_rgb_mae": 43.75845885416667,
+        "thumbnail_best_rgb_mae": 0.129638671875,
+        "thumbnail_runner_up_rgb_mae": 42.802273220486114,
+        "thumbnail_view_uniqueness_gap": 42.672634548611114,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            0,
+            400,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.014514763328577374,
+            -0.034485028371221915
+          ],
+          "phase_response": 0.9757640123367309,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000019.jpg",
+      "original_name": "00000019.jpg",
+      "official_view_id": 20,
+      "official_camera_index": 20,
+      "official_camera_index_zero_based": 19,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000019.jpg",
+        "bytes": 436162,
+        "sha256": "8562f6c1cd4102ba5704bc72a53da4b1e5344a92a28f0f9d735734516c7fa4db",
+        "decoded_rgb_sha256": "375f6d6d56e1f571b4f9f84be6f67d35431cc4fd5ad9592bc05a8528c589e85f",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_020_3_r5000.png",
+        "member": "Rectified/scan9/rect_020_3_r5000.png",
+        "bytes": 2134280,
+        "sha256": "d80431ba3773e82e6e8fa8cc4de9da2854a5a99179d1d179ba1b9e8fed1347ab",
+        "crc32": "ce1eeb68",
+        "decoded_rgb_sha256": "c13b140f741876c1579e0b9b6721dcc402df63f7f126feb72ac00b33a6bd4b9c"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.2072076388888888,
+        "same_raster_full_rgb_rmse_0_255": 1.9316242445730025,
+        "same_raster_psnr_db": 42.41235065342343,
+        "next_best_other_view_id": 21,
+        "next_best_other_view_full_rgb_mae": 38.78832170138889,
+        "view_uniqueness_gap_full_rgb_mae": 37.5811140625,
+        "thumbnail_best_rgb_mae": 0.15223524305555555,
+        "thumbnail_runner_up_rgb_mae": 36.707600911458336,
+        "thumbnail_view_uniqueness_gap": 36.55536566840278,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            400,
+            800,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.0004997742855721299,
+            0.009805105064316422
+          ],
+          "phase_response": 0.9868458088159561,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000020.jpg",
+      "original_name": "00000020.jpg",
+      "official_view_id": 21,
+      "official_camera_index": 21,
+      "official_camera_index_zero_based": 20,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000020.jpg",
+        "bytes": 467265,
+        "sha256": "cd9c0f507deb11408259efe29b7f6fc2b85f621271179117309d20d3ae4c2a18",
+        "decoded_rgb_sha256": "ca192a7503345dd9d43b1db9b7516085489fa49adc504686a73f3f9c57bf9586",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_021_3_r5000.png",
+        "member": "Rectified/scan9/rect_021_3_r5000.png",
+        "bytes": 2211861,
+        "sha256": "7138792c2f52d575852e6f01df6ecbca4a19c3bcf5fe4cd3881b1a2d36f610cf",
+        "crc32": "ba230a2a",
+        "decoded_rgb_sha256": "421177b9f7779604668087eaec69426e35fdfcc9fd4d2629a18b193f6929d841"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.2700164930555555,
+        "same_raster_full_rgb_rmse_0_255": 2.023071226501924,
+        "same_raster_psnr_db": 42.01058014276168,
+        "next_best_other_view_id": 20,
+        "next_best_other_view_full_rgb_mae": 38.78122916666667,
+        "view_uniqueness_gap_full_rgb_mae": 37.51121267361111,
+        "thumbnail_best_rgb_mae": 0.151611328125,
+        "thumbnail_runner_up_rgb_mae": 36.695529513888886,
+        "thumbnail_view_uniqueness_gap": 36.543918185763886,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            800,
+            800,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.006659873777124403,
+            -0.013807769605591602
+          ],
+          "phase_response": 0.9627681059837341,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000021.jpg",
+      "original_name": "00000021.jpg",
+      "official_view_id": 22,
+      "official_camera_index": 22,
+      "official_camera_index_zero_based": 21,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000021.jpg",
+        "bytes": 508129,
+        "sha256": "a3ee00fa3dda22d4d43e781f7a0df88495c0776e487857fea2ac91c001a238e9",
+        "decoded_rgb_sha256": "b6794ae0a56366e4356d8542399b650c9c96b83b4eff5bdd9a801366e4c997eb",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_022_3_r5000.png",
+        "member": "Rectified/scan9/rect_022_3_r5000.png",
+        "bytes": 2337370,
+        "sha256": "2f9685d09b8f9a68847edebfd7e84220abf5e2647d87c88d9495fc5129f0b0cf",
+        "crc32": "bedda624",
+        "decoded_rgb_sha256": "95eab0e14081310d943f9fa7637d696ccfce690f1ce28bf34e42a9b2a9c7b895"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.3490432291666667,
+        "same_raster_full_rgb_rmse_0_255": 2.123951252644728,
+        "same_raster_psnr_db": 41.58791271030542,
+        "next_best_other_view_id": 21,
+        "next_best_other_view_full_rgb_mae": 42.44451145833333,
+        "view_uniqueness_gap_full_rgb_mae": 41.09546822916666,
+        "thumbnail_best_rgb_mae": 0.15625,
+        "thumbnail_runner_up_rgb_mae": 39.937717013888886,
+        "thumbnail_view_uniqueness_gap": 39.781467013888886,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            1200,
+            0,
+            1600,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.003165157099630278,
+            -0.012356500451431884
+          ],
+          "phase_response": 0.9747957530975342,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000022.jpg",
+      "original_name": "00000022.jpg",
+      "official_view_id": 23,
+      "official_camera_index": 23,
+      "official_camera_index_zero_based": 22,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000022.jpg",
+        "bytes": 566779,
+        "sha256": "620d5396ac82d24e3844dd79ef1ed2b3355c3301444d08c5d96c54e7026a97c2",
+        "decoded_rgb_sha256": "9b77a0873485c5def37f953a42e82e724a341aaedbd8f5a76368824ef3ec8e9c",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_023_3_r5000.png",
+        "member": "Rectified/scan9/rect_023_3_r5000.png",
+        "bytes": 2518083,
+        "sha256": "4fdbdf2795a829c2a8b72f8d7eb90d0bbbe52fc60f0dfe9c913f34b51d2b166f",
+        "crc32": "9279d7dc",
+        "decoded_rgb_sha256": "672b459629192a9bfa85cc9265c4655405de682dcc2548aa3ef8aa34fb356a34"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.5147675347222223,
+        "same_raster_full_rgb_rmse_0_255": 2.341317033506759,
+        "same_raster_psnr_db": 40.74159911449678,
+        "next_best_other_view_id": 22,
+        "next_best_other_view_full_rgb_mae": 47.07506684027778,
+        "view_uniqueness_gap_full_rgb_mae": 45.56029930555555,
+        "thumbnail_best_rgb_mae": 0.1701931423611111,
+        "thumbnail_runner_up_rgb_mae": 43.892361111111114,
+        "thumbnail_view_uniqueness_gap": 43.72216796875,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            800,
+            0,
+            1200,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.0024756556401825947,
+            -0.006998323921948213
+          ],
+          "phase_response": 0.945789830493927,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000023.jpg",
+      "original_name": "00000023.jpg",
+      "official_view_id": 24,
+      "official_camera_index": 24,
+      "official_camera_index_zero_based": 23,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000023.jpg",
+        "bytes": 606645,
+        "sha256": "b193d97324fcdc6453295933d23aca6239c833c3e7cf4f65100f223972cab723",
+        "decoded_rgb_sha256": "fc96a1c9bd6258666850e956a704aad4aa665d591eb0ecbd7feb80ae1568e5e5",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_024_3_r5000.png",
+        "member": "Rectified/scan9/rect_024_3_r5000.png",
+        "bytes": 2644297,
+        "sha256": "82ac0326b39c91f22a3f80101df575e81fa1adeb222e1f93cbdad4dce0c995ea",
+        "crc32": "8c568526",
+        "decoded_rgb_sha256": "8c77d4fb82a749272d81468ae8219662e0e0d29c63374f87cc0a70bfb51223a3"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.6613631944444445,
+        "same_raster_full_rgb_rmse_0_255": 2.5141079708097043,
+        "same_raster_psnr_db": 40.12312510969978,
+        "next_best_other_view_id": 23,
+        "next_best_other_view_full_rgb_mae": 48.831609375,
+        "view_uniqueness_gap_full_rgb_mae": 47.17024618055555,
+        "thumbnail_best_rgb_mae": 0.18470594618055555,
+        "thumbnail_runner_up_rgb_mae": 44.675537109375,
+        "thumbnail_view_uniqueness_gap": 44.49083116319444,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            800,
+            0,
+            1200,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.00480344032231983,
+            -0.02377865454425887
+          ],
+          "phase_response": 0.9750629205703736,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000024.jpg",
+      "original_name": "00000024.jpg",
+      "official_view_id": 25,
+      "official_camera_index": 25,
+      "official_camera_index_zero_based": 24,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000024.jpg",
+        "bytes": 653019,
+        "sha256": "b9f833511c4760c63edbba2a74385242812dc56acf1e11f94c76241a29b1c0c2",
+        "decoded_rgb_sha256": "9bb9d04495e1bc23d6814a6650cf82f6eb3577824abe14d5822f035ae880bf10",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_025_3_r5000.png",
+        "member": "Rectified/scan9/rect_025_3_r5000.png",
+        "bytes": 2788356,
+        "sha256": "1b5ed63596d5c619c48243ed99fdee37a03227b3a84334911a3cb9fb579c7038",
+        "crc32": "0c3e0352",
+        "decoded_rgb_sha256": "d3a1ea444045191e0b6af5d6e2b2ad1dcda0d61ea13fffc6c1f108918c944cd5"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.7978581597222223,
+        "same_raster_full_rgb_rmse_0_255": 2.6613880372321175,
+        "same_raster_psnr_db": 39.62863960023245,
+        "next_best_other_view_id": 24,
+        "next_best_other_view_full_rgb_mae": 50.88337673611111,
+        "view_uniqueness_gap_full_rgb_mae": 49.085518576388885,
+        "thumbnail_best_rgb_mae": 0.1920844184027778,
+        "thumbnail_runner_up_rgb_mae": 46.06689453125,
+        "thumbnail_view_uniqueness_gap": 45.87481011284722,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            0,
+            800,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.0026914277272567233,
+            -0.00498064750141225
+          ],
+          "phase_response": 0.9710619235515594,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000025.jpg",
+      "original_name": "00000025.jpg",
+      "official_view_id": 26,
+      "official_camera_index": 26,
+      "official_camera_index_zero_based": 25,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000025.jpg",
+        "bytes": 689266,
+        "sha256": "9b249fba6821613e9cae59331504161bcd5874007907c79e43d0fa4e9590d2af",
+        "decoded_rgb_sha256": "5a0d466a4b68839a601777d8f8bf8c0900215d0286b35ef2058cd2c73dca0888",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_026_3_r5000.png",
+        "member": "Rectified/scan9/rect_026_3_r5000.png",
+        "bytes": 2906867,
+        "sha256": "4a4fc334c3e18e8e10711af0fb8b546b22b730918730981ada43d73a7473e440",
+        "crc32": "b737e25b",
+        "decoded_rgb_sha256": "a7819654179abf94cc8ed06d0e128eac3e19ad18e5b1948ce4b7e8b60c8e8b89"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.8680729166666667,
+        "same_raster_full_rgb_rmse_0_255": 2.7109609689185867,
+        "same_raster_psnr_db": 39.46833831133207,
+        "next_best_other_view_id": 27,
+        "next_best_other_view_full_rgb_mae": 51.520533506944446,
+        "view_uniqueness_gap_full_rgb_mae": 49.65246059027778,
+        "thumbnail_best_rgb_mae": 0.1964789496527778,
+        "thumbnail_runner_up_rgb_mae": 45.884114583333336,
+        "thumbnail_view_uniqueness_gap": 45.68763563368056,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            0,
+            800,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.0034480922032855688,
+            -0.003238656033289544
+          ],
+          "phase_response": 0.9797431964397431,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000026.jpg",
+      "original_name": "00000026.jpg",
+      "official_view_id": 27,
+      "official_camera_index": 27,
+      "official_camera_index_zero_based": 26,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000026.jpg",
+        "bytes": 679168,
+        "sha256": "edf3e473ededa8fff394170e69095be5619fdc757b3989db7eb57a2abfb70715",
+        "decoded_rgb_sha256": "d51517a403bee0395230510886d2c2d4fb5960e4a800880ec9219ac64424a9e6",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_027_3_r5000.png",
+        "member": "Rectified/scan9/rect_027_3_r5000.png",
+        "bytes": 2862541,
+        "sha256": "16f52e540148b596fc87b680b6008572f0d40aa6efd4c07e7da9b53b43aa528e",
+        "crc32": "227f3195",
+        "decoded_rgb_sha256": "2f56c11fc1581ccca5403bcc243af37c5695d4ac37d53207c628486dfc9e7702"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.8074744791666666,
+        "same_raster_full_rgb_rmse_0_255": 2.654763309443361,
+        "same_raster_psnr_db": 39.650287473096974,
+        "next_best_other_view_id": 26,
+        "next_best_other_view_full_rgb_mae": 51.50598090277778,
+        "view_uniqueness_gap_full_rgb_mae": 49.698506423611114,
+        "thumbnail_best_rgb_mae": 0.1874728732638889,
+        "thumbnail_runner_up_rgb_mae": 45.858181423611114,
+        "thumbnail_view_uniqueness_gap": 45.67070855034723,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            1200,
+            0,
+            1600,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.007958093672073119,
+            -0.0017652081340315817
+          ],
+          "phase_response": 0.9722591378211975,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000027.jpg",
+      "original_name": "00000027.jpg",
+      "official_view_id": 28,
+      "official_camera_index": 28,
+      "official_camera_index_zero_based": 27,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000027.jpg",
+        "bytes": 630305,
+        "sha256": "a1d35946824b9ed6ff909ad6e0a7552a99190cc792ad1f3403b3ac6cec8e65d8",
+        "decoded_rgb_sha256": "39dab6f5cae328c6ec216ca16727d2f3355967743c85c89b66aae5d0f012f26e",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_028_3_r5000.png",
+        "member": "Rectified/scan9/rect_028_3_r5000.png",
+        "bytes": 2672321,
+        "sha256": "ccdbfc6d25a92342f66ee0dd38e3898865d2de84d8fd418cfd3def4c42688515",
+        "crc32": "7e264bf2",
+        "decoded_rgb_sha256": "80898097b97fecd9ee360b0a6c4f6823657b64a744ae8b39e85aec5b9ec11aa1"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.6610168402777779,
+        "same_raster_full_rgb_rmse_0_255": 2.5517754236021637,
+        "same_raster_psnr_db": 39.99395460097268,
+        "next_best_other_view_id": 27,
+        "next_best_other_view_full_rgb_mae": 52.49923715277778,
+        "view_uniqueness_gap_full_rgb_mae": 50.838220312500006,
+        "thumbnail_best_rgb_mae": 0.17198350694444445,
+        "thumbnail_runner_up_rgb_mae": 47.36518012152778,
+        "thumbnail_view_uniqueness_gap": 47.193196614583336,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            1200,
+            0,
+            1600,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.02372797628456169,
+            0.00672529201401062
+          ],
+          "phase_response": 0.9728890248775482,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000028.jpg",
+      "original_name": "00000028.jpg",
+      "official_view_id": 29,
+      "official_camera_index": 29,
+      "official_camera_index_zero_based": 28,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000028.jpg",
+        "bytes": 575361,
+        "sha256": "96d917f1ffa5b23956ab85a8c68b05eb767a4e406f49c4e4cef52ca2a912bc01",
+        "decoded_rgb_sha256": "152e71fcc7bd32e9255675d952ddf9a14ec324e72a1b13a46659e088647cf337",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_029_3_r5000.png",
+        "member": "Rectified/scan9/rect_029_3_r5000.png",
+        "bytes": 2561874,
+        "sha256": "1ef32964533ee7548830d81ae4846dd69a62856bbbfdd4f778026d34d16ed10f",
+        "crc32": "237d5ecf",
+        "decoded_rgb_sha256": "2696534f90441a15b375a4c64df451577974d54489322773ae2b7bd1a0b97221"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.5736326388888888,
+        "same_raster_full_rgb_rmse_0_255": 2.4174033359968896,
+        "same_raster_psnr_db": 40.463821266773536,
+        "next_best_other_view_id": 30,
+        "next_best_other_view_full_rgb_mae": 41.153168055555554,
+        "view_uniqueness_gap_full_rgb_mae": 39.579535416666666,
+        "thumbnail_best_rgb_mae": 0.1747775607638889,
+        "thumbnail_runner_up_rgb_mae": 36.538791232638886,
+        "thumbnail_view_uniqueness_gap": 36.364013671875,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            800,
+            0,
+            1200,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.008070624794839887,
+            0.0009242891725307345
+          ],
+          "phase_response": 0.9519338661432266,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000029.jpg",
+      "original_name": "00000029.jpg",
+      "official_view_id": 30,
+      "official_camera_index": 30,
+      "official_camera_index_zero_based": 29,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000029.jpg",
+        "bytes": 619941,
+        "sha256": "d80f6defa42d6abd515d544c000dbc600dc8c20432e18aba77e048e8d6eb4ad4",
+        "decoded_rgb_sha256": "bae753770b008f14db64d4f24dd356e5bf90399bad642d3b0fcea7ef5e534eb3",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_030_3_r5000.png",
+        "member": "Rectified/scan9/rect_030_3_r5000.png",
+        "bytes": 2733362,
+        "sha256": "df762ee214eefd21e8ae7c3ab8433b6481e9652095d7d9deffb7dd16c76bd550",
+        "crc32": "058a3f53",
+        "decoded_rgb_sha256": "6d772e9fb047f1c83170326049e727938b1ceceeeeddee15f0b7b7eee5e64d32"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.7013958333333334,
+        "same_raster_full_rgb_rmse_0_255": 2.5137048658857664,
+        "same_raster_psnr_db": 40.12451789220904,
+        "next_best_other_view_id": 29,
+        "next_best_other_view_full_rgb_mae": 41.14850833333333,
+        "view_uniqueness_gap_full_rgb_mae": 39.447112499999996,
+        "thumbnail_best_rgb_mae": 0.18953450520833334,
+        "thumbnail_runner_up_rgb_mae": 36.53173828125,
+        "thumbnail_view_uniqueness_gap": 36.342203776041664,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            800,
+            0,
+            1200,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.02130603531938391,
+            0.0008223360005672475
+          ],
+          "phase_response": 0.9622420485496521,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000030.jpg",
+      "original_name": "00000030.jpg",
+      "official_view_id": 31,
+      "official_camera_index": 31,
+      "official_camera_index_zero_based": 30,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000030.jpg",
+        "bytes": 658591,
+        "sha256": "a8dcf84669e1db47904a53acc7ff767f90fdb14177de3fc5832eaef24a965d14",
+        "decoded_rgb_sha256": "1379e758962cc21f45bba50268abc5b9114c590d2dbbd8888e5c34052af71bb7",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_031_3_r5000.png",
+        "member": "Rectified/scan9/rect_031_3_r5000.png",
+        "bytes": 2875385,
+        "sha256": "50afbb93db32deb6087f05b9001b702d6655214c984212e9ab3b61148ac9a41a",
+        "crc32": "6e522da0",
+        "decoded_rgb_sha256": "3fcba7caf41382e6117cd8f1cefb2eb5bacae3b382a7cdc63b3d33e4d136d80f"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.8259255208333334,
+        "same_raster_full_rgb_rmse_0_255": 2.62712642047669,
+        "same_raster_psnr_db": 39.74118416746559,
+        "next_best_other_view_id": 32,
+        "next_best_other_view_full_rgb_mae": 41.105199131944445,
+        "view_uniqueness_gap_full_rgb_mae": 39.279273611111115,
+        "thumbnail_best_rgb_mae": 0.19666883680555555,
+        "thumbnail_runner_up_rgb_mae": 35.23619249131944,
+        "thumbnail_view_uniqueness_gap": 35.039523654513886,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            1200,
+            0,
+            1600,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.009438385718141262,
+            -0.002670018634205462
+          ],
+          "phase_response": 0.9739160431623459,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000031.jpg",
+      "original_name": "00000031.jpg",
+      "official_view_id": 32,
+      "official_camera_index": 32,
+      "official_camera_index_zero_based": 31,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000031.jpg",
+        "bytes": 664233,
+        "sha256": "6ce657f75ec9962d033ad80c8dcbb6847f4bb5de4ae096e134685a32dda992f9",
+        "decoded_rgb_sha256": "a22718e546b39d8171c8e6b1bcbdc963b397c93e8e779a9bbb030b9439f25889",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_032_3_r5000.png",
+        "member": "Rectified/scan9/rect_032_3_r5000.png",
+        "bytes": 2904033,
+        "sha256": "ce60269b6f9d334c1d5910eff683650c0d3172a44e9deb9ba542a28d5b4a67d0",
+        "crc32": "14d9bc01",
+        "decoded_rgb_sha256": "a9d099e8c6c6871641b1bcacac78084d0680e4dc2ed7293ae8c862e44134d671"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.8628850694444445,
+        "same_raster_full_rgb_rmse_0_255": 2.660678106444128,
+        "same_raster_psnr_db": 39.63095688842287,
+        "next_best_other_view_id": 33,
+        "next_best_other_view_full_rgb_mae": 39.72877864583333,
+        "view_uniqueness_gap_full_rgb_mae": 37.865893576388885,
+        "thumbnail_best_rgb_mae": 0.2002495659722222,
+        "thumbnail_runner_up_rgb_mae": 33.848551432291664,
+        "thumbnail_view_uniqueness_gap": 33.64830186631944,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            1200,
+            0,
+            1600,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.003325359053860666,
+            0.011598852991681952
+          ],
+          "phase_response": 0.9576297435760498,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000032.jpg",
+      "original_name": "00000032.jpg",
+      "official_view_id": 33,
+      "official_camera_index": 33,
+      "official_camera_index_zero_based": 32,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000032.jpg",
+        "bytes": 638245,
+        "sha256": "b589890bfce15eed866fd2ac94f9f05e7677ce1f7c1373e49c2b30a5b92b6af0",
+        "decoded_rgb_sha256": "4f0f6c49d965b2b9850d36e3e2cf27adf7f78ed47c2428230bd07b19133b3343",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_033_3_r5000.png",
+        "member": "Rectified/scan9/rect_033_3_r5000.png",
+        "bytes": 2819670,
+        "sha256": "e1cf342de2f979c9b5d31be75dae76d7dd457d9f455a19be5ee32981a2eb7433",
+        "crc32": "8f4717ea",
+        "decoded_rgb_sha256": "3af64c2ee5b19727bf644467ac7e1092b4b74e761fc370ed690e4865edc5c84f"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.808318576388889,
+        "same_raster_full_rgb_rmse_0_255": 2.629274528954919,
+        "same_raster_psnr_db": 39.734084924317784,
+        "next_best_other_view_id": 45,
+        "next_best_other_view_full_rgb_mae": 38.955839930555555,
+        "view_uniqueness_gap_full_rgb_mae": 37.14752135416666,
+        "thumbnail_best_rgb_mae": 0.2004937065972222,
+        "thumbnail_runner_up_rgb_mae": 33.131103515625,
+        "thumbnail_view_uniqueness_gap": 32.93060980902778,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            1200,
+            0,
+            1600,
+            400
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.003094489779584819,
+            0.015201510853103173
+          ],
+          "phase_response": 0.9616924865722656,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000033.jpg",
+      "original_name": "00000033.jpg",
+      "official_view_id": 34,
+      "official_camera_index": 34,
+      "official_camera_index_zero_based": 33,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000033.jpg",
+        "bytes": 601540,
+        "sha256": "bfd74cd88d619e5321ed2434d31835461d5dca95088f35be9a4fb7e9a2d23e2f",
+        "decoded_rgb_sha256": "93def5b4705770028411174c7d0af04f10de5210d492b7a7e143eda13fd215ea",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_034_3_r5000.png",
+        "member": "Rectified/scan9/rect_034_3_r5000.png",
+        "bytes": 2715808,
+        "sha256": "e93f12870c6005949d2d0c6e9e1191800cd2fd671484ea994f768ae41472dc98",
+        "crc32": "fee90613",
+        "decoded_rgb_sha256": "9bf4c18bcf337161dbad0d58e76e09b1e66ca5b19c678abe60af61e6ad45d881"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.708943576388889,
+        "same_raster_full_rgb_rmse_0_255": 2.5307201091454843,
+        "same_raster_psnr_db": 40.06592128848703,
+        "next_best_other_view_id": 35,
+        "next_best_other_view_full_rgb_mae": 35.39896371527778,
+        "view_uniqueness_gap_full_rgb_mae": 33.69002013888889,
+        "thumbnail_best_rgb_mae": 0.1931694878472222,
+        "thumbnail_runner_up_rgb_mae": 30.642903645833332,
+        "thumbnail_view_uniqueness_gap": 30.44973415798611,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            800,
+            400,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.004238357784117852,
+            0.020207237359585406
+          ],
+          "phase_response": 0.9606560082435608,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000034.jpg",
+      "original_name": "00000034.jpg",
+      "official_view_id": 35,
+      "official_camera_index": 35,
+      "official_camera_index_zero_based": 34,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000034.jpg",
+        "bytes": 575463,
+        "sha256": "ef349b256d58ba169c9a96ed864a988928475c6cce7639e2441285e60274be18",
+        "decoded_rgb_sha256": "f34db02a19a0f912da0624c446788ea00c6d47cccd935fa7892e30a7200a64a4",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_035_3_r5000.png",
+        "member": "Rectified/scan9/rect_035_3_r5000.png",
+        "bytes": 2640892,
+        "sha256": "78ffdb3ba8ab48bf927be52b3f9fbd5aa7c159448c9ee8554b788e3e68b9c409",
+        "crc32": "b9062f92",
+        "decoded_rgb_sha256": "15606810d42f80a18294bc6eed171f2350ecc13283a00695ae5c42e4ddc5a49b"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.6192503472222222,
+        "same_raster_full_rgb_rmse_0_255": 2.4203990574329315,
+        "same_raster_psnr_db": 40.45306410598457,
+        "next_best_other_view_id": 34,
+        "next_best_other_view_full_rgb_mae": 35.42704305555556,
+        "view_uniqueness_gap_full_rgb_mae": 33.80779270833334,
+        "thumbnail_best_rgb_mae": 0.1860894097222222,
+        "thumbnail_runner_up_rgb_mae": 30.694959852430557,
+        "thumbnail_view_uniqueness_gap": 30.508870442708336,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            400,
+            400,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.005753214966546238,
+            0.004434548487722623
+          ],
+          "phase_response": 0.9662430908203125,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000035.jpg",
+      "original_name": "00000035.jpg",
+      "official_view_id": 36,
+      "official_camera_index": 36,
+      "official_camera_index_zero_based": 35,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000035.jpg",
+        "bytes": 535845,
+        "sha256": "548ca9ce50f3143308c69534890a05f5131229686fffd2c629752feead04011b",
+        "decoded_rgb_sha256": "409bcfa65c87ebfc13a6e12fc620343f8d8b01033d3dbf966367077495596b4b",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_036_3_r5000.png",
+        "member": "Rectified/scan9/rect_036_3_r5000.png",
+        "bytes": 2539801,
+        "sha256": "6632bc67440a73034971ac01709aa6aeaa137d9d2ed25782a367ee34cc115995",
+        "crc32": "1429d17c",
+        "decoded_rgb_sha256": "113895cfb63b010fed0e09c18c7ea06c0019f03c695cfe59cc2f4e711192dcc7"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.4886923611111111,
+        "same_raster_full_rgb_rmse_0_255": 2.2471175981688187,
+        "same_raster_psnr_db": 41.09828759065347,
+        "next_best_other_view_id": 35,
+        "next_best_other_view_full_rgb_mae": 36.213548090277776,
+        "view_uniqueness_gap_full_rgb_mae": 34.72485572916666,
+        "thumbnail_best_rgb_mae": 0.17195638020833334,
+        "thumbnail_runner_up_rgb_mae": 32.285237630208336,
+        "thumbnail_view_uniqueness_gap": 32.11328125,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            400,
+            400,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.01854368598733913,
+            0.007543192771976237
+          ],
+          "phase_response": 0.9922919717788696,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000036.jpg",
+      "original_name": "00000036.jpg",
+      "official_view_id": 37,
+      "official_camera_index": 37,
+      "official_camera_index_zero_based": 36,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000036.jpg",
+        "bytes": 496422,
+        "sha256": "2f919be66b7d792b7d894f7a2e401a08a840621290280236701bf06c4275b435",
+        "decoded_rgb_sha256": "61553723c0d393efcb4b8b45f721bf12fb043ddf1385001c3fd12b6161388175",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_037_3_r5000.png",
+        "member": "Rectified/scan9/rect_037_3_r5000.png",
+        "bytes": 2437777,
+        "sha256": "4ac67028166924f3df85faf8f7d70665a017f995ade6f160eeeb6b4424973b8e",
+        "crc32": "17e2f102",
+        "decoded_rgb_sha256": "48bb812c3f5201400df54df879ae7a161ef48ece21ab08c41baf959a79775470"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.3698930555555555,
+        "same_raster_full_rgb_rmse_0_255": 2.091057846322446,
+        "same_raster_psnr_db": 41.723482665466314,
+        "next_best_other_view_id": 38,
+        "next_best_other_view_full_rgb_mae": 34.954525,
+        "view_uniqueness_gap_full_rgb_mae": 33.58463194444444,
+        "thumbnail_best_rgb_mae": 0.1684027777777778,
+        "thumbnail_runner_up_rgb_mae": 32.426350911458336,
+        "thumbnail_view_uniqueness_gap": 32.25794813368056,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            400,
+            400,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.007480337326143172,
+            0.009852496650609055
+          ],
+          "phase_response": 0.9831963033676148,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000037.jpg",
+      "original_name": "00000037.jpg",
+      "official_view_id": 38,
+      "official_camera_index": 38,
+      "official_camera_index_zero_based": 37,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000037.jpg",
+        "bytes": 467843,
+        "sha256": "b3f83d598f885712172a1023d2da2551179ee4a9b75e032e50daf4f0767b2fdc",
+        "decoded_rgb_sha256": "dba22fd6aa04e1d3b90b1551822e6b617bdeeeef3d7a63597c7dabe9ddb81afb",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_038_3_r5000.png",
+        "member": "Rectified/scan9/rect_038_3_r5000.png",
+        "bytes": 2375466,
+        "sha256": "d361976c2533ded308d415fcd0419a6ee7672a8be710e98b27e256f868026358",
+        "crc32": "e68920e0",
+        "decoded_rgb_sha256": "c5d46b0216064763427612392c535b16844c48a04a17f6e38efc80a08fb75924"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.31249375,
+        "same_raster_full_rgb_rmse_0_255": 1.9914798552556061,
+        "same_raster_psnr_db": 42.14728525513876,
+        "next_best_other_view_id": 37,
+        "next_best_other_view_full_rgb_mae": 34.962240625,
+        "view_uniqueness_gap_full_rgb_mae": 33.649746875,
+        "thumbnail_best_rgb_mae": 0.16541883680555555,
+        "thumbnail_runner_up_rgb_mae": 32.44517686631944,
+        "thumbnail_view_uniqueness_gap": 32.279758029513886,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            400,
+            400,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.0009322420407045229,
+            0.0013812821633791827
+          ],
+          "phase_response": 0.9833495788574219,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000038.jpg",
+      "original_name": "00000038.jpg",
+      "official_view_id": 39,
+      "official_camera_index": 39,
+      "official_camera_index_zero_based": 38,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000038.jpg",
+        "bytes": 470921,
+        "sha256": "2e4e1b0cf1da8947c89e2adf630b677e1630fbbdffe07604bd062ab728034695",
+        "decoded_rgb_sha256": "a4d16a906416a919dbeae442ddb60c122f8d7595bc0325d979571b9bd84dabad",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_039_3_r5000.png",
+        "member": "Rectified/scan9/rect_039_3_r5000.png",
+        "bytes": 2499965,
+        "sha256": "1b74833a8c532a7b7c370600562b8a5fc5f63fe8da6cc04a1184b4c94db9b107",
+        "crc32": "67ab956e",
+        "decoded_rgb_sha256": "55976cf737b8b2d1200cd94bc2fb87b0e98eac357406fc5e47b098761d76bfab"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.3669501736111112,
+        "same_raster_full_rgb_rmse_0_255": 1.9491263623451633,
+        "same_raster_psnr_db": 42.33400369969462,
+        "next_best_other_view_id": 40,
+        "next_best_other_view_full_rgb_mae": 31.72797673611111,
+        "view_uniqueness_gap_full_rgb_mae": 30.361026562499998,
+        "thumbnail_best_rgb_mae": 0.18009440104166666,
+        "thumbnail_runner_up_rgb_mae": 29.28119574652778,
+        "thumbnail_view_uniqueness_gap": 29.10110134548611,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            800,
+            800,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.011037873426658962,
+            -0.009455168520503321
+          ],
+          "phase_response": 0.9717134460449218,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000039.jpg",
+      "original_name": "00000039.jpg",
+      "official_view_id": 40,
+      "official_camera_index": 40,
+      "official_camera_index_zero_based": 39,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000039.jpg",
+        "bytes": 465084,
+        "sha256": "f22c0ab481901810fe919935a134ba637b9cb5d164085d70a765c827a6651854",
+        "decoded_rgb_sha256": "e176d4c8d0964083e2b367959c34af0e6cdc44192950755dcd6718f310aabbf3",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_040_3_r5000.png",
+        "member": "Rectified/scan9/rect_040_3_r5000.png",
+        "bytes": 2422234,
+        "sha256": "c7708632d6d5554237a7b2a0dfb4d09933268ce5016e54890b0af3d1b51b8577",
+        "crc32": "fa4ac028",
+        "decoded_rgb_sha256": "4409129e2513c8ce8632433447dbebe6d25f7a7f65fc01bc63936b09d33f989c"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.3311019097222223,
+        "same_raster_full_rgb_rmse_0_255": 1.9664436225921489,
+        "same_raster_psnr_db": 42.25717361230547,
+        "next_best_other_view_id": 39,
+        "next_best_other_view_full_rgb_mae": 31.703537152777777,
+        "view_uniqueness_gap_full_rgb_mae": 30.372435243055556,
+        "thumbnail_best_rgb_mae": 0.1752658420138889,
+        "thumbnail_runner_up_rgb_mae": 29.258951822916668,
+        "thumbnail_view_uniqueness_gap": 29.08368598090278,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            400,
+            800,
+            800,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.005992291475621414,
+            -0.016506337361391843
+          ],
+          "phase_response": 0.9480894696235657,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000040.jpg",
+      "original_name": "00000040.jpg",
+      "official_view_id": 41,
+      "official_camera_index": 41,
+      "official_camera_index_zero_based": 40,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000040.jpg",
+        "bytes": 495632,
+        "sha256": "3fc356c87e4b4b6391f32480eeff57d2546b267e73c32d5c41ba6c12c9ddae69",
+        "decoded_rgb_sha256": "dcbed730bfc354d80b2aca675dc26ae9b96950d2c53654109c62e1d470cfcb47",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_041_3_r5000.png",
+        "member": "Rectified/scan9/rect_041_3_r5000.png",
+        "bytes": 2481525,
+        "sha256": "ad61c6f30d8f38eecb1b09739ba95d9aa9f763075c90f56c296fc5d89ed92113",
+        "crc32": "ad5c0ed1",
+        "decoded_rgb_sha256": "02f1248a63bd751f9807cf39b06c523d12821b8923be97fffdd6e4922f7c32d0"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.4217505208333334,
+        "same_raster_full_rgb_rmse_0_255": 2.12321669453319,
+        "same_raster_psnr_db": 41.59091720216095,
+        "next_best_other_view_id": 42,
+        "next_best_other_view_full_rgb_mae": 31.357409722222222,
+        "view_uniqueness_gap_full_rgb_mae": 29.935659201388887,
+        "thumbnail_best_rgb_mae": 0.175048828125,
+        "thumbnail_runner_up_rgb_mae": 28.049424913194443,
+        "thumbnail_view_uniqueness_gap": 27.874376085069443,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            800,
+            400,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.03729406027463256,
+            0.029158810508619126
+          ],
+          "phase_response": 0.9482463861942291,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000041.jpg",
+      "original_name": "00000041.jpg",
+      "official_view_id": 42,
+      "official_camera_index": 42,
+      "official_camera_index_zero_based": 41,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000041.jpg",
+        "bytes": 527030,
+        "sha256": "35b1508641814ca1bb0938e988cb1d270372027783b3fc23de8e8404d609dd91",
+        "decoded_rgb_sha256": "b1d9f06815b7f34e0c9f2cf5d11cb4fccf9c49b87238c63646e2a75c20ec071f",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_042_3_r5000.png",
+        "member": "Rectified/scan9/rect_042_3_r5000.png",
+        "bytes": 2561120,
+        "sha256": "1390a8baedfd519531143dc768707581db96d9eb759ecf4984aac9eaa7e2368b",
+        "crc32": "9bedc273",
+        "decoded_rgb_sha256": "7a999d0c3e445ad086d4e7d8d723eaedf895db8d105ebf5af3c6315236de84ab"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.5127737847222222,
+        "same_raster_full_rgb_rmse_0_255": 2.2636970053309793,
+        "same_raster_psnr_db": 41.034437682373536,
+        "next_best_other_view_id": 43,
+        "next_best_other_view_full_rgb_mae": 29.914127604166666,
+        "view_uniqueness_gap_full_rgb_mae": 28.401353819444445,
+        "thumbnail_best_rgb_mae": 0.1856011284722222,
+        "thumbnail_runner_up_rgb_mae": 25.52072482638889,
+        "thumbnail_view_uniqueness_gap": 25.335123697916668,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            800,
+            400,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.016891765631953604,
+            -0.0030476169627888794
+          ],
+          "phase_response": 0.9720282945632934,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000042.jpg",
+      "original_name": "00000042.jpg",
+      "official_view_id": 43,
+      "official_camera_index": 43,
+      "official_camera_index_zero_based": 42,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000042.jpg",
+        "bytes": 553130,
+        "sha256": "d96b8379bfbd05b652dc674c47370276acf9dc7c5ca6934825d22c3f61627ca5",
+        "decoded_rgb_sha256": "3e5cb20c6471280c5056dc7b7994fe31817cfdc6b7bc96b3f6df5a39b026410b",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_043_3_r5000.png",
+        "member": "Rectified/scan9/rect_043_3_r5000.png",
+        "bytes": 2612296,
+        "sha256": "f675a89bb2cfc51f4a0426170e9da4ec48aee187528e98d43786822699ac5b0c",
+        "crc32": "d6e14177",
+        "decoded_rgb_sha256": "b28652f8ffe350ccfc408dc9f3a7b88493de56ad0caf249eab9fdc5506c1dd69"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.6026164930555555,
+        "same_raster_full_rgb_rmse_0_255": 2.397491781065741,
+        "same_raster_psnr_db": 40.5356610682081,
+        "next_best_other_view_id": 44,
+        "next_best_other_view_full_rgb_mae": 28.813510416666666,
+        "view_uniqueness_gap_full_rgb_mae": 27.21089392361111,
+        "thumbnail_best_rgb_mae": 0.1939019097222222,
+        "thumbnail_runner_up_rgb_mae": 23.783610026041668,
+        "thumbnail_view_uniqueness_gap": 23.589708116319446,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            800,
+            400,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.01161951346196588,
+            -0.0062064487231054954
+          ],
+          "phase_response": 0.9751186172485351,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000043.jpg",
+      "original_name": "00000043.jpg",
+      "official_view_id": 44,
+      "official_camera_index": 44,
+      "official_camera_index_zero_based": 43,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000043.jpg",
+        "bytes": 576811,
+        "sha256": "b05760d63738bc270923ae230c653ef20a5487823666cf76c90853c5ca470f9e",
+        "decoded_rgb_sha256": "124eb4201f096b551c0d7e3caff794069972eb9a529e69bce7037d7e31115919",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_044_3_r5000.png",
+        "member": "Rectified/scan9/rect_044_3_r5000.png",
+        "bytes": 2664022,
+        "sha256": "de30b627a9065c6b5cb3681fd3d6006aa42172011f7479a9a882674992699db7",
+        "crc32": "f44925ea",
+        "decoded_rgb_sha256": "1423c9829713d917a6768aefa4731bd22291293fc0e33a8ff056e886ee18be32"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.6817371527777778,
+        "same_raster_full_rgb_rmse_0_255": 2.4995525293984566,
+        "same_raster_psnr_db": 40.173558246493485,
+        "next_best_other_view_id": 43,
+        "next_best_other_view_full_rgb_mae": 28.771323784722224,
+        "view_uniqueness_gap_full_rgb_mae": 27.089586631944446,
+        "thumbnail_best_rgb_mae": 0.1994900173611111,
+        "thumbnail_runner_up_rgb_mae": 23.716715494791668,
+        "thumbnail_view_uniqueness_gap": 23.517225477430557,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            0,
+            800,
+            400,
+            1200
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.018854245110759393,
+            -0.009565854305122912
+          ],
+          "phase_response": 0.964060252571106,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000044.jpg",
+      "original_name": "00000044.jpg",
+      "official_view_id": 45,
+      "official_camera_index": 45,
+      "official_camera_index_zero_based": 44,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000044.jpg",
+        "bytes": 606153,
+        "sha256": "81026ec1e45db97bdffd6063d61fa6436c8b0790dfb8ad7091fc3a45e1575e3f",
+        "decoded_rgb_sha256": "f991e231342308d59ebf7ddf3afb32ed6cf900b6e982f826738c85f593be7b04",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_045_3_r5000.png",
+        "member": "Rectified/scan9/rect_045_3_r5000.png",
+        "bytes": 2737955,
+        "sha256": "e049105110bdb1ea3ff345f7d0fa15f70728dca1cc44d09fbd467ec263eeb505",
+        "crc32": "2d417106",
+        "decoded_rgb_sha256": "73c37346abd439a25bd7524cffd3b4c0ee662d4006e42054a6f8deb900a14d80"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.7628237847222221,
+        "same_raster_full_rgb_rmse_0_255": 2.585459642404035,
+        "same_raster_psnr_db": 39.880048347395494,
+        "next_best_other_view_id": 44,
+        "next_best_other_view_full_rgb_mae": 32.45522638888889,
+        "view_uniqueness_gap_full_rgb_mae": 30.692402604166666,
+        "thumbnail_best_rgb_mae": 0.20298936631944445,
+        "thumbnail_runner_up_rgb_mae": 26.695692274305557,
+        "thumbnail_view_uniqueness_gap": 26.492702907986114,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            1200,
+            400,
+            1600,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.016424138218383177,
+            -0.007197301669094713
+          ],
+          "phase_response": 0.9674483508825302,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000045.jpg",
+      "original_name": "00000045.jpg",
+      "official_view_id": 46,
+      "official_camera_index": 46,
+      "official_camera_index_zero_based": 45,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000045.jpg",
+        "bytes": 629931,
+        "sha256": "2f14c91133e701382ae9c1e9c9960fc30bc293d3b1e93cbead21f7994a0a5f0f",
+        "decoded_rgb_sha256": "5fe2e541bf7efe7f06cd9cdad43c7b3765ff44f3966309d5948eaaec4dfbaf2c",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_046_3_r5000.png",
+        "member": "Rectified/scan9/rect_046_3_r5000.png",
+        "bytes": 2806999,
+        "sha256": "4821a41a4d1c839ba9e283116c305c3adb4ebbb495e44928a7f64e261c24a90e",
+        "crc32": "c4a44b34",
+        "decoded_rgb_sha256": "a53a964999520ffb5623d93982bd77e6eb1a85b9d867eca236524e274c07f64a"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.8231319444444445,
+        "same_raster_full_rgb_rmse_0_255": 2.639206662153526,
+        "same_raster_psnr_db": 39.701335632100815,
+        "next_best_other_view_id": 45,
+        "next_best_other_view_full_rgb_mae": 32.77778090277778,
+        "view_uniqueness_gap_full_rgb_mae": 30.954648958333333,
+        "thumbnail_best_rgb_mae": 0.20643446180555555,
+        "thumbnail_runner_up_rgb_mae": 26.99321831597222,
+        "thumbnail_view_uniqueness_gap": 26.786783854166664,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            1200,
+            400,
+            1600,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            0.013543904256266615,
+            -0.004511949096269063
+          ],
+          "phase_response": 0.967171941280365,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000046.jpg",
+      "original_name": "00000046.jpg",
+      "official_view_id": 47,
+      "official_camera_index": 47,
+      "official_camera_index_zero_based": 46,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000046.jpg",
+        "bytes": 635857,
+        "sha256": "b845c477021e4ba3b242d9d6a4c2160b27ac5667086c4cc2762dc4ae5088b788",
+        "decoded_rgb_sha256": "584c925394fa14341e9455f61012f00f44d96f052989230a59735ac330b283c3",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_047_3_r5000.png",
+        "member": "Rectified/scan9/rect_047_3_r5000.png",
+        "bytes": 2833839,
+        "sha256": "7044b6df7541ce3f5826576e14957572c86ecaac6b7720d1444e593190eb0c02",
+        "crc32": "05369f1d",
+        "decoded_rgb_sha256": "b2b35e56b7bdf73a78253d2b18e07771ac27a22c80890432baf355091d7b69f4"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.8298149305555556,
+        "same_raster_full_rgb_rmse_0_255": 2.6275430142371916,
+        "same_raster_psnr_db": 39.739806921006924,
+        "next_best_other_view_id": 46,
+        "next_best_other_view_full_rgb_mae": 33.677391666666665,
+        "view_uniqueness_gap_full_rgb_mae": 31.847576736111108,
+        "thumbnail_best_rgb_mae": 0.2051052517361111,
+        "thumbnail_runner_up_rgb_mae": 27.39409722222222,
+        "thumbnail_view_uniqueness_gap": 27.18899197048611,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            1200,
+            400,
+            1600,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.0020543562733053022,
+            0.003252928380788944
+          ],
+          "phase_response": 0.9699712540149689,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000047.jpg",
+      "original_name": "00000047.jpg",
+      "official_view_id": 48,
+      "official_camera_index": 48,
+      "official_camera_index_zero_based": 47,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000047.jpg",
+        "bytes": 613685,
+        "sha256": "c573daf01abc3db74b055a39c10f3f35b00e8ddeaaf62102ab4eea757aa895ea",
+        "decoded_rgb_sha256": "f7049c68efb2f027aa8d8a39d207aec83cc7e717835c25926ad8c7e90ca70179",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_048_3_r5000.png",
+        "member": "Rectified/scan9/rect_048_3_r5000.png",
+        "bytes": 2772127,
+        "sha256": "204ba2a6bc6dca09140814aec23c9ea03fd03d21b152a630ead8855438b0f167",
+        "crc32": "8c5bac79",
+        "decoded_rgb_sha256": "56540460bab750a88f29c8c0b162c0991a8f199b71fed7d336f27a94c9d2ac39"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.7591461805555555,
+        "same_raster_full_rgb_rmse_0_255": 2.5506100849709576,
+        "same_raster_psnr_db": 39.9979221580695,
+        "next_best_other_view_id": 47,
+        "next_best_other_view_full_rgb_mae": 36.089906597222225,
+        "view_uniqueness_gap_full_rgb_mae": 34.33076041666667,
+        "thumbnail_best_rgb_mae": 0.1989203559027778,
+        "thumbnail_runner_up_rgb_mae": 30.463487413194443,
+        "thumbnail_view_uniqueness_gap": 30.264567057291664,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            1200,
+            400,
+            1600,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.0019378235346323436,
+            -0.0036039679286545834
+          ],
+          "phase_response": 0.974838102054596,
+          "warp_or_alignment_applied": false
+        }
+      }
+    },
+    {
+      "local_name": "00000048.jpg",
+      "original_name": "00000048.jpg",
+      "official_view_id": 49,
+      "official_camera_index": 49,
+      "official_camera_index_zero_based": 48,
+      "light_id": 3,
+      "pixel_match_verified": true,
+      "local_jpeg": {
+        "name": "00000048.jpg",
+        "bytes": 579056,
+        "sha256": "445e4491ed5440fa6fe98ef39c99f19233b52764ca378f0c6ab94925140dbe2a",
+        "decoded_rgb_sha256": "f56c69c3372f058ada49913bd896a27c5be2d6d537762fec0d1fe447e472ac11",
+        "encoding_profile": 0
+      },
+      "official_png": {
+        "name": "rect_049_3_r5000.png",
+        "member": "Rectified/scan9/rect_049_3_r5000.png",
+        "bytes": 2668129,
+        "sha256": "cad16661cbb4550ff678af07a4488744b5c007ce2d02defba774958852633ffb",
+        "crc32": "13647d36",
+        "decoded_rgb_sha256": "8d592aef8c7729ae2ed4e0f7a59a79cf23d1c6406700268d35331b5110442323"
+      },
+      "historical": {
+        "same_raster_full_rgb_mae_0_255": 1.6541661458333334,
+        "same_raster_full_rgb_rmse_0_255": 2.4373602880188048,
+        "same_raster_psnr_db": 40.39240899106425,
+        "next_best_other_view_id": 48,
+        "next_best_other_view_full_rgb_mae": 36.27586371527778,
+        "view_uniqueness_gap_full_rgb_mae": 34.62169756944444,
+        "thumbnail_best_rgb_mae": 0.19102647569444445,
+        "thumbnail_runner_up_rgb_mae": 31.303331163194443,
+        "thumbnail_view_uniqueness_gap": 31.1123046875,
+        "spatial_preprocessing_diagnostic": {
+          "fixed_grid_selected_textured_patch_xyxy": [
+            1200,
+            400,
+            1600,
+            800
+          ],
+          "unapplied_phase_shift_xy_pixels": [
+            -0.017301144527436918,
+            -0.013491092608916233
+          ],
+          "phase_response": 0.9615277002334595,
+          "warp_or_alignment_applied": false
+        }
+      }
+    }
+  ]
+}

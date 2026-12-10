@@ -1,0 +1,1398 @@
+{
+  "schema": "re3d-dtu-scan9-official-members-v1",
+  "official_index": "https://roboimagedata.compute.dtu.dk/?page_id=36",
+  "publication": "Rasmus Jensen, Anders Dahl, George Vogiatzis, Engin Tola and Henrik Aanaes, Large Scale Multi-view Stereopsis Evaluation, CVPR 2014.",
+  "sha256_origin": "Locally hashed original extracted member bytes; archive CRC-32 comes from the official ZIP central directory. The historical acquisition did not supply a publisher SHA-256.",
+  "archives": {
+    "Points": {
+      "filename": "Points.zip",
+      "url": "https://roboimagedata2.compute.dtu.dk/data/MVS/Points.zip",
+      "bytes": 6966262016,
+      "etag": "\"19f38b900-5652d41ecd173\""
+    },
+    "SampleSet": {
+      "filename": "SampleSet.zip",
+      "url": "https://roboimagedata2.compute.dtu.dk/data/MVS/SampleSet.zip",
+      "bytes": 6905656531,
+      "etag": "\"19b9bf4d3-5652d3a88539d\""
+    },
+    "Rectified": {
+      "filename": "Rectified.zip",
+      "url": "https://roboimagedata2.compute.dtu.dk/data/MVS/Rectified.zip",
+      "bytes": 129593443783,
+      "etag": "\"1e2c5f05c7-5652dcf644cb3\""
+    }
+  },
+  "members": [
+    {
+      "archive": "Points",
+      "group": "geometry",
+      "member": "Points/stl/stl009_total.ply",
+      "relative_path": "gt/Points/Points/stl/stl009_total.ply",
+      "bytes": 89633687,
+      "compressed_bytes": 50894954,
+      "crc32": "9c73304f",
+      "sha256": "472ebff7731b0149a7cb906ffc0f10e66fa42cd04b585a6b999944333796100a"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "reference-code",
+      "member": "SampleSet/Matlab evaluation code/BaseEval2Obj_web.m",
+      "relative_path": "gt/SampleSet/SampleSet/Matlab evaluation code/BaseEval2Obj_web.m",
+      "bytes": 1501,
+      "compressed_bytes": 533,
+      "crc32": "9b62cae5",
+      "sha256": "cad47b8e7aa35240d2117ac50ceaf18d519d8e7ab9eea1a5e02758b54ef8eddd"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "reference-code",
+      "member": "SampleSet/Matlab evaluation code/BaseEvalMain_web.m",
+      "relative_path": "gt/SampleSet/SampleSet/Matlab evaluation code/BaseEvalMain_web.m",
+      "bytes": 2288,
+      "compressed_bytes": 958,
+      "crc32": "a13225df",
+      "sha256": "f63f79138bc3039e7b9ce2768b1dda31d94fb4849d08dd4b9afffb101dd03487"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "reference-code",
+      "member": "SampleSet/Matlab evaluation code/ComputeStat_web.m",
+      "relative_path": "gt/SampleSet/SampleSet/Matlab evaluation code/ComputeStat_web.m",
+      "bytes": 2414,
+      "compressed_bytes": 904,
+      "crc32": "3897e317",
+      "sha256": "4fb782bd65c9046aba2025792d44377efa6153e7df983e5683550544ca9158a9"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "reference-code",
+      "member": "SampleSet/Matlab evaluation code/getPaths.m",
+      "relative_path": "gt/SampleSet/SampleSet/Matlab evaluation code/getPaths.m",
+      "bytes": 194,
+      "compressed_bytes": 140,
+      "crc32": "da9e5b95",
+      "sha256": "41559ee99e78f56502c6e8c45645969df2023297ea473a8f6bb3e82663e12e7f"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "reference-code",
+      "member": "SampleSet/Matlab evaluation code/GetUsedLightSets.m",
+      "relative_path": "gt/SampleSet/SampleSet/Matlab evaluation code/GetUsedLightSets.m",
+      "bytes": 88,
+      "compressed_bytes": 79,
+      "crc32": "0cc4ac9e",
+      "sha256": "9ec4a1bbea122f2c2583f952a932039447b1404dc724073da57167ef4384b0c2"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "reference-code",
+      "member": "SampleSet/Matlab evaluation code/GetUsedSets.m",
+      "relative_path": "gt/SampleSet/SampleSet/Matlab evaluation code/GetUsedSets.m",
+      "bytes": 380,
+      "compressed_bytes": 137,
+      "crc32": "4e06d036",
+      "sha256": "6a9ce66833782ff5cdea0b9fd6190d99d4666dd06f95dd2585f8c6bef6daf6fc"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "reference-code",
+      "member": "SampleSet/Matlab evaluation code/MaxDistCP.m",
+      "relative_path": "gt/SampleSet/SampleSet/Matlab evaluation code/MaxDistCP.m",
+      "bytes": 1444,
+      "compressed_bytes": 497,
+      "crc32": "98c4bcca",
+      "sha256": "17194c53f20dc4f8d8107ee38553ce3757fa1ab0e6616d4d08990790e8d0ca22"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "reference-code",
+      "member": "SampleSet/Matlab evaluation code/plyread.m",
+      "relative_path": "gt/SampleSet/SampleSet/Matlab evaluation code/plyread.m",
+      "bytes": 15651,
+      "compressed_bytes": 4093,
+      "crc32": "f0907425",
+      "sha256": "b402bd14ea0e9b79cc7ecce732579f818ebab5eadfab4afc68eb87e8ca4f8a5d"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "reference-code",
+      "member": "SampleSet/Matlab evaluation code/PointCompareMain.m",
+      "relative_path": "gt/SampleSet/SampleSet/Matlab evaluation code/PointCompareMain.m",
+      "bytes": 2103,
+      "compressed_bytes": 912,
+      "crc32": "baa3a65b",
+      "sha256": "bf8c6ba59e3a6b4aaf175a7ebdde3e8f87cb9ea78cf7ef387e5a12ba717e3e58"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "reference-code",
+      "member": "SampleSet/Matlab evaluation code/reducePts_haa.m",
+      "relative_path": "gt/SampleSet/SampleSet/Matlab evaluation code/reducePts_haa.m",
+      "bytes": 900,
+      "compressed_bytes": 490,
+      "crc32": "63e23b6f",
+      "sha256": "e0e2592ccbef07581af8f3021fe071c9b1111f1e516ae937a7215ed4f1069d62"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/Calib_Results_left.m",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/Calib_Results_left.m",
+      "bytes": 26959,
+      "compressed_bytes": 8415,
+      "crc32": "b63dfeae",
+      "sha256": "f09ad4bbbe88f48dcf69618c85921472d24caa27bc39e8918b0ee6f16f32551a"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/Calib_Results_left.mat",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/Calib_Results_left.mat",
+      "bytes": 1192582,
+      "compressed_bytes": 1126181,
+      "crc32": "1eef03d5",
+      "sha256": "dd287b01dccb9f3a09669ca4f974b72565d121dcf5476a9ab97332fcbcbe1760"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_001.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_001.txt",
+      "bytes": 139,
+      "compressed_bytes": 91,
+      "crc32": "1d2e855c",
+      "sha256": "892234b937d511d0e10ab80f7832f2e3316a032aa0221db264c795169273ba20"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_002.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_002.txt",
+      "bytes": 142,
+      "compressed_bytes": 92,
+      "crc32": "496ae13d",
+      "sha256": "ad57a8e6042f616d7c225d944fe5b01ecbfedfcb8fea3148e776139c0a79045a"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_003.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_003.txt",
+      "bytes": 144,
+      "compressed_bytes": 93,
+      "crc32": "5cfd1414",
+      "sha256": "2ae1bd34ae18b7595cf0c3125aa5d669f69775a885b69ee9e8426cabcba491cb"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_004.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_004.txt",
+      "bytes": 144,
+      "compressed_bytes": 94,
+      "crc32": "519721e7",
+      "sha256": "b34fbd8b584ee6085ed59ad2656e46dc3abe9fdc0d09b310228a87bd141ff34d"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_005.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_005.txt",
+      "bytes": 147,
+      "compressed_bytes": 97,
+      "crc32": "76a14f6a",
+      "sha256": "54d049c6e0b234ec949e1902d89eec33587f8ad4a53fd7df648ae3707d493642"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_006.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_006.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "5e51a3e9",
+      "sha256": "d51df3a6d0055c8a01cad8f2f50811594e64360b561ece2f25b54d2bfe1c88b0"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_007.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_007.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "cf31e638",
+      "sha256": "eba9bcfb252b997348c9cae16a39dad829a29969bc939e681b55cfc0a36dbe46"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_008.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_008.txt",
+      "bytes": 145,
+      "compressed_bytes": 96,
+      "crc32": "cc2c4437",
+      "sha256": "a04b1d0ea0d80980585b562dad17c283cc6e9564996b9fca352bbe6cdf9e3893"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_009.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_009.txt",
+      "bytes": 144,
+      "compressed_bytes": 94,
+      "crc32": "77daf6ef",
+      "sha256": "db1e23ced12f7bf5ca24e46b402dcaace98481a4ff2158d53747bcdac91184c2"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_010.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_010.txt",
+      "bytes": 145,
+      "compressed_bytes": 94,
+      "crc32": "88552adb",
+      "sha256": "ecc3a331d36a3bc4d8b1c739fb24184a590f017498d2268ab0d52e42a56f6a23"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_011.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_011.txt",
+      "bytes": 144,
+      "compressed_bytes": 92,
+      "crc32": "7df3c829",
+      "sha256": "a64e9a8a2f4e3408740366f7047c6c9b8b6acd86444ec18af75a07e96fd760d1"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_012.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_012.txt",
+      "bytes": 144,
+      "compressed_bytes": 94,
+      "crc32": "a3e79c81",
+      "sha256": "67858dd75353b8ddaa837d11cfb193d14afb68af7f184274bd55fe3ea5631591"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_013.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_013.txt",
+      "bytes": 145,
+      "compressed_bytes": 94,
+      "crc32": "e7882328",
+      "sha256": "8f8975bb6e790a4b81a2d9adc62b9c2c074228558e7baae2b3fb4948ff7eb93b"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_014.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_014.txt",
+      "bytes": 145,
+      "compressed_bytes": 94,
+      "crc32": "88cd0002",
+      "sha256": "52df3cbc7fb79d2f4e010158f495a144778e899d7a35618ec43177c162ecdb27"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_015.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_015.txt",
+      "bytes": 145,
+      "compressed_bytes": 95,
+      "crc32": "e8dc79a1",
+      "sha256": "267e5f2517fefc205492668df0d7585d9d1d3ceafa68f75712988a40a6479148"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_016.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_016.txt",
+      "bytes": 144,
+      "compressed_bytes": 95,
+      "crc32": "2756080f",
+      "sha256": "622056133b5268797c11f7a2f9b26ada9de9afc02e992f50ea32aa0a691ec0e8"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_017.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_017.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "cf711456",
+      "sha256": "10be00b1e1321d0e7308dfb63e3355db51899bfc1b5a5283d881bc1243e86783"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_018.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_018.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "e2fcd85d",
+      "sha256": "f8add6c54af0fc99d08e6c3f234767ae1eaa06f936a9bdb5d40838dd1cc60cfa"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_019.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_019.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "b7019094",
+      "sha256": "570333481a91c7776e8da0e3e2228c542a512eb1ee202d5d931aa93d368fd966"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_020.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_020.txt",
+      "bytes": 144,
+      "compressed_bytes": 94,
+      "crc32": "260d5af5",
+      "sha256": "bf2344171ffa41969c9761ddbe1c1c097e12070b749673afe4022d959083bcd1"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_021.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_021.txt",
+      "bytes": 145,
+      "compressed_bytes": 95,
+      "crc32": "7b625871",
+      "sha256": "a2e29b287e903d097c8e8673cfa9af29610e92cfb7d148163f59f01f6535fbe4"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_022.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_022.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "4bfc7de2",
+      "sha256": "0472bff960feb6e256949e9376de19875b6f1311d4ece06d0eb97f292513e5c6"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_023.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_023.txt",
+      "bytes": 145,
+      "compressed_bytes": 95,
+      "crc32": "515c504e",
+      "sha256": "7b6e4f73b727ef3c83947f09f2a9d74d6eb0d7071ec375eeb380e2eb39882014"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_024.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_024.txt",
+      "bytes": 144,
+      "compressed_bytes": 94,
+      "crc32": "6925708f",
+      "sha256": "cb030dcd9eff73a611c7bd986ca1be5d050905d789ee9f36e2a473b53ddaacd3"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_025.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_025.txt",
+      "bytes": 145,
+      "compressed_bytes": 95,
+      "crc32": "4fe374a6",
+      "sha256": "a6773cd522ad09d663bb9612477342cda3a930c223ec10493935ef4cf00f549a"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_026.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_026.txt",
+      "bytes": 146,
+      "compressed_bytes": 97,
+      "crc32": "0e1cd33b",
+      "sha256": "cffb3b8bdda10f8509d457ae23e2841a81d93ba75d878552e8aeb37feea21d10"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_027.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_027.txt",
+      "bytes": 144,
+      "compressed_bytes": 95,
+      "crc32": "bc658343",
+      "sha256": "52a871abf5aaf2956603339d87b6baeb6576eaf14ee910582a699e09e5069660"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_028.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_028.txt",
+      "bytes": 146,
+      "compressed_bytes": 94,
+      "crc32": "954dd0c8",
+      "sha256": "e0b30d843e30842e7525adbef54fdecc916b68ba7b07997b1cd480bc1583eae1"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_029.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_029.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "56cbe420",
+      "sha256": "fd40437296bca421aeb75a9a82f09c772d96d41725077994a639f09f7a98c037"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_030.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_030.txt",
+      "bytes": 147,
+      "compressed_bytes": 93,
+      "crc32": "45af0fba",
+      "sha256": "998e13d9b6daea39e071690834b38c4295152095dde92ef32b79d125bca5a9ae"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_031.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_031.txt",
+      "bytes": 147,
+      "compressed_bytes": 96,
+      "crc32": "be7e9523",
+      "sha256": "9c716db26fdb3efd45dde164ec138c6e3c06b5e5723f9aaf4b2effb9b6432eb3"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_032.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_032.txt",
+      "bytes": 147,
+      "compressed_bytes": 94,
+      "crc32": "a1d720d9",
+      "sha256": "65f67822f110120233daa92539efe761b3c3e9ac11020dc03aac527a3a2563f6"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_033.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_033.txt",
+      "bytes": 145,
+      "compressed_bytes": 95,
+      "crc32": "c7b5b141",
+      "sha256": "21b3210c9c20c8630bc8266f31a1b963457da99f9e465bebe54d4ab83cec64d8"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_034.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_034.txt",
+      "bytes": 144,
+      "compressed_bytes": 93,
+      "crc32": "0086959c",
+      "sha256": "0691a51e3064fc67fe03bbfce187dca504bb868fd3916086fd02a62fbc31dfd3"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_035.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_035.txt",
+      "bytes": 144,
+      "compressed_bytes": 94,
+      "crc32": "8b21d414",
+      "sha256": "ff44bd66caf7d030df84339d918b491968b0793860eee0b13bea4eed72221ed4"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_036.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_036.txt",
+      "bytes": 146,
+      "compressed_bytes": 96,
+      "crc32": "7854fed9",
+      "sha256": "daab32a8b8a9ff58fc9958ebc8fc59be0314e6da7b52799e03f5d1b6c678ece9"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_037.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_037.txt",
+      "bytes": 146,
+      "compressed_bytes": 94,
+      "crc32": "cfe535b6",
+      "sha256": "fb110d34849d380b071c8e970e4274895643eeb4693254017a502a1baa43329a"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_038.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_038.txt",
+      "bytes": 144,
+      "compressed_bytes": 94,
+      "crc32": "efea3c9c",
+      "sha256": "e234e914afa7c250f4370d6035165e5af4287fdbfc6db5a739dbf0696f8c0e0b"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_039.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_039.txt",
+      "bytes": 146,
+      "compressed_bytes": 94,
+      "crc32": "ff5700f2",
+      "sha256": "5e5a9ebcf83d96ef6f1deab22d26f2fefd74879980057d2cd8d46217c9a3b8d4"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_040.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_040.txt",
+      "bytes": 145,
+      "compressed_bytes": 92,
+      "crc32": "d9cdf754",
+      "sha256": "2296c1c806b01721f19fde0fa3057f59e4d1e1ece0cd739641e4528281e6d14b"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_041.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_041.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "023e4acf",
+      "sha256": "2d012ab992a1c84a28d292b9b0077fbad0707ff7b64a206e845dfd14acbbe30f"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_042.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_042.txt",
+      "bytes": 147,
+      "compressed_bytes": 96,
+      "crc32": "d36ed33a",
+      "sha256": "f6338e4136557be009565161eba2236c33dec5940be052d7410a10542680a66a"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_043.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_043.txt",
+      "bytes": 147,
+      "compressed_bytes": 95,
+      "crc32": "c80ebfff",
+      "sha256": "259147e0fd812dacc824b693312309617f93ec43f75db2431d7bcd3f74a70c23"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_044.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_044.txt",
+      "bytes": 146,
+      "compressed_bytes": 96,
+      "crc32": "7f4d1344",
+      "sha256": "5440f8c5b5081fb61e04b3dafb5ae9a345a3b61f08aa3156c02500a00e61cfeb"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_045.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_045.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "d8513bf4",
+      "sha256": "4716b2adc88789e93e574a5e001edf933a55d3e774a7276604e906ceee061b27"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_046.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_046.txt",
+      "bytes": 147,
+      "compressed_bytes": 97,
+      "crc32": "22269a35",
+      "sha256": "c8bf3ba303628fec3a3b3a36cb7830e7aa7e9897d19fde70eb857de225167fda"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_047.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_047.txt",
+      "bytes": 147,
+      "compressed_bytes": 95,
+      "crc32": "1e7faf40",
+      "sha256": "a56286759d372597b23c91083de74d84ca349b56c191aa1a5fc64609028c15de"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_048.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_048.txt",
+      "bytes": 146,
+      "compressed_bytes": 94,
+      "crc32": "e925d449",
+      "sha256": "d61d7d07f188c28e9dc512830878e94f91bac1b7564440e78485d69e6621d302"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_049.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_049.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "99169220",
+      "sha256": "5c9a1c167a539895b57c2a6894e875e519544a8870635efefa270f7bc06d7c94"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_050.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_050.txt",
+      "bytes": 145,
+      "compressed_bytes": 94,
+      "crc32": "dacb92c1",
+      "sha256": "9d952c852416cedfe93e61b4854ba39ed20b954bb4601cdb337c3b896f491ce7"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_051.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_051.txt",
+      "bytes": 145,
+      "compressed_bytes": 96,
+      "crc32": "bedc8f3d",
+      "sha256": "51449d2b47054ad499a2ee8cc59e2a0e50c45bb2f952507186cb5696f016dc03"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_052.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_052.txt",
+      "bytes": 144,
+      "compressed_bytes": 94,
+      "crc32": "e0c38de3",
+      "sha256": "68a45b64444348bcc2401f67d5ae4af44fb5e029b65ba7bb01d35266333f66b1"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_053.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_053.txt",
+      "bytes": 145,
+      "compressed_bytes": 96,
+      "crc32": "cf2e4347",
+      "sha256": "f6cbad24653bc46ea6e510e42f2fc92db7864efb75dd1fdfd2cf1ba0a659b657"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_054.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_054.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "4b38d068",
+      "sha256": "c4693ceca5a5d6b94079ad0b9e1f09b33ea94524e0e347b50ee9e0c267c2d6e3"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_055.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_055.txt",
+      "bytes": 142,
+      "compressed_bytes": 93,
+      "crc32": "cf8403a8",
+      "sha256": "8de7f421a4ed7283d467a0a1269245acd90dec1cc30a84e689c02e6dc0ed0c51"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_056.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_056.txt",
+      "bytes": 144,
+      "compressed_bytes": 95,
+      "crc32": "8924675d",
+      "sha256": "c07613165bd303d99018327ff461f804fe55048b9115018ad23faeb28bdea20d"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_057.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_057.txt",
+      "bytes": 143,
+      "compressed_bytes": 94,
+      "crc32": "776e9ac9",
+      "sha256": "c8c8beca900334177692bac7661534730a668ec55a3510c429cab4ff584a53f8"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_058.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_058.txt",
+      "bytes": 145,
+      "compressed_bytes": 95,
+      "crc32": "48cb2907",
+      "sha256": "782f768ac6cfc9690b437b4c59fd9c2cac26c54ae5a954e15f63693c047be3da"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_059.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_059.txt",
+      "bytes": 147,
+      "compressed_bytes": 94,
+      "crc32": "ba8feb52",
+      "sha256": "d081a36584ec26d03f39aa04e166db9fbd3d6b03f4f38eec272252ee8b0b6945"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_060.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_060.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "35c4c38e",
+      "sha256": "46fdaaea4b9bc94dbf6bd55896a85c880ec5f8a45f57f2a506ec387dfc008d15"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_061.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_061.txt",
+      "bytes": 147,
+      "compressed_bytes": 95,
+      "crc32": "d0a167a3",
+      "sha256": "7f7f6b08a82cbe003de5458edc00fe309d58d605cc443b817136d605dba7d54c"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_062.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_062.txt",
+      "bytes": 145,
+      "compressed_bytes": 94,
+      "crc32": "454d7a9a",
+      "sha256": "5d113b12ea28581e60abcdf8c2833a313e4221005a42d95a00d6d8c60cd05e4c"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_063.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_063.txt",
+      "bytes": 146,
+      "compressed_bytes": 95,
+      "crc32": "641343e1",
+      "sha256": "165ca919c0220db61628b9e4d022cca46f1429daf175cc055b4b3474a48e688b"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "calibration",
+      "member": "SampleSet/MVS Data/Calibration/cal18/pos_064.txt",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/Calibration/cal18/pos_064.txt",
+      "bytes": 145,
+      "compressed_bytes": 95,
+      "crc32": "2a0f5648",
+      "sha256": "f459a3c90e819bb7333d3b8d661fdd4018d746b7cff24c6968a44f06f420cd99"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "geometry",
+      "member": "SampleSet/MVS Data/ObsMask/ObsMask9_10.mat",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/ObsMask/ObsMask9_10.mat",
+      "bytes": 616744,
+      "compressed_bytes": 584571,
+      "crc32": "d7ef24d4",
+      "sha256": "17a91d3575d0c76692b9e1fccb6ea3d8c02749a595409a7ea890f97f647ff12c"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "geometry",
+      "member": "SampleSet/MVS Data/ObsMask/Plane9.mat",
+      "relative_path": "gt/SampleSet/SampleSet/MVS Data/ObsMask/Plane9.mat",
+      "bytes": 207,
+      "compressed_bytes": 186,
+      "crc32": "a6a30600",
+      "sha256": "4f5c878ab3ac820f3dfba37cba15f1cc53485de5c026c1e5ecb92f1d337e28c0"
+    },
+    {
+      "archive": "SampleSet",
+      "group": "reference-code",
+      "member": "SampleSet/ReadMe.txt",
+      "relative_path": "gt/SampleSet/SampleSet/ReadMe.txt",
+      "bytes": 3648,
+      "compressed_bytes": 1721,
+      "crc32": "eab38388",
+      "sha256": "2d437c34541be6110f2bbfafb399681e823d8ed775f461575e9ba941a3e08ea3"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_001_0_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_001_0_r5000.png",
+      "bytes": 2521520,
+      "compressed_bytes": 2521520,
+      "crc32": "0356f327",
+      "sha256": "39fc381b05a5596916c35c6e628414d0ed5a364cce9cd4c81e330f9eb0297aad"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_001_1_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_001_1_r5000.png",
+      "bytes": 2172852,
+      "compressed_bytes": 2172852,
+      "crc32": "b1ebc30e",
+      "sha256": "0d84d4362c09c6d1044e913e234d65192f15bb68d99545309c8dbf3beb671c26"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_001_2_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_001_2_r5000.png",
+      "bytes": 2166362,
+      "compressed_bytes": 2166362,
+      "crc32": "576032d8",
+      "sha256": "07965e484cb918eeacf54f1b9fb96a5ac778aa604b11a18f9538ca6b3e9032d6"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_001_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_001_3_r5000.png",
+      "bytes": 2156646,
+      "compressed_bytes": 2156646,
+      "crc32": "e1ca9d38",
+      "sha256": "82327b20414994d172cdc79b797e6cd95e045ec32e6356d1161186fb194621e3"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_001_4_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_001_4_r5000.png",
+      "bytes": 2153894,
+      "compressed_bytes": 2153894,
+      "crc32": "2824a561",
+      "sha256": "b4a0b2969ea9228247864d90508389658498e16094797ef2988df82e881e712e"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_001_5_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_001_5_r5000.png",
+      "bytes": 2164096,
+      "compressed_bytes": 2164096,
+      "crc32": "c6a05635",
+      "sha256": "306cd1cb44cc46e86a51fa57ae63f22fa787f7bbd5392adac00e6b23951505c4"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_001_6_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_001_6_r5000.png",
+      "bytes": 2269266,
+      "compressed_bytes": 2269266,
+      "crc32": "caac51d0",
+      "sha256": "80b36e7807d1b6b9155f1be4d21fe31bb602bb490360c487d7f414b6fe1ae119"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_001_max.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_001_max.png",
+      "bytes": 2157503,
+      "compressed_bytes": 2157503,
+      "crc32": "cc708ede",
+      "sha256": "f140849b4304e2b978d3b793a9fc474efcbe01c58aba3f8b5a5822716a2ce4fb"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_002_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_002_3_r5000.png",
+      "bytes": 2327602,
+      "compressed_bytes": 2327602,
+      "crc32": "c405f41c",
+      "sha256": "0e4b38128f3da1dc2bf85724d5197040a914718e537d8b5c09fb7fa6681f1cdb"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_003_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_003_3_r5000.png",
+      "bytes": 2262233,
+      "compressed_bytes": 2262233,
+      "crc32": "1c1825f2",
+      "sha256": "dbac35bf599a69b9389ea563df8e83ad4080aca944db97e09c3b9ff643a64cb0"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_004_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_004_3_r5000.png",
+      "bytes": 2097853,
+      "compressed_bytes": 2097820,
+      "crc32": "12f594f6",
+      "sha256": "d2aaa201af823bf3b1080f28f4dc3ac340aa9db2b584e3be474ac02f414298f9"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_005_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_005_3_r5000.png",
+      "bytes": 1718738,
+      "compressed_bytes": 1718738,
+      "crc32": "eab0589a",
+      "sha256": "2d801173832fcc60a82bdc64e6b7cc0a4dd17484c90c38e10c5108fbb2fbea8b"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_006_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_006_3_r5000.png",
+      "bytes": 1753777,
+      "compressed_bytes": 1753777,
+      "crc32": "b848f4ed",
+      "sha256": "9ed9037dd3b781677c417f5208259c44f8d3cbc4686654610bbe34327d2b699a"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_007_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_007_3_r5000.png",
+      "bytes": 2008179,
+      "compressed_bytes": 2008094,
+      "crc32": "c954c9d1",
+      "sha256": "8be11e080b239bf2efd6e36c0fe3895b241547acc2f6ef2a0afb73b414768e82"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_008_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_008_3_r5000.png",
+      "bytes": 2300291,
+      "compressed_bytes": 2300291,
+      "crc32": "54e7560c",
+      "sha256": "5297dedebb75dc3a379166d8fcd422e02a1ef29ef01840f7dfd031e67747ecf0"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_009_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_009_3_r5000.png",
+      "bytes": 2346356,
+      "compressed_bytes": 2346356,
+      "crc32": "eefcebad",
+      "sha256": "9204a0e37adca2d278a823476fe76f720108f6488e9708dea2bdbc3d7b0b8cef"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_010_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_010_3_r5000.png",
+      "bytes": 2496827,
+      "compressed_bytes": 2496827,
+      "crc32": "c29c00e3",
+      "sha256": "e2206af069be88ae7889c3a16bc595e50e2ccc8432322e7a95a9410d8aff81d3"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_011_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_011_3_r5000.png",
+      "bytes": 2461693,
+      "compressed_bytes": 2461693,
+      "crc32": "0340ce29",
+      "sha256": "eedd26ae188d65c628a4931fd9c43f2511d2633d76d7e84d8e41b5ce7586c025"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_012_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_012_3_r5000.png",
+      "bytes": 2354631,
+      "compressed_bytes": 2354631,
+      "crc32": "3fe8d535",
+      "sha256": "3bcfa819e5f8c8426c291bd8d148ab5ac7b1d57459dd55819d1f70494e98458c"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_013_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_013_3_r5000.png",
+      "bytes": 2548285,
+      "compressed_bytes": 2548285,
+      "crc32": "48c016e0",
+      "sha256": "c811941b599485a8b9e013b5256f547a2ce176f8849c69d0fe6b7fea1e2fc79e"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_014_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_014_3_r5000.png",
+      "bytes": 2689107,
+      "compressed_bytes": 2689107,
+      "crc32": "de8a4a7e",
+      "sha256": "c24b0c3c62a8fdee725e9742e5b0e0a735f6408f80e11beb3ba6b992af09ee97"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_015_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_015_3_r5000.png",
+      "bytes": 2643374,
+      "compressed_bytes": 2643374,
+      "crc32": "389a9be5",
+      "sha256": "dc3edd0021913f844e236118ed393dbf5ba15939aa223c50c646bcdd21547ee8"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_016_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_016_3_r5000.png",
+      "bytes": 2519146,
+      "compressed_bytes": 2519146,
+      "crc32": "7f6b89c6",
+      "sha256": "61d06322ab3a5ea2791b3d118e1122b5f546e9e6598b6e18620e956d3f0591b3"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_017_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_017_3_r5000.png",
+      "bytes": 2423859,
+      "compressed_bytes": 2423859,
+      "crc32": "7158a385",
+      "sha256": "b5c955b27966ddbf9f708362cc3bee8e2d536171a61125a09731b99017af529c"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_018_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_018_3_r5000.png",
+      "bytes": 2119814,
+      "compressed_bytes": 2119814,
+      "crc32": "1d281e6c",
+      "sha256": "93e92f69113aa1f55c7bb24886523bc5bb8d4ec79863067b261521de4fa9bd0f"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_019_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_019_3_r5000.png",
+      "bytes": 1965453,
+      "compressed_bytes": 1965453,
+      "crc32": "323aebfb",
+      "sha256": "157311ea58f60174661a3e098a9c9e3bea7b8e6b921d6876004a6ada35529806"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_020_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_020_3_r5000.png",
+      "bytes": 2134280,
+      "compressed_bytes": 2134280,
+      "crc32": "ce1eeb68",
+      "sha256": "d80431ba3773e82e6e8fa8cc4de9da2854a5a99179d1d179ba1b9e8fed1347ab"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_021_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_021_3_r5000.png",
+      "bytes": 2211861,
+      "compressed_bytes": 2211861,
+      "crc32": "ba230a2a",
+      "sha256": "7138792c2f52d575852e6f01df6ecbca4a19c3bcf5fe4cd3881b1a2d36f610cf"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_022_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_022_3_r5000.png",
+      "bytes": 2337370,
+      "compressed_bytes": 2337370,
+      "crc32": "bedda624",
+      "sha256": "2f9685d09b8f9a68847edebfd7e84220abf5e2647d87c88d9495fc5129f0b0cf"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_023_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_023_3_r5000.png",
+      "bytes": 2518083,
+      "compressed_bytes": 2518083,
+      "crc32": "9279d7dc",
+      "sha256": "4fdbdf2795a829c2a8b72f8d7eb90d0bbbe52fc60f0dfe9c913f34b51d2b166f"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_024_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_024_3_r5000.png",
+      "bytes": 2644297,
+      "compressed_bytes": 2644297,
+      "crc32": "8c568526",
+      "sha256": "82ac0326b39c91f22a3f80101df575e81fa1adeb222e1f93cbdad4dce0c995ea"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_025_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_025_3_r5000.png",
+      "bytes": 2788356,
+      "compressed_bytes": 2788356,
+      "crc32": "0c3e0352",
+      "sha256": "1b5ed63596d5c619c48243ed99fdee37a03227b3a84334911a3cb9fb579c7038"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_026_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_026_3_r5000.png",
+      "bytes": 2906867,
+      "compressed_bytes": 2906867,
+      "crc32": "b737e25b",
+      "sha256": "4a4fc334c3e18e8e10711af0fb8b546b22b730918730981ada43d73a7473e440"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_027_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_027_3_r5000.png",
+      "bytes": 2862541,
+      "compressed_bytes": 2862541,
+      "crc32": "227f3195",
+      "sha256": "16f52e540148b596fc87b680b6008572f0d40aa6efd4c07e7da9b53b43aa528e"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_028_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_028_3_r5000.png",
+      "bytes": 2672321,
+      "compressed_bytes": 2672321,
+      "crc32": "7e264bf2",
+      "sha256": "ccdbfc6d25a92342f66ee0dd38e3898865d2de84d8fd418cfd3def4c42688515"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_029_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_029_3_r5000.png",
+      "bytes": 2561874,
+      "compressed_bytes": 2561874,
+      "crc32": "237d5ecf",
+      "sha256": "1ef32964533ee7548830d81ae4846dd69a62856bbbfdd4f778026d34d16ed10f"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_030_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_030_3_r5000.png",
+      "bytes": 2733362,
+      "compressed_bytes": 2733362,
+      "crc32": "058a3f53",
+      "sha256": "df762ee214eefd21e8ae7c3ab8433b6481e9652095d7d9deffb7dd16c76bd550"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_031_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_031_3_r5000.png",
+      "bytes": 2875385,
+      "compressed_bytes": 2875385,
+      "crc32": "6e522da0",
+      "sha256": "50afbb93db32deb6087f05b9001b702d6655214c984212e9ab3b61148ac9a41a"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_032_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_032_3_r5000.png",
+      "bytes": 2904033,
+      "compressed_bytes": 2904033,
+      "crc32": "14d9bc01",
+      "sha256": "ce60269b6f9d334c1d5910eff683650c0d3172a44e9deb9ba542a28d5b4a67d0"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_033_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_033_3_r5000.png",
+      "bytes": 2819670,
+      "compressed_bytes": 2819670,
+      "crc32": "8f4717ea",
+      "sha256": "e1cf342de2f979c9b5d31be75dae76d7dd457d9f455a19be5ee32981a2eb7433"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_034_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_034_3_r5000.png",
+      "bytes": 2715808,
+      "compressed_bytes": 2715808,
+      "crc32": "fee90613",
+      "sha256": "e93f12870c6005949d2d0c6e9e1191800cd2fd671484ea994f768ae41472dc98"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_035_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_035_3_r5000.png",
+      "bytes": 2640892,
+      "compressed_bytes": 2640892,
+      "crc32": "b9062f92",
+      "sha256": "78ffdb3ba8ab48bf927be52b3f9fbd5aa7c159448c9ee8554b788e3e68b9c409"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_036_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_036_3_r5000.png",
+      "bytes": 2539801,
+      "compressed_bytes": 2539801,
+      "crc32": "1429d17c",
+      "sha256": "6632bc67440a73034971ac01709aa6aeaa137d9d2ed25782a367ee34cc115995"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_037_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_037_3_r5000.png",
+      "bytes": 2437777,
+      "compressed_bytes": 2437777,
+      "crc32": "17e2f102",
+      "sha256": "4ac67028166924f3df85faf8f7d70665a017f995ade6f160eeeb6b4424973b8e"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_038_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_038_3_r5000.png",
+      "bytes": 2375466,
+      "compressed_bytes": 2375466,
+      "crc32": "e68920e0",
+      "sha256": "d361976c2533ded308d415fcd0419a6ee7672a8be710e98b27e256f868026358"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_039_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_039_3_r5000.png",
+      "bytes": 2499965,
+      "compressed_bytes": 2499965,
+      "crc32": "67ab956e",
+      "sha256": "1b74833a8c532a7b7c370600562b8a5fc5f63fe8da6cc04a1184b4c94db9b107"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_040_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_040_3_r5000.png",
+      "bytes": 2422234,
+      "compressed_bytes": 2422234,
+      "crc32": "fa4ac028",
+      "sha256": "c7708632d6d5554237a7b2a0dfb4d09933268ce5016e54890b0af3d1b51b8577"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_041_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_041_3_r5000.png",
+      "bytes": 2481525,
+      "compressed_bytes": 2481525,
+      "crc32": "ad5c0ed1",
+      "sha256": "ad61c6f30d8f38eecb1b09739ba95d9aa9f763075c90f56c296fc5d89ed92113"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_042_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_042_3_r5000.png",
+      "bytes": 2561120,
+      "compressed_bytes": 2561120,
+      "crc32": "9bedc273",
+      "sha256": "1390a8baedfd519531143dc768707581db96d9eb759ecf4984aac9eaa7e2368b"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_043_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_043_3_r5000.png",
+      "bytes": 2612296,
+      "compressed_bytes": 2612296,
+      "crc32": "d6e14177",
+      "sha256": "f675a89bb2cfc51f4a0426170e9da4ec48aee187528e98d43786822699ac5b0c"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_044_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_044_3_r5000.png",
+      "bytes": 2664022,
+      "compressed_bytes": 2664022,
+      "crc32": "f44925ea",
+      "sha256": "de30b627a9065c6b5cb3681fd3d6006aa42172011f7479a9a882674992699db7"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_045_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_045_3_r5000.png",
+      "bytes": 2737955,
+      "compressed_bytes": 2737955,
+      "crc32": "2d417106",
+      "sha256": "e049105110bdb1ea3ff345f7d0fa15f70728dca1cc44d09fbd467ec263eeb505"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_046_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_046_3_r5000.png",
+      "bytes": 2806999,
+      "compressed_bytes": 2806999,
+      "crc32": "c4a44b34",
+      "sha256": "4821a41a4d1c839ba9e283116c305c3adb4ebbb495e44928a7f64e261c24a90e"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_047_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_047_3_r5000.png",
+      "bytes": 2833839,
+      "compressed_bytes": 2833839,
+      "crc32": "05369f1d",
+      "sha256": "7044b6df7541ce3f5826576e14957572c86ecaac6b7720d1444e593190eb0c02"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_048_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_048_3_r5000.png",
+      "bytes": 2772127,
+      "compressed_bytes": 2772127,
+      "crc32": "8c5bac79",
+      "sha256": "204ba2a6bc6dca09140814aec23c9ea03fd03d21b152a630ead8855438b0f167"
+    },
+    {
+      "archive": "Rectified",
+      "group": "images",
+      "member": "Rectified/scan9/rect_049_3_r5000.png",
+      "relative_path": "image_identity/official_rectified/Rectified/Rectified/scan9/rect_049_3_r5000.png",
+      "bytes": 2668129,
+      "compressed_bytes": 2668129,
+      "crc32": "13647d36",
+      "sha256": "cad16661cbb4550ff678af07a4488744b5c007ce2d02defba774958852633ffb"
+    }
+  ],
+  "derived_cameras": {
+    "official_projection_cameras_64.npz": {
+      "bytes": 22168,
+      "sha256": "a2f420afab9595229d2a775fae22dbe531b116b40f4ab9083affd60b37890090"
+    },
+    "cameras_official_matched.npz": {
+      "bytes": 20724,
+      "sha256": "1d7f60f1af40f77a79a26d1142a8e4a9782e0aae0772458057bcad317aae9b06"
+    }
+  }
+}

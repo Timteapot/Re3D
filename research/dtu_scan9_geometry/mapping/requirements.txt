@@ -1,0 +1,4 @@
+# Image identity verification, verified on CPython 3.12.14 / Windows x64.
+numpy==1.26.4
+opencv-python==4.10.0.84
+Pillow==13.0.0

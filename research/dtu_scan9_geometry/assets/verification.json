@@ -1,0 +1,73 @@
+{
+  "official_member_checks": {
+    "files": 136,
+    "bytes": 229049694,
+    "required_checks": [
+      "size",
+      "zip_crc32",
+      "sha256"
+    ],
+    "manifest_sha256": "b2531eabc6409ed1101bb1a25a6c7b87b0aaf434f5a1bd13e484f694b3944eb3"
+  },
+  "original_evidence_sha256": {
+    "gt_cache/extracted-official-members.json": "e7c1ac1946d406caa9c62991ca4bff12057485b8c43b652f2726fbf9c8f92632",
+    "image_identity/extracted-official-members.json": "9f873fda9c4bc13bb6c40ee3dcbf5601d42a93936e1a733b3c1f44463fc5014b",
+    "gt_cache/Points-zip-index.json": "2987756cd2867c0c34ff20e73cab60d0eb49a26d77d8ddfbfb73e40d893dd8d8",
+    "gt_cache/SampleSet-zip-index.json": "a772b8d097b5ab1d06bc46b1a6edf6836f6aeeebc91022d5ddcd2c828204a115",
+    "image_identity/Rectified-zip-index.json": "b024ab64afc9196dae9d8f10e15005f907d959df0f19fbb2998d632e15a4b46d",
+    "calibration/prepare_camera_assets.py": "69cbc4d3e4721d9a2a4c4f05011550d9229b8ec84ca9e67ff926e26d70e1078b",
+    "calibration/matched-camera-manifest.json": "f08b446cbf088db07cd62e3675f4b60853525647443ffa1e2448a4925944846f",
+    "image_identity/rectified-http-equivalence.json": "f6b32463d79db9bf16c7833cfd0bcfba3857adb0d971b3fc763a051c79b440ab"
+  },
+  "calibration_rebuild": {
+    "official_cameras": 64,
+    "matched_scan9_cameras": 49,
+    "max_relative_projection_reconstruction_error": 1.2288613513455908e-15,
+    "numeric_array_max_abs_difference": 0.0,
+    "new_npz_sha256": {
+      "cameras_official_matched.npz": "1d7f60f1af40f77a79a26d1142a8e4a9782e0aae0772458057bcad317aae9b06",
+      "official_projection_cameras_64.npz": "a2f420afab9595229d2a775fae22dbe531b116b40f4ab9083affd60b37890090"
+    },
+    "fresh_files_byte_identical": true,
+    "runtime": {
+      "python": "3.12.14",
+      "numpy": "2.5.2",
+      "opencv-python": "5.0.0.93",
+      "platform": "Windows x64"
+    }
+  },
+  "transfer_verification": {
+    "synthetic_tests_passed": 2,
+    "paths": [
+      "local ZIP",
+      "HTTP 206 range reader (mock)",
+      "disk range cache with network disabled",
+      "existing mismatch preserved",
+      "bad member checksum rejected before publish",
+      "HTTP 200 rejected before body read"
+    ],
+    "synthetic_restoration_used_live_network": false,
+    "official_endpoint_preflight": {
+      "date": "2026-12-10",
+      "range": "bytes=0-0",
+      "response_body_bytes_per_archive": 1,
+      "archives": {
+        "Points": {
+          "status": 206,
+          "archive_length_and_etag_match_manifest": true,
+          "zip_prefix_byte_hex": "50"
+        },
+        "SampleSet": {
+          "status": 206,
+          "archive_length_and_etag_match_manifest": true,
+          "zip_prefix_byte_hex": "50"
+        },
+        "Rectified": {
+          "status": 206,
+          "archive_length_and_etag_match_manifest": true,
+          "zip_prefix_byte_hex": "50"
+        }
+      }
+    }
+  }
+}
