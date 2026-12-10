@@ -1,0 +1,499 @@
+{
+  "schema": "re3d-a4-da3-49-comparison-protocol-v1",
+  "frozen_at": "2026-11-05T13:01:33.074636+00:00",
+  "selection_basis": "Complete ordered scan9 set 0 through 48. Views 7/15/24 retain the earlier source-only choice; 0/48 are predetermined sequence endpoints, not selected from model outputs. Frozen before model comparison.",
+  "names": [
+    "00000000.jpg",
+    "00000001.jpg",
+    "00000002.jpg",
+    "00000003.jpg",
+    "00000004.jpg",
+    "00000005.jpg",
+    "00000006.jpg",
+    "00000007.jpg",
+    "00000008.jpg",
+    "00000009.jpg",
+    "00000010.jpg",
+    "00000011.jpg",
+    "00000012.jpg",
+    "00000013.jpg",
+    "00000014.jpg",
+    "00000015.jpg",
+    "00000016.jpg",
+    "00000017.jpg",
+    "00000018.jpg",
+    "00000019.jpg",
+    "00000020.jpg",
+    "00000021.jpg",
+    "00000022.jpg",
+    "00000023.jpg",
+    "00000024.jpg",
+    "00000025.jpg",
+    "00000026.jpg",
+    "00000027.jpg",
+    "00000028.jpg",
+    "00000029.jpg",
+    "00000030.jpg",
+    "00000031.jpg",
+    "00000032.jpg",
+    "00000033.jpg",
+    "00000034.jpg",
+    "00000035.jpg",
+    "00000036.jpg",
+    "00000037.jpg",
+    "00000038.jpg",
+    "00000039.jpg",
+    "00000040.jpg",
+    "00000041.jpg",
+    "00000042.jpg",
+    "00000043.jpg",
+    "00000044.jpg",
+    "00000045.jpg",
+    "00000046.jpg",
+    "00000047.jpg",
+    "00000048.jpg"
+  ],
+  "representative_names": [
+    "00000000.jpg",
+    "00000007.jpg",
+    "00000015.jpg",
+    "00000024.jpg",
+    "00000048.jpg"
+  ],
+  "original_image_hw": [
+    1200,
+    1600
+  ],
+  "detail_rois_original_xyxy_exclusive": {
+    "00000007.jpg": {
+      "antenna": [
+        640,
+        15,
+        860,
+        270
+      ],
+      "roof": [
+        500,
+        250,
+        835,
+        520
+      ],
+      "white_roof": [
+        920,
+        315,
+        1515,
+        615
+      ],
+      "facade": [
+        475,
+        535,
+        825,
+        820
+      ],
+      "bottom": [
+        500,
+        900,
+        1300,
+        1165
+      ]
+    },
+    "00000015.jpg": {
+      "antenna": [
+        550,
+        70,
+        790,
+        280
+      ],
+      "roof": [
+        475,
+        280,
+        800,
+        570
+      ],
+      "white_roof": [
+        815,
+        265,
+        1535,
+        450
+      ],
+      "facade": [
+        450,
+        615,
+        805,
+        870
+      ],
+      "bottom": [
+        490,
+        915,
+        1300,
+        1165
+      ]
+    },
+    "00000024.jpg": {
+      "antenna": [
+        490,
+        130,
+        720,
+        320
+      ],
+      "roof": [
+        455,
+        325,
+        785,
+        610
+      ],
+      "white_roof": [
+        785,
+        280,
+        1535,
+        430
+      ],
+      "facade": [
+        460,
+        650,
+        800,
+        940
+      ],
+      "bottom": [
+        480,
+        965,
+        1300,
+        1195
+      ]
+    }
+  },
+  "body_core_original_xyxy_exclusive_all_49": [
+    400,
+    550,
+    1400,
+    1080
+  ],
+  "roi_semantics": "Original source-photo rectangles from views 7/15/24 remain frozen. The same body_core rectangle is used across all 49 photographs only as image-region coverage; for distant or rotated views it need not isolate the same physical surfaces, and it is not object segmentation or complete-object recall.",
+  "coverage_denominator": "the same fixed source-photo ROI pixels for each branch; never either model union",
+  "photometric_semantics": "training-view reprojection, affected by lighting, visibility, UV baking and geometry; not independent texture generalization or geometric accuracy",
+  "cameras": {
+    "path": "work/da3-large11-scan9-49v-20261105-v1/shared/cameras_refined.npz",
+    "sha256": "38b9434f673d183e313ca69525220782fed6a57f6782079c583b4812fa47cd86"
+  },
+  "photographs": [
+    {
+      "name": "00000000.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000000.jpg",
+      "sha256": "dbe47b85fb1f316444525b06772fb0ea1b4108ec78ea1830880c354630da22cc"
+    },
+    {
+      "name": "00000001.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000001.jpg",
+      "sha256": "8bcd2bb152bfc487db16f73452b399199d3946203dd74afeb8a254501d696fa2"
+    },
+    {
+      "name": "00000002.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000002.jpg",
+      "sha256": "3853f1c6db859fd45ecd6d54f1a871938804df5812c9276bbe252896d3e78d5d"
+    },
+    {
+      "name": "00000003.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000003.jpg",
+      "sha256": "0a8cdad6c6a467fd18d62b20ada90de3b865631b987893ca4def79a39551b78c"
+    },
+    {
+      "name": "00000004.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000004.jpg",
+      "sha256": "19c240473311d6c4b3df58d2b513d474cac5a5fcd23a446f88e161066db7b6a0"
+    },
+    {
+      "name": "00000005.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000005.jpg",
+      "sha256": "ce076106cd8ed6aa427ca4c2148bd48c4fd4a23a31ef6b0f36dffd7f7123e843"
+    },
+    {
+      "name": "00000006.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000006.jpg",
+      "sha256": "7ff371a0926203867bbf49fa4877e41ae623ae538597e4baa06b5450f2b26a60"
+    },
+    {
+      "name": "00000007.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000007.jpg",
+      "sha256": "690c13d2cd2145680b295b04385ddcf2c66d61afff33e8af51153deab2a96019"
+    },
+    {
+      "name": "00000008.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000008.jpg",
+      "sha256": "9b8d64ff1df61dca2026cfe6256e0d893b928f5ea9e0584f12603fdeec82c464"
+    },
+    {
+      "name": "00000009.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000009.jpg",
+      "sha256": "858865b8f5a0a973320454abed7b2d5f05720b25cc42add597bfb74dacf82967"
+    },
+    {
+      "name": "00000010.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000010.jpg",
+      "sha256": "89f1ab63b23b1aceda0688d0feb3d29a880186319190c1c88a6f78e7db26d477"
+    },
+    {
+      "name": "00000011.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000011.jpg",
+      "sha256": "fe1bc6294f0a130c8e3389ce87d7c37703ac81becda3e20f42a89ab8ccde3ad2"
+    },
+    {
+      "name": "00000012.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000012.jpg",
+      "sha256": "bcf1f969b3240f0609bab9668faf20321e244ef7d97f05bb1ed59336415cb69f"
+    },
+    {
+      "name": "00000013.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000013.jpg",
+      "sha256": "87a784cf93330d45eaf954862fba4d5e2abfb64edf9f453b5ceeca53c126fb28"
+    },
+    {
+      "name": "00000014.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000014.jpg",
+      "sha256": "9d99944be733737cf1921e57b74987ca1248927beeff1cd5da119da258ab2621"
+    },
+    {
+      "name": "00000015.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000015.jpg",
+      "sha256": "7c7ffb49c02c85970b6ef634c6f6db2c2242e7d7456c3262d4b27e4d536927fb"
+    },
+    {
+      "name": "00000016.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000016.jpg",
+      "sha256": "a1e2cc4efbf47e590d0d4e4d3068bf49eefbd152efdaf29bd0e71d08c2303119"
+    },
+    {
+      "name": "00000017.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000017.jpg",
+      "sha256": "1e25a1635876b0fa8d282a401cbf569ba36462375c074f91217914305989e64b"
+    },
+    {
+      "name": "00000018.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000018.jpg",
+      "sha256": "85a44c0e81c40007b01b39bde3862a84affefbd3b76d018ceab47719ca6d42fa"
+    },
+    {
+      "name": "00000019.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000019.jpg",
+      "sha256": "8562f6c1cd4102ba5704bc72a53da4b1e5344a92a28f0f9d735734516c7fa4db"
+    },
+    {
+      "name": "00000020.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000020.jpg",
+      "sha256": "cd9c0f507deb11408259efe29b7f6fc2b85f621271179117309d20d3ae4c2a18"
+    },
+    {
+      "name": "00000021.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000021.jpg",
+      "sha256": "a3ee00fa3dda22d4d43e781f7a0df88495c0776e487857fea2ac91c001a238e9"
+    },
+    {
+      "name": "00000022.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000022.jpg",
+      "sha256": "620d5396ac82d24e3844dd79ef1ed2b3355c3301444d08c5d96c54e7026a97c2"
+    },
+    {
+      "name": "00000023.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000023.jpg",
+      "sha256": "b193d97324fcdc6453295933d23aca6239c833c3e7cf4f65100f223972cab723"
+    },
+    {
+      "name": "00000024.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000024.jpg",
+      "sha256": "b9f833511c4760c63edbba2a74385242812dc56acf1e11f94c76241a29b1c0c2"
+    },
+    {
+      "name": "00000025.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000025.jpg",
+      "sha256": "9b249fba6821613e9cae59331504161bcd5874007907c79e43d0fa4e9590d2af"
+    },
+    {
+      "name": "00000026.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000026.jpg",
+      "sha256": "edf3e473ededa8fff394170e69095be5619fdc757b3989db7eb57a2abfb70715"
+    },
+    {
+      "name": "00000027.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000027.jpg",
+      "sha256": "a1d35946824b9ed6ff909ad6e0a7552a99190cc792ad1f3403b3ac6cec8e65d8"
+    },
+    {
+      "name": "00000028.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000028.jpg",
+      "sha256": "96d917f1ffa5b23956ab85a8c68b05eb767a4e406f49c4e4cef52ca2a912bc01"
+    },
+    {
+      "name": "00000029.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000029.jpg",
+      "sha256": "d80f6defa42d6abd515d544c000dbc600dc8c20432e18aba77e048e8d6eb4ad4"
+    },
+    {
+      "name": "00000030.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000030.jpg",
+      "sha256": "a8dcf84669e1db47904a53acc7ff767f90fdb14177de3fc5832eaef24a965d14"
+    },
+    {
+      "name": "00000031.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000031.jpg",
+      "sha256": "6ce657f75ec9962d033ad80c8dcbb6847f4bb5de4ae096e134685a32dda992f9"
+    },
+    {
+      "name": "00000032.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000032.jpg",
+      "sha256": "b589890bfce15eed866fd2ac94f9f05e7677ce1f7c1373e49c2b30a5b92b6af0"
+    },
+    {
+      "name": "00000033.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000033.jpg",
+      "sha256": "bfd74cd88d619e5321ed2434d31835461d5dca95088f35be9a4fb7e9a2d23e2f"
+    },
+    {
+      "name": "00000034.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000034.jpg",
+      "sha256": "ef349b256d58ba169c9a96ed864a988928475c6cce7639e2441285e60274be18"
+    },
+    {
+      "name": "00000035.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000035.jpg",
+      "sha256": "548ca9ce50f3143308c69534890a05f5131229686fffd2c629752feead04011b"
+    },
+    {
+      "name": "00000036.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000036.jpg",
+      "sha256": "2f919be66b7d792b7d894f7a2e401a08a840621290280236701bf06c4275b435"
+    },
+    {
+      "name": "00000037.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000037.jpg",
+      "sha256": "b3f83d598f885712172a1023d2da2551179ee4a9b75e032e50daf4f0767b2fdc"
+    },
+    {
+      "name": "00000038.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000038.jpg",
+      "sha256": "2e4e1b0cf1da8947c89e2adf630b677e1630fbbdffe07604bd062ab728034695"
+    },
+    {
+      "name": "00000039.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000039.jpg",
+      "sha256": "f22c0ab481901810fe919935a134ba637b9cb5d164085d70a765c827a6651854"
+    },
+    {
+      "name": "00000040.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000040.jpg",
+      "sha256": "3fc356c87e4b4b6391f32480eeff57d2546b267e73c32d5c41ba6c12c9ddae69"
+    },
+    {
+      "name": "00000041.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000041.jpg",
+      "sha256": "35b1508641814ca1bb0938e988cb1d270372027783b3fc23de8e8404d609dd91"
+    },
+    {
+      "name": "00000042.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000042.jpg",
+      "sha256": "d96b8379bfbd05b652dc674c47370276acf9dc7c5ca6934825d22c3f61627ca5"
+    },
+    {
+      "name": "00000043.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000043.jpg",
+      "sha256": "b05760d63738bc270923ae230c653ef20a5487823666cf76c90853c5ca470f9e"
+    },
+    {
+      "name": "00000044.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000044.jpg",
+      "sha256": "81026ec1e45db97bdffd6063d61fa6436c8b0790dfb8ad7091fc3a45e1575e3f"
+    },
+    {
+      "name": "00000045.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000045.jpg",
+      "sha256": "2f14c91133e701382ae9c1e9c9960fc30bc293d3b1e93cbead21f7994a0a5f0f"
+    },
+    {
+      "name": "00000046.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000046.jpg",
+      "sha256": "b845c477021e4ba3b242d9d6a4c2160b27ac5667086c4cc2762dc4ae5088b788"
+    },
+    {
+      "name": "00000047.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000047.jpg",
+      "sha256": "c573daf01abc3db74b055a39c10f3f35b00e8ddeaaf62102ab4eea757aa895ea"
+    },
+    {
+      "name": "00000048.jpg",
+      "path": "work/da3-large11-scan9-49v-20261105-v1/input/images/00000048.jpg",
+      "sha256": "445e4491ed5440fa6fe98ef39c99f19233b52764ca378f0c6ab94925140dbe2a"
+    }
+  ],
+  "renderer": {
+    "engine": "Open3D CPU RaycastingScene closest triangle hit",
+    "open3d": "0.19.0",
+    "pixel_coordinates": "integer original camera coordinates, K rows scaled to output",
+    "interpolation": "ray-triangle barycentric UV, bilinear texture, OBJ V flipped",
+    "background_rgb": [
+      255,
+      255,
+      255
+    ],
+    "near_camera_z": 1e-06,
+    "far_camera_z": "infinity",
+    "clay": "face-forward world normals; global directional light [0.25,-0.4,-1], ambient .25; no baked texture",
+    "depth_display_range": "same pooled 1st and 99th percentile positive depth for both meshes per view; not used to clip geometry"
+  },
+  "comparison_scale": "unaltered shared COLMAP world coordinates; no per-model centering, fitting, scaling or ICP",
+  "render_max_size": 1200,
+  "surface_samples_per_mesh": 30000,
+  "ground_truth_available": false,
+  "geometry_accuracy_claim": false,
+  "planned_mesh_paths": {
+    "A-v4": "outputs/a4-vs-da3-scan9-49v-20261105-v1/A-v4/mesh.obj",
+    "DA3-Large-1.1": "outputs/da3-large11-scan9-49v-20261105-v1/DA3-Large-1.1/mesh.obj"
+  },
+  "backend_configurations": [
+    {
+      "path": "configs/pipeline.json",
+      "sha256": "9f8cbc83cb67b8313f624913686fbdc453e7572a18603d015bc198a9a92b8883"
+    },
+    {
+      "path": "configs/da3-offline.example.json",
+      "sha256": "4d3843a6c92e4dc2ed60a3171cfd3f5fe690a47ae4a830bd61c085c45726e2c2"
+    },
+    {
+      "path": "configs/paths.local.json",
+      "sha256": "47e7eac682b65ac2bd364c4aedb4674fc877eeb798712d4e42e96a1caf3f8cbe"
+    }
+  ],
+  "implementation": {
+    "script": "scripts/compare_a4_da3_49.py",
+    "sha256": "a9fb2c402dbf1ff9441c3868a03c9aec522a3ab02f929762dfc081321c83a8f1"
+  },
+  "native_algorithm_differences": {
+    "A-v4": {
+      "camera_conditioned": false,
+      "requested_core_batch_size": 4,
+      "expected_groups": 13,
+      "expected_total_view_slots": 52,
+      "original_apply_mask": true,
+      "original_mask_edges": true,
+      "original_loader_expected_hw": [
+        392,
+        518
+      ],
+      "original_loader_mapping": "1600x1200 source -> 522x392 resize -> crop 2 pixels from each horizontal side; original A delivery behavior retained",
+      "scale_and_backend": "shared COLMAP camera trajectory and common downstream settings"
+    },
+    "DA3-Large-1.1": {
+      "camera_conditioned": true,
+      "requested_core_batch_size": 9,
+      "expected_groups": 6,
+      "expected_total_view_slots": 54,
+      "process_res": 504,
+      "processed_expected_hw": [
+        378,
+        504
+      ],
+      "confidence_percentile": 0.0,
+      "canonical_mapping": "full original FOV, K-derived mapping with invalid borders",
+      "scale_and_backend": "shared COLMAP camera trajectory and common downstream settings"
+    },
+    "final_fusion_confidence": "both pipelines export confidence produced by downstream cross-view support, rather than treating DA3 raw rank as a calibrated probability; frozen backend configs and run receipts remain the execution authority",
+    "interpretation": "Same photos, shared external cameras and renderer do not imply identical native network conditioning or pixel preprocessing; this compares the two implemented pipelines."
+  }
+}

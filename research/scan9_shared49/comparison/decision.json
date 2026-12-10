@@ -1,0 +1,89 @@
+{
+  "original_decision_sha256": "c0732f39960a2a8e4785ef67727eeaa9cf1c78757df1b05752879e7669470556",
+  "input_checks_historical": {
+    "both_final_structural_validations_passed": true,
+    "all_18_da3_and_13_a_stage_receipts_complete": true,
+    "same_camera_npz_sha256": true,
+    "same_49_original_photo_bytes": true,
+    "same_c_scene_and_49_template_dmap_receipt_hashes": true,
+    "same_baseline_pipeline_config": true,
+    "a_cloned_this_da3_scene": true,
+    "da3_source_sfm_was_reused": true,
+    "all_handoff_and_canonical_gates_passed": true,
+    "both_source_preservation_receipts_passed": true,
+    "all_observed_runs_exit_zero_no_guard_stop": true,
+    "all_observed_job_trees_cleaned": true
+  },
+  "shared_sfm_historical": {
+    "registered_images": 49,
+    "points3D": 37399,
+    "observations": 215766,
+    "mean_reprojection_error_px": 0.9273705764105491
+  },
+  "frozen_visual_review": {
+    "reviewed_at_utc": "2026-11-05T13:19:43.345980+00:00",
+    "reviewed_views": [
+      "00000000",
+      "00000007",
+      "00000015",
+      "00000024",
+      "00000048"
+    ],
+    "reviewed_details": [
+      "00000015_white_roof",
+      "00000015_bottom",
+      "00000015_antenna",
+      "00000015_facade"
+    ],
+    "replacement_decision": {
+      "worth_continuing_as_A_route_replacement_candidate": true,
+      "replace_default_A_v4_now": false,
+      "retain_both_routes": true,
+      "preferred_for_major_building_surfaces_and_lower_branch_cost_in_this_sample": "DA3-Large-1.1",
+      "reason_zh": "DA3 在本场景的主要屋面/立面连贯性与计算成本上有优势，跨批大尺度恢复也较稳定；但固定主体区域覆盖率下降、底部街面缺失更多，新增有效区域仍有长尾深度误差。证据支持继续作为替换候选，不支持直接全局替换默认 A-v4。"
+    },
+    "visual_assessment_zh": {
+      "major_geometry": "五个固定代表视角中，DA3 主要屋面、老虎窗和立面结构更规整，A-v4 有更多鼓包、起伏和部分屋面断裂。平滑与连贯不能单独证明尺寸精度。",
+      "completeness": "DA3 的白色屋面和后侧红屋顶更连贯，外围碎片较少；底部街面与人行道缺得更多，不能把减少碎片称为完整性全面提高。49视角固定主体矩形覆盖率 A=89.0999%，DA3=85.2597%，下降3.8402个百分点。该矩形不是对象真值分割，A 的错误浮片也可能贡献命中。",
+      "fine_details": "双方均未忠实恢复细天线、长杆、窗框等精细结构。DA3 局部呈粗短凸起或过厚结构，边缘仍有薄片与缺失。",
+      "texture": "共同可见纹理像素上 DA3 的投影 RGB MAE 较低(24.5162 vs 27.6039)；但全固定ROI计缺失后近持平(DA3 32.9450 vs A 32.7972)，中心立面ROI反而 A 略好。纹理不是处处胜出，指标重复使用重建/贴图输入照片。"
+    },
+    "cross_batch_assessment_zh": {
+      "primary_frozen_diagnostics": "DA3 在COLMAP尺度恢复之后、稀疏校准之前，跨核心批相对深度误差中位数1.038%，校准后0.385%；可观察覆盖83.99%到83.84%，不是靠删mask获得。A 对应10.110%到1.018%。这只描述固定相机对下的自洽程度。",
+      "retained_tail_risk": "DA3 校准后跨批自有可观察集合的P90仍为10.568%，高于A的4.749%；二者mask/可观察集合不同，不能仅用中位数宣布全面更好。主诊断保留全部可观察残差，不先按一致性筛样本。",
+      "posthoc_common_anchor_supplement": "事后在全部294对、相同原图anchor且双方均可观察的交集上，校准后误差median/P90：A .803%/4.037%，DA3 .211%/1.155%；四种联合分批类别均为DA3更低。DA3额外可观察91353个样本的P90为39.18%，仍属未解决长尾。交集受A更窄mask选择影响，同anchor也不等于同一GT世界点，不能替代主指标。",
+      "duplicate_context": "仅尾批有5张重复context。全画面重复深度差P90为12.25%–17.96%；沿用既定主体矩形的事后补充为1.55%–2.18%。较大差异主要在该矩形外，不能全部称为背景，也不能称主体完全一致。只验证了局部重复边界。",
+      "calibration": "DA3全部49图校正因子.978508–1.017140；A .858115–1.567790，双方无fallback。校正因子是已执行修正量，不是最终残余漂移或独立准确度。DA3 native scale值还受分组归一化影响，不能直接把跨组值波动称为漂移。"
+    }
+  },
+  "official_geometry_followup": {
+    "source_commit": "fb37869c4ade9f82cb39d6c63ebd064b863db7ba",
+    "table": "research/dtu_scan9_geometry/historical-results.json",
+    "plan": "research/dtu_scan9_geometry/frozen-plan.json",
+    "geometry": "native scene_mesh.ply from the matching archived Scene; author-Python DTU protocol on official assets",
+    "models": {
+      "A49": {
+        "mesh": {
+          "root": "archive",
+          "path": "work/a4-vs-da3-scan9-49v-20261105-v1/branches/a_openmvs/scene_mesh.ply",
+          "bytes": 8079580,
+          "sha256": "d7aebade99da5b3213c47877a0f1ed7aa6a64d27c7305547b635306dc40206b2"
+        },
+        "accuracy_mm": 2.6182225391619647,
+        "completeness_mm": 2.9073542183987997,
+        "overall_mm": 2.762788378780382
+      },
+      "DA349": {
+        "mesh": {
+          "root": "archive",
+          "path": "work/da3-large11-scan9-49v-20261105-v1/branches/da3_openmvs/scene_mesh.ply",
+          "bytes": 12445026,
+          "sha256": "7a994064708530688157d41bceacbd8e75a0c8cd5ff6ff27c28e9308984a3d75"
+        },
+        "accuracy_mm": 1.1720197335499138,
+        "completeness_mm": 1.5294822389177412,
+        "overall_mm": 1.3507509862338276
+      }
+    }
+  }
+}

@@ -1,0 +1,791 @@
+{
+  "source_completed_report_sha256": "95e229e21af10d021060206025d4e5afd2b02b173e87525ee2729afd64236ac3",
+  "runtime": {
+    "python": "3.12.14 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:37:13) [MSC v.1942 64 bit (AMD64)]",
+    "opencv": "5.0.0"
+  },
+  "directed_pairs": 294,
+  "grid": {
+    "source_hw": [
+      1200,
+      1600
+    ],
+    "step": 32,
+    "origin_xy": [
+      16.0,
+      16.0
+    ],
+    "samples_per_target_per_pair": 1850
+  },
+  "thresholds": {
+    "relative_depth": 0.04,
+    "pixel_cycle_px": 2.0
+  },
+  "branches": {
+    "A-v4": {
+      "core_groups_in_image_number_order": {
+        "0": [
+          "00000000.jpg",
+          "00000001.jpg",
+          "00000009.jpg",
+          "00000010.jpg"
+        ],
+        "1": [
+          "00000002.jpg",
+          "00000003.jpg",
+          "00000007.jpg",
+          "00000008.jpg"
+        ],
+        "2": [
+          "00000004.jpg",
+          "00000005.jpg",
+          "00000006.jpg",
+          "00000018.jpg"
+        ],
+        "3": [
+          "00000011.jpg",
+          "00000012.jpg",
+          "00000026.jpg",
+          "00000027.jpg"
+        ],
+        "4": [
+          "00000013.jpg",
+          "00000014.jpg",
+          "00000024.jpg",
+          "00000025.jpg"
+        ],
+        "5": [
+          "00000015.jpg",
+          "00000016.jpg",
+          "00000022.jpg",
+          "00000023.jpg"
+        ],
+        "6": [
+          "00000017.jpg",
+          "00000019.jpg",
+          "00000020.jpg",
+          "00000021.jpg"
+        ],
+        "7": [
+          "00000028.jpg",
+          "00000029.jpg",
+          "00000047.jpg",
+          "00000048.jpg"
+        ],
+        "8": [
+          "00000030.jpg",
+          "00000031.jpg",
+          "00000045.jpg",
+          "00000046.jpg"
+        ],
+        "9": [
+          "00000032.jpg",
+          "00000033.jpg",
+          "00000043.jpg",
+          "00000044.jpg"
+        ],
+        "10": [
+          "00000034.jpg",
+          "00000035.jpg",
+          "00000041.jpg",
+          "00000042.jpg"
+        ],
+        "11": [
+          "00000036.jpg",
+          "00000037.jpg",
+          "00000039.jpg",
+          "00000040.jpg"
+        ],
+        "12": [
+          "00000038.jpg"
+        ]
+      },
+      "scale_mode": "image",
+      "sparse_factors": {
+        "count": 49,
+        "minimum": 0.8581149140536491,
+        "mean": 1.0770139952973776,
+        "median": 1.0598042828121397,
+        "p10": 0.9225402685058175,
+        "p90": 1.2502585811023876,
+        "p95": 1.2772835954487711,
+        "maximum": 1.5677898219856918
+      },
+      "stages": {
+        "raw_aligned_before_sparse_calibration": {
+          "same_core_batch": {
+            "pairs": 131,
+            "fixed_source_samples": 242350,
+            "observable_samples_before_consistency_filter": 156273,
+            "supported_samples": 5836,
+            "support_fraction_of_fixed_samples": 0.024080874767897668,
+            "support_fraction_of_observable": 0.03734490283030338,
+            "median_relative_depth_error": 0.050539274463664026,
+            "p90_relative_depth_error": 0.13426767032240422,
+            "median_cycle_px": 32.18287897987107
+          },
+          "cross_core_batch": {
+            "pairs": 163,
+            "fixed_source_samples": 301550,
+            "observable_samples_before_consistency_filter": 195441,
+            "supported_samples": 1852,
+            "support_fraction_of_fixed_samples": 0.00614160172442381,
+            "support_fraction_of_observable": 0.009476005546430893,
+            "median_relative_depth_error": 0.10109890633092962,
+            "p90_relative_depth_error": 0.20427011732328804,
+            "median_cycle_px": 74.10421881337683
+          },
+          "within_A_within_DA3": {
+            "pairs": 79,
+            "fixed_source_samples": 146150,
+            "observable_samples_before_consistency_filter": 92998,
+            "supported_samples": 3742,
+            "support_fraction_of_fixed_samples": 0.025603831679781048,
+            "support_fraction_of_observable": 0.04023742446074109,
+            "median_relative_depth_error": 0.06028825448174058,
+            "p90_relative_depth_error": 0.15678807508418724,
+            "median_cycle_px": 40.3244424009508
+          },
+          "within_A_cross_DA3": {
+            "pairs": 52,
+            "fixed_source_samples": 96200,
+            "observable_samples_before_consistency_filter": 63275,
+            "supported_samples": 2094,
+            "support_fraction_of_fixed_samples": 0.021767151767151768,
+            "support_fraction_of_observable": 0.03309363887791387,
+            "median_relative_depth_error": 0.04015207309995679,
+            "p90_relative_depth_error": 0.10149383854085915,
+            "median_cycle_px": 24.812010517837265
+          },
+          "cross_A_within_DA3": {
+            "pairs": 110,
+            "fixed_source_samples": 203500,
+            "observable_samples_before_consistency_filter": 130998,
+            "supported_samples": 1554,
+            "support_fraction_of_fixed_samples": 0.0076363636363636364,
+            "support_fraction_of_observable": 0.011862776530939404,
+            "median_relative_depth_error": 0.09316926433989856,
+            "p90_relative_depth_error": 0.2051426487181671,
+            "median_cycle_px": 67.6590651394051
+          },
+          "cross_A_cross_DA3": {
+            "pairs": 53,
+            "fixed_source_samples": 98050,
+            "observable_samples_before_consistency_filter": 64443,
+            "supported_samples": 298,
+            "support_fraction_of_fixed_samples": 0.003039265680775115,
+            "support_fraction_of_observable": 0.0046242415778284685,
+            "median_relative_depth_error": 0.12054023400671936,
+            "p90_relative_depth_error": 0.20273971738147875,
+            "median_cycle_px": 91.06283879710955
+          }
+        },
+        "sparse_calibrated_before_consistency_filter": {
+          "same_core_batch": {
+            "pairs": 131,
+            "fixed_source_samples": 242350,
+            "observable_samples_before_consistency_filter": 163057,
+            "supported_samples": 50478,
+            "support_fraction_of_fixed_samples": 0.2082855374458428,
+            "support_fraction_of_observable": 0.3095727261019153,
+            "median_relative_depth_error": 0.006121729688062544,
+            "p90_relative_depth_error": 0.03397752439071383,
+            "median_cycle_px": 3.748772911576678
+          },
+          "cross_core_batch": {
+            "pairs": 163,
+            "fixed_source_samples": 301550,
+            "observable_samples_before_consistency_filter": 203664,
+            "supported_samples": 36009,
+            "support_fraction_of_fixed_samples": 0.1194130326645664,
+            "support_fraction_of_observable": 0.1768059156257365,
+            "median_relative_depth_error": 0.010176348272623727,
+            "p90_relative_depth_error": 0.04749376951030223,
+            "median_cycle_px": 7.044789675824114
+          },
+          "within_A_within_DA3": {
+            "pairs": 79,
+            "fixed_source_samples": 146150,
+            "observable_samples_before_consistency_filter": 97240,
+            "supported_samples": 28348,
+            "support_fraction_of_fixed_samples": 0.19396510434485117,
+            "support_fraction_of_observable": 0.29152612093788566,
+            "median_relative_depth_error": 0.006797988352332062,
+            "p90_relative_depth_error": 0.04328416998612346,
+            "median_cycle_px": 4.103578629218994
+          },
+          "within_A_cross_DA3": {
+            "pairs": 52,
+            "fixed_source_samples": 96200,
+            "observable_samples_before_consistency_filter": 65817,
+            "supported_samples": 22130,
+            "support_fraction_of_fixed_samples": 0.23004158004158004,
+            "support_fraction_of_observable": 0.3362353191424708,
+            "median_relative_depth_error": 0.0053561015315046695,
+            "p90_relative_depth_error": 0.023735230706922288,
+            "median_cycle_px": 3.3066215532257033
+          },
+          "cross_A_within_DA3": {
+            "pairs": 110,
+            "fixed_source_samples": 203500,
+            "observable_samples_before_consistency_filter": 136767,
+            "supported_samples": 25236,
+            "support_fraction_of_fixed_samples": 0.12400982800982802,
+            "support_fraction_of_observable": 0.18451819517866153,
+            "median_relative_depth_error": 0.010436809733564853,
+            "p90_relative_depth_error": 0.04990315376347694,
+            "median_cycle_px": 7.103763822094465
+          },
+          "cross_A_cross_DA3": {
+            "pairs": 53,
+            "fixed_source_samples": 98050,
+            "observable_samples_before_consistency_filter": 66897,
+            "supported_samples": 10773,
+            "support_fraction_of_fixed_samples": 0.10987251402345742,
+            "support_fraction_of_observable": 0.16103861159693258,
+            "median_relative_depth_error": 0.009732878316338652,
+            "p90_relative_depth_error": 0.04330436247858907,
+            "median_cycle_px": 6.945123904161855
+          }
+        },
+        "consistency_filtered_supplementary": {
+          "same_core_batch": {
+            "pairs": 131,
+            "fixed_source_samples": 242350,
+            "observable_samples_before_consistency_filter": 134443,
+            "supported_samples": 82585,
+            "support_fraction_of_fixed_samples": 0.3407674850422942,
+            "support_fraction_of_observable": 0.6142751946921744,
+            "median_relative_depth_error": 0.002035604739832882,
+            "p90_relative_depth_error": 0.014789217906674604,
+            "median_cycle_px": 1.2423477335733204
+          },
+          "cross_core_batch": {
+            "pairs": 163,
+            "fixed_source_samples": 301550,
+            "observable_samples_before_consistency_filter": 163643,
+            "supported_samples": 64500,
+            "support_fraction_of_fixed_samples": 0.21389487647156358,
+            "support_fraction_of_observable": 0.39415068166679906,
+            "median_relative_depth_error": 0.004812282482118881,
+            "p90_relative_depth_error": 0.02462951102164924,
+            "median_cycle_px": 3.3496825343308947
+          },
+          "within_A_within_DA3": {
+            "pairs": 79,
+            "fixed_source_samples": 146150,
+            "observable_samples_before_consistency_filter": 76971,
+            "supported_samples": 47299,
+            "support_fraction_of_fixed_samples": 0.3236332535066712,
+            "support_fraction_of_observable": 0.6145041639058866,
+            "median_relative_depth_error": 0.002008132764024805,
+            "p90_relative_depth_error": 0.01584385686834048,
+            "median_cycle_px": 1.2116538621691606
+          },
+          "within_A_cross_DA3": {
+            "pairs": 52,
+            "fixed_source_samples": 96200,
+            "observable_samples_before_consistency_filter": 57472,
+            "supported_samples": 35286,
+            "support_fraction_of_fixed_samples": 0.3667983367983368,
+            "support_fraction_of_observable": 0.6139685412026726,
+            "median_relative_depth_error": 0.0020621202273511724,
+            "p90_relative_depth_error": 0.013309046298587661,
+            "median_cycle_px": 1.2831019313421765
+          },
+          "cross_A_within_DA3": {
+            "pairs": 110,
+            "fixed_source_samples": 203500,
+            "observable_samples_before_consistency_filter": 107873,
+            "supported_samples": 43603,
+            "support_fraction_of_fixed_samples": 0.21426535626535625,
+            "support_fraction_of_observable": 0.40420679873555015,
+            "median_relative_depth_error": 0.004726059907376201,
+            "p90_relative_depth_error": 0.025462917536198552,
+            "median_cycle_px": 3.251339808985363
+          },
+          "cross_A_cross_DA3": {
+            "pairs": 53,
+            "fixed_source_samples": 98050,
+            "observable_samples_before_consistency_filter": 55770,
+            "supported_samples": 20897,
+            "support_fraction_of_fixed_samples": 0.21312595614482407,
+            "support_fraction_of_observable": 0.37469965931504395,
+            "median_relative_depth_error": 0.004977257370674412,
+            "p90_relative_depth_error": 0.023009358068319902,
+            "median_cycle_px": 3.53909748159016
+          }
+        }
+      },
+      "native_batches": {
+        "status": "not_available",
+        "reason": "Original A-v4 runner saves scaled core predictions only; context/raw camera predictions were not saved and the original runner was not modified. Missing diagnostics do not indicate poorer A quality."
+      }
+    },
+    "DA3-Large-1.1": {
+      "core_groups_in_image_number_order": {
+        "0": [
+          "00000000.jpg",
+          "00000001.jpg",
+          "00000002.jpg",
+          "00000008.jpg",
+          "00000009.jpg",
+          "00000010.jpg",
+          "00000011.jpg",
+          "00000012.jpg",
+          "00000013.jpg"
+        ],
+        "1": [
+          "00000003.jpg",
+          "00000004.jpg",
+          "00000005.jpg",
+          "00000006.jpg",
+          "00000007.jpg",
+          "00000015.jpg",
+          "00000016.jpg",
+          "00000017.jpg",
+          "00000018.jpg"
+        ],
+        "2": [
+          "00000014.jpg",
+          "00000022.jpg",
+          "00000023.jpg",
+          "00000024.jpg",
+          "00000025.jpg",
+          "00000026.jpg",
+          "00000031.jpg",
+          "00000032.jpg",
+          "00000033.jpg"
+        ],
+        "3": [
+          "00000019.jpg",
+          "00000020.jpg",
+          "00000021.jpg",
+          "00000035.jpg",
+          "00000036.jpg",
+          "00000037.jpg",
+          "00000038.jpg",
+          "00000039.jpg",
+          "00000040.jpg"
+        ],
+        "4": [
+          "00000027.jpg",
+          "00000028.jpg",
+          "00000029.jpg",
+          "00000030.jpg",
+          "00000044.jpg",
+          "00000045.jpg",
+          "00000046.jpg",
+          "00000047.jpg",
+          "00000048.jpg"
+        ],
+        "5": [
+          "00000034.jpg",
+          "00000041.jpg",
+          "00000042.jpg",
+          "00000043.jpg"
+        ]
+      },
+      "scale_mode": "image",
+      "sparse_factors": {
+        "count": 49,
+        "minimum": 0.9785083678744899,
+        "mean": 1.002720835070569,
+        "median": 1.005132428909883,
+        "p10": 0.9798557868346419,
+        "p90": 1.0150814330725195,
+        "p95": 1.015412374528404,
+        "maximum": 1.01714016339049
+      },
+      "stages": {
+        "raw_aligned_before_sparse_calibration": {
+          "same_core_batch": {
+            "pairs": 189,
+            "fixed_source_samples": 349650,
+            "observable_samples_before_consistency_filter": 291031,
+            "supported_samples": 152491,
+            "support_fraction_of_fixed_samples": 0.4361246961246961,
+            "support_fraction_of_observable": 0.5239682370606568,
+            "median_relative_depth_error": 0.002923699506602308,
+            "p90_relative_depth_error": 0.06664541996909999,
+            "median_cycle_px": 1.8346819556521299
+          },
+          "cross_core_batch": {
+            "pairs": 105,
+            "fixed_source_samples": 194250,
+            "observable_samples_before_consistency_filter": 163159,
+            "supported_samples": 28150,
+            "support_fraction_of_fixed_samples": 0.14491634491634492,
+            "support_fraction_of_observable": 0.17253108930552405,
+            "median_relative_depth_error": 0.010378869611090288,
+            "p90_relative_depth_error": 0.11357922280586921,
+            "median_cycle_px": 6.645164725726605
+          },
+          "within_A_within_DA3": {
+            "pairs": 79,
+            "fixed_source_samples": 146150,
+            "observable_samples_before_consistency_filter": 123633,
+            "supported_samples": 68384,
+            "support_fraction_of_fixed_samples": 0.46790283954840917,
+            "support_fraction_of_observable": 0.5531209304959032,
+            "median_relative_depth_error": 0.002800905626197311,
+            "p90_relative_depth_error": 0.07360489511333933,
+            "median_cycle_px": 1.654128844776065
+          },
+          "within_A_cross_DA3": {
+            "pairs": 52,
+            "fixed_source_samples": 96200,
+            "observable_samples_before_consistency_filter": 82124,
+            "supported_samples": 17137,
+            "support_fraction_of_fixed_samples": 0.17813929313929314,
+            "support_fraction_of_observable": 0.2086722517169159,
+            "median_relative_depth_error": 0.009320081826050961,
+            "p90_relative_depth_error": 0.09522014917787117,
+            "median_cycle_px": 5.626260426657847
+          },
+          "cross_A_within_DA3": {
+            "pairs": 110,
+            "fixed_source_samples": 203500,
+            "observable_samples_before_consistency_filter": 167398,
+            "supported_samples": 84107,
+            "support_fraction_of_fixed_samples": 0.4133022113022113,
+            "support_fraction_of_observable": 0.5024373051051984,
+            "median_relative_depth_error": 0.003017084627271265,
+            "p90_relative_depth_error": 0.06140697451247334,
+            "median_cycle_px": 1.981899392160715
+          },
+          "cross_A_cross_DA3": {
+            "pairs": 53,
+            "fixed_source_samples": 98050,
+            "observable_samples_before_consistency_filter": 81035,
+            "supported_samples": 11013,
+            "support_fraction_of_fixed_samples": 0.11232024477307496,
+            "support_fraction_of_observable": 0.13590423890911335,
+            "median_relative_depth_error": 0.011567966118643625,
+            "p90_relative_depth_error": 0.1443570977130584,
+            "median_cycle_px": 7.839568938475625
+          }
+        },
+        "sparse_calibrated_before_consistency_filter": {
+          "same_core_batch": {
+            "pairs": 189,
+            "fixed_source_samples": 349650,
+            "observable_samples_before_consistency_filter": 290566,
+            "supported_samples": 180710,
+            "support_fraction_of_fixed_samples": 0.5168311168311168,
+            "support_fraction_of_observable": 0.6219241067433905,
+            "median_relative_depth_error": 0.0020555019749945087,
+            "p90_relative_depth_error": 0.06535944982661492,
+            "median_cycle_px": 1.3016796807834468
+          },
+          "cross_core_batch": {
+            "pairs": 105,
+            "fixed_source_samples": 194250,
+            "observable_samples_before_consistency_filter": 162868,
+            "supported_samples": 68462,
+            "support_fraction_of_fixed_samples": 0.35244272844272845,
+            "support_fraction_of_observable": 0.4203526782425031,
+            "median_relative_depth_error": 0.0038530711227041242,
+            "p90_relative_depth_error": 0.10567831237942918,
+            "median_cycle_px": 2.5463056365249934
+          },
+          "within_A_within_DA3": {
+            "pairs": 79,
+            "fixed_source_samples": 146150,
+            "observable_samples_before_consistency_filter": 123509,
+            "supported_samples": 79941,
+            "support_fraction_of_fixed_samples": 0.5469791310297639,
+            "support_fraction_of_observable": 0.6472483786606644,
+            "median_relative_depth_error": 0.0019604368978929343,
+            "p90_relative_depth_error": 0.07270774704067297,
+            "median_cycle_px": 1.1672372118944323
+          },
+          "within_A_cross_DA3": {
+            "pairs": 52,
+            "fixed_source_samples": 96200,
+            "observable_samples_before_consistency_filter": 82018,
+            "supported_samples": 38439,
+            "support_fraction_of_fixed_samples": 0.3995738045738046,
+            "support_fraction_of_observable": 0.46866541490892244,
+            "median_relative_depth_error": 0.003544201991093035,
+            "p90_relative_depth_error": 0.09037652979318242,
+            "median_cycle_px": 2.1997334213265
+          },
+          "cross_A_within_DA3": {
+            "pairs": 110,
+            "fixed_source_samples": 203500,
+            "observable_samples_before_consistency_filter": 167057,
+            "supported_samples": 100769,
+            "support_fraction_of_fixed_samples": 0.4951793611793612,
+            "support_fraction_of_observable": 0.6032013025494293,
+            "median_relative_depth_error": 0.0021288507409992236,
+            "p90_relative_depth_error": 0.06011262922712766,
+            "median_cycle_px": 1.4076896513719244
+          },
+          "cross_A_cross_DA3": {
+            "pairs": 53,
+            "fixed_source_samples": 98050,
+            "observable_samples_before_consistency_filter": 80850,
+            "supported_samples": 30023,
+            "support_fraction_of_fixed_samples": 0.3062009178990311,
+            "support_fraction_of_observable": 0.37134199134199136,
+            "median_relative_depth_error": 0.0041722097639464864,
+            "p90_relative_depth_error": 0.13769930632911412,
+            "median_cycle_px": 2.9551455563695024
+          }
+        },
+        "consistency_filtered_supplementary": {
+          "same_core_batch": {
+            "pairs": 189,
+            "fixed_source_samples": 349650,
+            "observable_samples_before_consistency_filter": 253921,
+            "supported_samples": 219673,
+            "support_fraction_of_fixed_samples": 0.6282654082654082,
+            "support_fraction_of_observable": 0.8651234045234542,
+            "median_relative_depth_error": 0.000687794818928764,
+            "p90_relative_depth_error": 0.00414806419306855,
+            "median_cycle_px": 0.43258283488087756
+          },
+          "cross_core_batch": {
+            "pairs": 105,
+            "fixed_source_samples": 194250,
+            "observable_samples_before_consistency_filter": 141626,
+            "supported_samples": 105074,
+            "support_fraction_of_fixed_samples": 0.5409214929214929,
+            "support_fraction_of_observable": 0.741911795856693,
+            "median_relative_depth_error": 0.0011762315634747497,
+            "p90_relative_depth_error": 0.008659511276114883,
+            "median_cycle_px": 0.7786868714236181
+          },
+          "within_A_within_DA3": {
+            "pairs": 79,
+            "fixed_source_samples": 146150,
+            "observable_samples_before_consistency_filter": 106936,
+            "supported_samples": 95368,
+            "support_fraction_of_fixed_samples": 0.6525350667122819,
+            "support_fraction_of_observable": 0.8918231465549488,
+            "median_relative_depth_error": 0.0005440031292338087,
+            "p90_relative_depth_error": 0.003707459834463382,
+            "median_cycle_px": 0.31970047763340564
+          },
+          "within_A_cross_DA3": {
+            "pairs": 52,
+            "fixed_source_samples": 96200,
+            "observable_samples_before_consistency_filter": 71744,
+            "supported_samples": 56505,
+            "support_fraction_of_fixed_samples": 0.5873700623700624,
+            "support_fraction_of_observable": 0.7875919937555754,
+            "median_relative_depth_error": 0.0009957889180819165,
+            "p90_relative_depth_error": 0.007828715582495547,
+            "median_cycle_px": 0.6201074664899502
+          },
+          "cross_A_within_DA3": {
+            "pairs": 110,
+            "fixed_source_samples": 203500,
+            "observable_samples_before_consistency_filter": 146985,
+            "supported_samples": 124305,
+            "support_fraction_of_fixed_samples": 0.6108353808353808,
+            "support_fraction_of_observable": 0.845698540667415,
+            "median_relative_depth_error": 0.0008050828317502412,
+            "p90_relative_depth_error": 0.004416312796326832,
+            "median_cycle_px": 0.5280760470142575
+          },
+          "cross_A_cross_DA3": {
+            "pairs": 53,
+            "fixed_source_samples": 98050,
+            "observable_samples_before_consistency_filter": 69882,
+            "supported_samples": 48569,
+            "support_fraction_of_fixed_samples": 0.49534931157572665,
+            "support_fraction_of_observable": 0.6950144529349475,
+            "median_relative_depth_error": 0.0013918474938312702,
+            "p90_relative_depth_error": 0.00952026124910404,
+            "median_cycle_px": 0.9838049752471935
+          }
+        }
+      },
+      "native_batches": [
+        {
+          "batch": 0,
+          "core": [
+            "00000000.jpg",
+            "00000001.jpg",
+            "00000010.jpg",
+            "00000009.jpg",
+            "00000011.jpg",
+            "00000012.jpg",
+            "00000002.jpg",
+            "00000013.jpg",
+            "00000008.jpg"
+          ],
+          "context": [],
+          "input_normalization_lower_median_camera_distance_clamped_min_point1": 2.5774611221983394,
+          "actual_scale_to_colmap_already_applied": 7.310906376890104,
+          "saved_batch_scale_validation": {
+            "scale_verified_from_saved_depths": true,
+            "maximum_relative_residual": 1.1920928955078125e-07,
+            "valid_depth_samples": 1714608
+          },
+          "raw_batch_sha256": "9d1e3ac76e6fe3987b76c0dc0a422bb9f1b0af0328882850a750a75c1054fa33"
+        },
+        {
+          "batch": 1,
+          "core": [
+            "00000003.jpg",
+            "00000006.jpg",
+            "00000004.jpg",
+            "00000007.jpg",
+            "00000005.jpg",
+            "00000017.jpg",
+            "00000018.jpg",
+            "00000016.jpg",
+            "00000015.jpg"
+          ],
+          "context": [],
+          "input_normalization_lower_median_camera_distance_clamped_min_point1": 1.9510170205877617,
+          "actual_scale_to_colmap_already_applied": 7.571790669861016,
+          "saved_batch_scale_validation": {
+            "scale_verified_from_saved_depths": true,
+            "maximum_relative_residual": 1.1920928955078125e-07,
+            "valid_depth_samples": 1714608
+          },
+          "raw_batch_sha256": "f821e98053bbeecf57185fb250eb60c20e677b3ce63c1684a43ecc0ce3a8756b"
+        },
+        {
+          "batch": 2,
+          "core": [
+            "00000014.jpg",
+            "00000024.jpg",
+            "00000025.jpg",
+            "00000023.jpg",
+            "00000026.jpg",
+            "00000032.jpg",
+            "00000033.jpg",
+            "00000031.jpg",
+            "00000022.jpg"
+          ],
+          "context": [],
+          "input_normalization_lower_median_camera_distance_clamped_min_point1": 2.5508563660798154,
+          "actual_scale_to_colmap_already_applied": 7.309984991614067,
+          "saved_batch_scale_validation": {
+            "scale_verified_from_saved_depths": true,
+            "maximum_relative_residual": 1.1920928955078125e-07,
+            "valid_depth_samples": 1714608
+          },
+          "raw_batch_sha256": "efe9487c00921c5a6f382d1b50cefc4bdca2cd79adc65b0d3b067d07c237ceda"
+        },
+        {
+          "batch": 3,
+          "core": [
+            "00000019.jpg",
+            "00000020.jpg",
+            "00000037.jpg",
+            "00000038.jpg",
+            "00000036.jpg",
+            "00000021.jpg",
+            "00000039.jpg",
+            "00000040.jpg",
+            "00000035.jpg"
+          ],
+          "context": [],
+          "input_normalization_lower_median_camera_distance_clamped_min_point1": 2.6209586222289563,
+          "actual_scale_to_colmap_already_applied": 8.625961576409374,
+          "saved_batch_scale_validation": {
+            "scale_verified_from_saved_depths": true,
+            "maximum_relative_residual": 1.1920928955078125e-07,
+            "valid_depth_samples": 1714608
+          },
+          "raw_batch_sha256": "bcda194adce12edb38276e75e9f2607813926b1a8f9e802a7e933e83341b7dae"
+        },
+        {
+          "batch": 4,
+          "core": [
+            "00000027.jpg",
+            "00000029.jpg",
+            "00000028.jpg",
+            "00000030.jpg",
+            "00000047.jpg",
+            "00000048.jpg",
+            "00000046.jpg",
+            "00000045.jpg",
+            "00000044.jpg"
+          ],
+          "context": [],
+          "input_normalization_lower_median_camera_distance_clamped_min_point1": 2.6016715148801235,
+          "actual_scale_to_colmap_already_applied": 6.848009574424698,
+          "saved_batch_scale_validation": {
+            "scale_verified_from_saved_depths": true,
+            "maximum_relative_residual": 1.1920928955078125e-07,
+            "valid_depth_samples": 1714608
+          },
+          "raw_batch_sha256": "cdd23fcddeb93658bcd13ef614ab0c8bfbb2acc3faff254f9d863ad7e75990c6"
+        },
+        {
+          "batch": 5,
+          "core": [
+            "00000034.jpg",
+            "00000042.jpg",
+            "00000041.jpg",
+            "00000043.jpg"
+          ],
+          "context": [
+            "00000033.jpg",
+            "00000035.jpg",
+            "00000022.jpg",
+            "00000023.jpg",
+            "00000021.jpg"
+          ],
+          "input_normalization_lower_median_camera_distance_clamped_min_point1": 1.43974725234742,
+          "actual_scale_to_colmap_already_applied": 7.5616746073928525,
+          "saved_batch_scale_validation": {
+            "scale_verified_from_saved_depths": true,
+            "maximum_relative_residual": 1.1920928955078125e-07,
+            "valid_depth_samples": 1714608
+          },
+          "raw_batch_sha256": "22cde7c2ca21e28558fa73b56b034163364a24019c2a17302816e6e5b9c48e99"
+        }
+      ],
+      "context_duplicates": [
+        {
+          "name": "00000033.jpg",
+          "earlier_or_canonical_core_batch": 2,
+          "context_batch": 5,
+          "aligned_ratio_median": 1.0127990792741441,
+          "aligned_relative_disagreement_median": 0.012640782762695509,
+          "aligned_valid_samples": 1850
+        },
+        {
+          "name": "00000035.jpg",
+          "earlier_or_canonical_core_batch": 3,
+          "context_batch": 5,
+          "aligned_ratio_median": 0.9841213303226395,
+          "aligned_relative_disagreement_median": 0.01595406510824418,
+          "aligned_valid_samples": 1850
+        },
+        {
+          "name": "00000022.jpg",
+          "earlier_or_canonical_core_batch": 2,
+          "context_batch": 5,
+          "aligned_ratio_median": 1.0121429412858274,
+          "aligned_relative_disagreement_median": 0.012027882058838684,
+          "aligned_valid_samples": 1850
+        },
+        {
+          "name": "00000023.jpg",
+          "earlier_or_canonical_core_batch": 2,
+          "context_batch": 5,
+          "aligned_ratio_median": 1.0114374146041758,
+          "aligned_relative_disagreement_median": 0.011345667656805936,
+          "aligned_valid_samples": 1850
+        },
+        {
+          "name": "00000021.jpg",
+          "earlier_or_canonical_core_batch": 3,
+          "context_batch": 5,
+          "aligned_ratio_median": 0.9827503764590049,
+          "aligned_relative_disagreement_median": 0.017305124143451006,
+          "aligned_valid_samples": 1850
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "status": "matched",
+  "reference_sha256": "3e3129c05593573bc393f902bd93c261ad6fdacfc51f1a991778485be99531e9",
+  "historical_report_sha256": "95e229e21af10d021060206025d4e5afd2b02b173e87525ee2729afd64236ac3",
+  "scope": "one directed pair, two branches, two pre-filter stages",
+  "pair_index_zero_based": 17,
+  "target": "00000002.jpg",
+  "neighbor": "00000006.jpg",
+  "source_samples_per_row": 1850,
+  "comparison": {
+    "absolute_tolerance": 1e-08,
+    "exact_counts": 56,
+    "float_values": 132,
+    "max_abs_error": 0.0
+  },
+  "rows": [
+    {
+      "branch": "A-v4",
+      "stage": "raw_aligned_before_sparse_calibration",
+      "core_batch_ids": [
+        1,
+        2
+      ],
+      "observable_samples": 1195,
+      "supported_samples": 1,
+      "median_relative_depth_error": 0.091501145545316,
+      "median_cycle_px": 110.98335435592415
+    },
+    {
+      "branch": "A-v4",
+      "stage": "sparse_calibrated_before_consistency_filter",
+      "core_batch_ids": [
+        1,
+        2
+      ],
+      "observable_samples": 1263,
+      "supported_samples": 42,
+      "median_relative_depth_error": 0.02313845005191905,
+      "median_cycle_px": 22.239712794603154
+    },
+    {
+      "branch": "DA3-Large-1.1",
+      "stage": "raw_aligned_before_sparse_calibration",
+      "core_batch_ids": [
+        0,
+        1
+      ],
+      "observable_samples": 1508,
+      "supported_samples": 234,
+      "median_relative_depth_error": 0.0066302632150562505,
+      "median_cycle_px": 6.1050526783083985
+    },
+    {
+      "branch": "DA3-Large-1.1",
+      "stage": "sparse_calibrated_before_consistency_filter",
+      "core_batch_ids": [
+        0,
+        1
+      ],
+      "observable_samples": 1509,
+      "supported_samples": 193,
+      "median_relative_depth_error": 0.0072012401953392745,
+      "median_cycle_px": 6.683574006159639
+    }
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.5.2",
+    "opencv": "5.0.0"
+  }
+}

@@ -1,0 +1,2 @@
+# The original protocol hashes the renderer's on-disk bytes, including CRLF.
+compare_a4_da3_49.py text eol=crlf

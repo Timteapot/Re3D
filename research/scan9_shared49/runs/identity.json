@@ -1,0 +1,103 @@
+{
+  "run_fingerprints": {
+    "da3": "d078d8c73439be634beab5f83a8e9ce3d7d857b8bae2727c4bc7cd62cb5c9e9f",
+    "a-v4": "d68215df1487576b6b5cacb33140cb8430e086b33389c17842956920c251b9d8"
+  },
+  "shared_payloads": {
+    "input": {
+      "file_count": 99,
+      "sha256": "4925469041337d3edd0ba91210342d43b3cedbfb1527f6436ab95c60cacc2ab7"
+    },
+    "shared": {
+      "file_count": 123,
+      "sha256": "d50ac328295666e60b9c38c45e225d7bb3d9503f86dd9c43d526a01a37576fa0"
+    },
+    "c_templates": {
+      "file_count": 50,
+      "sha256": "f99bfe2aca7fd9bc6eea051a5f21074b4e704bba3eb3b0c33f953d7c781abdc8"
+    }
+  },
+  "camera_sha256": "38b9434f673d183e313ca69525220782fed6a57f6782079c583b4812fa47cd86",
+  "tool_sha256": {
+    "map_python": "9d417695ba7177cb427e850651f2e20d638703d0cab64fc57074633add63c55e",
+    "da3_python": "2f2adeda344aa5bf4189778a4e0216a95fe3ba3050b96e7014c52d079dd562d6",
+    "openmvs/InterfaceCOLMAP.exe": "785311ce935b49a5c993570e5daf77b5616fe7fce871b7ddee3b5e5c10c30cc4",
+    "openmvs/DensifyPointCloud.exe": "baa34151aa66ca5b909645330fdb79c271087f08759872dd2d474717dc901d77",
+    "openmvs/ReconstructMesh.exe": "bb84317e4881effed587a560a80c574c1e22fc3dd9b1d9655127944f66b8abcc",
+    "texturemesh": "bb04f1d062d401df7783e5a70bc85413812cc325627b7c8cf4e035e12f920f73"
+  },
+  "model_files": {
+    "da3_model": {
+      "model.safetensors": "739905c423cf0d6ccaf9e61a8401d82ba1ac32d7f4d3ee6dca8f92b377633f64",
+      "config.json": "744dcaf53859490ed92fc6cb98d68d3daf624b8c54533aaf604bdb53f06321f5"
+    },
+    "map_model": {
+      "model.safetensors": "981f060c64664dff3272b5f5a823d350abe71a2f144444db4cfc325f3ed5a3a0",
+      "config.json": "65701d09d99ed37a21d295f0d138978b3d584ab3bccdbcb4a2853da212b676c5"
+    }
+  },
+  "source_revisions": {
+    "da3_source": "3d835ec1a5802d64a8b8b15f817a1ab54809bfe4",
+    "map_source": "3d10cf7a3016fc0f9bb13a071ee66c47b10be0d9"
+  },
+  "da3_source_payload_sha256": "275921cd0cd8f5ef17f2f71a20fea280c4c5fff5fef1b33c5a72bdb435b1ae11",
+  "script_sha256": {
+    "@scripts/run_depthanything3_batched.py": "8ba49f4e40e1b6170519d591f4a239914b0ab131424c6cd907d00bec7d5daa95",
+    "@scripts/calibrate_depths_to_colmap_sparse.py": "9e7a054e012004d6d3b1d20901e3e38b182db2072b06558e2833f9fcb84c1312",
+    "@scripts/optimize_multiview_depths.py": "2b2ff8292cf8c15c3ee7440b3074cb0240d0c4021ccaa5fa7a6d07530692e65d",
+    "@scripts/export_model_depths_to_openmvs.py": "a796bf6d856b7ea98b225461738165c5333e2c96a6bf2f25ef53900cf2fb9d6c",
+    "@scripts/validate_openmvs_handoff.py": "a7a77df5efd952661e32035c2a3f525738d7067b5b5fd32455faf267201b8989",
+    "@scripts/stage_openmvs_handoff.py": "c5f44ba5829e855b65602f267f922bdaa2360297be59b2b8491a74b658641d77",
+    "@legacy/normalize_openmvs_output.py": "54427b7dea6ac540677af1136a9d47a45f868d36ca69559df5a4f3e388c1ca89",
+    "@legacy/validate_outputs.py": "ef5049f0de08030cbd463e6cc84e53506076d901550fe8e26525619a7f409bbb",
+    "@scripts/run_mapanything_batched.py": "a36258216cb8b4b2b04abc415b2b1c54e78bcaca4532b293e808d56457a76042",
+    "@scripts/da3_adapter.py": "ddaab6ae48355fd15f0dd37345bd821f6dca5628054d62a68d990ae4855080f0",
+    "@scripts/openmvs_dmap.py": "2476ba326c60367d70212721e1076e8b8cde6fe52aef48a97694a87dd6aaf50e",
+    "@scripts/run_mapanything.py": "016cde0f4af094aefe3970ac066861ed935ffd46c5534634e282337929493247"
+  },
+  "map_source_blobs_sha256": "cc17f3bd875be93f4de08c4c163b7167bb71291442f234b0061f57138844e04a",
+  "da3_model_revision": "0e109ae307c5982f319a67cf6f9f99ccdc0ec97c",
+  "runtime_packages": {
+    "da3_python": {
+      "huggingface_hub": "2.4.0",
+      "numpy": "1.26.4",
+      "open3d": "0.20.0",
+      "opencv-python": "4.10.0.84",
+      "pillow": "13.0.0",
+      "pycolmap": "4.2.1",
+      "safetensors": "0.8.0",
+      "torch": "2.7.1+cu128",
+      "torchvision": "0.22.1+cu128",
+      "trimesh": "5.2.0"
+    },
+    "map_python": {
+      "huggingface_hub": "1.31.0",
+      "numpy": "2.5.2",
+      "open3d": "0.19.0",
+      "opencv-python-headless": "4.10.0.84",
+      "opencv-python": "5.0.0.93",
+      "pillow": "12.3.0",
+      "pycolmap": "3.13.0",
+      "safetensors": "0.8.0",
+      "torch": "2.7.1+cu128",
+      "torchvision": "0.22.1+cu128",
+      "trimesh": "5.1.0",
+      "uniception": "0.1.7"
+    }
+  },
+  "map_source_binding": {
+    "re3d_commit": "66f1dfb19d8effedb1952dfe7c170fa4165cafc7",
+    "files": 314,
+    "included": [
+      "mapanything",
+      "configs"
+    ],
+    "extensions": [
+      ".py",
+      ".yaml",
+      ".yml",
+      ".json"
+    ],
+    "blob_ids": "git SHA-1, LF line endings"
+  }
+}

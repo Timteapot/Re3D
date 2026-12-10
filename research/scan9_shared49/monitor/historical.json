@@ -1,0 +1,486 @@
+{
+  "source": {
+    "archive_path": "outputs/scan9-49-comparison-20261105-v1/decision-summary.json",
+    "sha256": "c0732f39960a2a8e4785ef67727eeaa9cf1c78757df1b05752879e7669470556"
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "device_capacity_mib": 8188,
+  "sample_interval_seconds": 2,
+  "shared_c_template_stage_seconds": 152.625,
+  "branches": {
+    "DA3-Large-1.1": {
+      "scene": "da3-large11-scan9-49v-20261105-v1",
+      "resource_summary": {
+        "profile_status": "completed",
+        "inference_call_count": 6,
+        "inference_call_seconds_sum": 15.534651699999813,
+        "runner_or_profile_wall_seconds": 38.59818979999545,
+        "model_load_seconds": 2.29325670000253,
+        "torch_peak_allocated_bytes": 5557288448,
+        "torch_peak_reserved_bytes": 7944011776,
+        "sampled_device_wide_peak_used_mib_for_model_segments": 7839.0,
+        "device_peak_segments_also_include_common_c": false,
+        "successful_actual_observer_wall_seconds_sum": 379.82800000000134,
+        "successful_actual_observer_segments": 2,
+        "verification_only_resume_segments": 0,
+        "completed_without_reported_oom": true,
+        "paging_measured": false,
+        "all_8gb_scenes_supported": false
+      },
+      "timing": {
+        "source_copy_and_validation_stage_seconds": 2.861000000004424,
+        "shared_c_template_stage_seconds": 152.625,
+        "branch_stage_wall_seconds": 211.14099999999598,
+        "inference_stage_wall_seconds": 40.21899999999732,
+        "branch_post_inference_stage_seconds": 170.92199999999866,
+        "all_recorded_stage_seconds": 366.6270000000004,
+        "first_compute_completion_at_utc": "2026-11-05T13:06:00.948785+00:00",
+        "sfm_reused_not_counted_as_current_compute": true
+      },
+      "profile": {
+        "archive_path": "work/da3-large11-scan9-49v-20261105-v1/branches/da3_large11/raw/inference_report.json",
+        "sha256": "656431fdc258a62aa44884c713cd01c221659e840d730c387f033cef327761b4"
+      },
+      "calls": [
+        {
+          "index": 0,
+          "input_views": 9,
+          "elapsed_seconds": 2.8197937999939313,
+          "gpu_peak_allocated_bytes": 5557288448,
+          "gpu_peak_reserved_bytes": 7944011776
+        },
+        {
+          "index": 1,
+          "input_views": 9,
+          "elapsed_seconds": 2.567886000004364,
+          "gpu_peak_allocated_bytes": 5556262400,
+          "gpu_peak_reserved_bytes": 7944011776
+        },
+        {
+          "index": 2,
+          "input_views": 9,
+          "elapsed_seconds": 2.719402499998978,
+          "gpu_peak_allocated_bytes": 5556262400,
+          "gpu_peak_reserved_bytes": 7944011776
+        },
+        {
+          "index": 3,
+          "input_views": 9,
+          "elapsed_seconds": 2.5294656999976723,
+          "gpu_peak_allocated_bytes": 5556262400,
+          "gpu_peak_reserved_bytes": 7944011776
+        },
+        {
+          "index": 4,
+          "input_views": 9,
+          "elapsed_seconds": 2.454099900001893,
+          "gpu_peak_allocated_bytes": 5556262400,
+          "gpu_peak_reserved_bytes": 7944011776
+        },
+        {
+          "index": 5,
+          "input_views": 9,
+          "elapsed_seconds": 2.4440038000029745,
+          "gpu_peak_allocated_bytes": 5556262400,
+          "gpu_peak_reserved_bytes": 7944011776
+        }
+      ],
+      "stages": [
+        {
+          "name": "00-prepare-input",
+          "elapsed_seconds": 1.1720000000059372,
+          "exit_code": 0,
+          "receipt_sha256": "21e246d757fb512fb6ac03c093deb7c3b52e7abc30edeec391bb9bc12514ce84"
+        },
+        {
+          "name": "01-colmap",
+          "elapsed_seconds": 0.4850000000005821,
+          "exit_code": 0,
+          "receipt_sha256": "f93c0507218d749a507655651b35ad224b56d13346d2deee5c33f01652565908"
+        },
+        {
+          "name": "02-extract-cameras",
+          "elapsed_seconds": 0.01599999999598367,
+          "exit_code": 0,
+          "receipt_sha256": "6855da512ff30c7113aa79ff1e78519bffe1c47f3eaf8ba1ccd482e381fe5113"
+        },
+        {
+          "name": "03-prepare-openmvs-input",
+          "elapsed_seconds": 1.1880000000019209,
+          "exit_code": 0,
+          "receipt_sha256": "4b668d02643996d23627af4dd80f945fc4f3e0fea6e6b577f42a7c85abe214b8"
+        },
+        {
+          "name": "10-c-interface",
+          "elapsed_seconds": 0.8129999999946449,
+          "exit_code": 0,
+          "receipt_sha256": "2dbcdf35a3d51e099645b9b3eb6e21b007d15d694754e460c4e0b23587c9d5de"
+        },
+        {
+          "name": "11-c-densify",
+          "elapsed_seconds": 151.81200000000536,
+          "exit_code": 0,
+          "receipt_sha256": "d8526e976679a019f8ea28713c202bd129cd9839f49a1cce13798ed97bdf400f"
+        },
+        {
+          "name": "40-da3-inference",
+          "elapsed_seconds": 40.21899999999732,
+          "exit_code": 0,
+          "receipt_sha256": "8ef83f5479d5d2e91178daec90ea5905560e17f98638c62719a5ce001432d5e9"
+        },
+        {
+          "name": "41-da3-sparse-calibration",
+          "elapsed_seconds": 4.422000000005937,
+          "exit_code": 0,
+          "receipt_sha256": "37d2dd548bbccb94e87557ceb44f4e251d8a3c3560ef30145917a6f95248a630"
+        },
+        {
+          "name": "42-da3-crossview",
+          "elapsed_seconds": 20.29699999999866,
+          "exit_code": 0,
+          "receipt_sha256": "ed1a4d895735b22a012b0f64f2f721eab82dd8051aa85d3f3c6ad0a420bbbf37"
+        },
+        {
+          "name": "43-da3-export-dmap",
+          "elapsed_seconds": 2.625,
+          "exit_code": 0,
+          "receipt_sha256": "aaa673c7684157bd3063e316fa77379e2b9cb380d42f4e996fb5ebca9a293d6d"
+        },
+        {
+          "name": "43a-da3-validate-dmap",
+          "elapsed_seconds": 1.2969999999986612,
+          "exit_code": 0,
+          "receipt_sha256": "9c61f55d165ec7d70521ea2d847b86e4076c9ff39b42eb2ad72cb3cc024f4572"
+        },
+        {
+          "name": "43b-da3-stage-openmvs",
+          "elapsed_seconds": 1.2810000000026776,
+          "exit_code": 0,
+          "receipt_sha256": "b1836a9c6296b144011dcba78e6a456fce78d171d3058abe29794e9da90d2aa3"
+        },
+        {
+          "name": "44-da3-fuse",
+          "elapsed_seconds": 12.343999999997322,
+          "exit_code": 0,
+          "receipt_sha256": "32e96cc024df2df7379dd627366dfa10abdf0c46ae054404630f36d0139aad0b"
+        },
+        {
+          "name": "44a-da3-verify-handoff",
+          "elapsed_seconds": 0.4530000000013388,
+          "exit_code": 0,
+          "receipt_sha256": "42e5d57f1b2112d3bbc5b373b3045df85614d43570a434306219dc12965cd191"
+        },
+        {
+          "name": "45-da3-reconstruct",
+          "elapsed_seconds": 27.29699999999866,
+          "exit_code": 0,
+          "receipt_sha256": "a3c9330a3b8a14b0ed804ece73cbf480a757f58c3cf169448aeb042493aaad68"
+        },
+        {
+          "name": "46-da3-normalize",
+          "elapsed_seconds": 10.656000000002678,
+          "exit_code": 0,
+          "receipt_sha256": "566924f8fdd4d5960f324f733ef312a72e60fd9f3ec5f30ffd5f46b0a4bbb69f"
+        },
+        {
+          "name": "46-da3-texture",
+          "elapsed_seconds": 80.45299999999406,
+          "exit_code": 0,
+          "receipt_sha256": "7b650079d08d7bfc110866824e23fab87e7a2007230eb9438c26455b39842bff"
+        },
+        {
+          "name": "90-da3-validate",
+          "elapsed_seconds": 9.796999999998661,
+          "exit_code": 0,
+          "receipt_sha256": "d6cfd92723b5174fc3b7ad191f4a491e881cb75e47a06a2fcb3a76293a53a09d"
+        }
+      ],
+      "observations": [
+        {
+          "archive_path": "logs/da3-existing-camera-observer/da3-large11-scan9-49v-20261105-v1/20261105T125916Z-templates/observation.json",
+          "sha256": "cdb5ecfe8b54bb67693a8b1d421b5d97f8c4e7118b25a2374d3e3bcfa6a61855",
+          "started_at_utc": "20261105T125916Z",
+          "elapsed_seconds": 160.34399999999732,
+          "exit_code": 0,
+          "guard_stop_reason": null,
+          "minimum_available_ram_guard_bytes": 8589934592,
+          "minimum_available_ram_bytes": 17500385280,
+          "peak_process_tree_sum_rss_bytes": 809975808,
+          "gpu_before": {
+            "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+            "total_mib": 8188.0,
+            "used_mib": 631.0,
+            "utilization_percent": 40.0
+          },
+          "peak_device_wide_gpu_used_mib": 695.0,
+          "samples": 77,
+          "containment": {
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0,
+            "job_object_kill_on_close": true
+          },
+          "reported_oom_in_log": false
+        },
+        {
+          "archive_path": "logs/da3-existing-camera-observer/da3-large11-scan9-49v-20261105-v1/20261105T130223Z-complete/observation.json",
+          "sha256": "b20ba45a9ef8d1096dfc5755edb5ad0efff9756554be9e0beb3cbe625015f4f0",
+          "started_at_utc": "20261105T130223Z",
+          "elapsed_seconds": 219.48400000000402,
+          "exit_code": 0,
+          "guard_stop_reason": null,
+          "minimum_available_ram_guard_bytes": 8589934592,
+          "minimum_available_ram_bytes": 14686265344,
+          "peak_process_tree_sum_rss_bytes": 3806322688,
+          "gpu_before": {
+            "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+            "total_mib": 8188.0,
+            "used_mib": 671.0,
+            "utilization_percent": 42.0
+          },
+          "peak_device_wide_gpu_used_mib": 7839.0,
+          "samples": 106,
+          "containment": {
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0,
+            "job_object_kill_on_close": true
+          },
+          "reported_oom_in_log": false
+        }
+      ]
+    },
+    "A-v4": {
+      "scene": "a4-vs-da3-scan9-49v-20261105-v1",
+      "resource_summary": {
+        "profile_status": "completed",
+        "inference_call_count": 13,
+        "inference_call_seconds_sum": 164.69138179998845,
+        "runner_or_profile_wall_seconds": 186.44680769999832,
+        "model_load_seconds": null,
+        "torch_peak_allocated_bytes": 7992223232,
+        "torch_peak_reserved_bytes": 8906604544,
+        "sampled_device_wide_peak_used_mib_for_model_segments": 7869.0,
+        "device_peak_segments_also_include_common_c": false,
+        "successful_actual_observer_wall_seconds_sum": 337.0,
+        "successful_actual_observer_segments": 1,
+        "verification_only_resume_segments": 0,
+        "completed_without_reported_oom": true,
+        "paging_measured": false,
+        "all_8gb_scenes_supported": false
+      },
+      "timing": {
+        "source_copy_and_validation_stage_seconds": 5.235000000000582,
+        "shared_c_template_stage_seconds": 0,
+        "branch_stage_wall_seconds": 322.34500000000116,
+        "inference_stage_wall_seconds": 190.82800000000134,
+        "branch_post_inference_stage_seconds": 131.51699999999983,
+        "all_recorded_stage_seconds": 327.58000000000175,
+        "first_compute_completion_at_utc": "2026-11-05T13:11:52.571976+00:00",
+        "sfm_reused_not_counted_as_current_compute": true
+      },
+      "profile": {
+        "archive_path": "work/a4-vs-da3-scan9-49v-20261105-v1/branches/a_mapanything/original-inference-profile.json",
+        "sha256": "15e2f619a5c26f749232aa2a12f500bc4dacdf1803f1b55b65762498703ca091"
+      },
+      "calls": [
+        {
+          "index": 0,
+          "input_views": 4,
+          "elapsed_seconds": 13.003459999999905,
+          "gpu_peak_allocated_bytes": 7959293440,
+          "gpu_peak_reserved_bytes": 8824815616
+        },
+        {
+          "index": 1,
+          "input_views": 4,
+          "elapsed_seconds": 12.358321899999282,
+          "gpu_peak_allocated_bytes": 7988441600,
+          "gpu_peak_reserved_bytes": 8843689984
+        },
+        {
+          "index": 2,
+          "input_views": 4,
+          "elapsed_seconds": 12.960117499998887,
+          "gpu_peak_allocated_bytes": 7981995008,
+          "gpu_peak_reserved_bytes": 8898215936
+        },
+        {
+          "index": 3,
+          "input_views": 4,
+          "elapsed_seconds": 12.339898999998695,
+          "gpu_peak_allocated_bytes": 7990494720,
+          "gpu_peak_reserved_bytes": 8826912768
+        },
+        {
+          "index": 4,
+          "input_views": 4,
+          "elapsed_seconds": 11.886590299996897,
+          "gpu_peak_allocated_bytes": 7989329920,
+          "gpu_peak_reserved_bytes": 8820621312
+        },
+        {
+          "index": 5,
+          "input_views": 4,
+          "elapsed_seconds": 12.412606699996104,
+          "gpu_peak_allocated_bytes": 7992223232,
+          "gpu_peak_reserved_bytes": 8845787136
+        },
+        {
+          "index": 6,
+          "input_views": 4,
+          "elapsed_seconds": 12.753472099997452,
+          "gpu_peak_allocated_bytes": 7989197312,
+          "gpu_peak_reserved_bytes": 8862564352
+        },
+        {
+          "index": 7,
+          "input_views": 4,
+          "elapsed_seconds": 13.58895499999926,
+          "gpu_peak_allocated_bytes": 7981581312,
+          "gpu_peak_reserved_bytes": 8906604544
+        },
+        {
+          "index": 8,
+          "input_views": 4,
+          "elapsed_seconds": 12.716927200002829,
+          "gpu_peak_allocated_bytes": 7990497792,
+          "gpu_peak_reserved_bytes": 8826912768
+        },
+        {
+          "index": 9,
+          "input_views": 4,
+          "elapsed_seconds": 12.448345299999346,
+          "gpu_peak_allocated_bytes": 7989329920,
+          "gpu_peak_reserved_bytes": 8820621312
+        },
+        {
+          "index": 10,
+          "input_views": 4,
+          "elapsed_seconds": 12.621260100000654,
+          "gpu_peak_allocated_bytes": 7992223232,
+          "gpu_peak_reserved_bytes": 8845787136
+        },
+        {
+          "index": 11,
+          "input_views": 4,
+          "elapsed_seconds": 12.917450900000404,
+          "gpu_peak_allocated_bytes": 7989197312,
+          "gpu_peak_reserved_bytes": 8862564352
+        },
+        {
+          "index": 12,
+          "input_views": 4,
+          "elapsed_seconds": 12.683975799998734,
+          "gpu_peak_allocated_bytes": 7991987712,
+          "gpu_peak_reserved_bytes": 8845787136
+        }
+      ],
+      "stages": [
+        {
+          "name": "00-copy-shared-source",
+          "elapsed_seconds": 5.235000000000582,
+          "exit_code": 0,
+          "receipt_sha256": "7160e0a41c9b068002ad347dc8c6dbb6cc7ea6c819a20cad46f27f4e46c6713c"
+        },
+        {
+          "name": "20-a-mapanything",
+          "elapsed_seconds": 190.82800000000134,
+          "exit_code": 0,
+          "receipt_sha256": "97db3979eeab170dafb7d4e96087d318013dc06c86c58b5ee591b88de9f6c3fc"
+        },
+        {
+          "name": "21-a-scale-calibration",
+          "elapsed_seconds": 4.4539999999979045,
+          "exit_code": 0,
+          "receipt_sha256": "37c28d83fd993c040e217da8f70364bc8259eaf4d7d174b9c9536f87a64836a1"
+        },
+        {
+          "name": "22-a-crossview-v4",
+          "elapsed_seconds": 26.046000000002095,
+          "exit_code": 0,
+          "receipt_sha256": "d4250619438ae8eb858e5774c461b221a34d05ed10621d125aec88fdeb52256f"
+        },
+        {
+          "name": "23-a-export-dmap",
+          "elapsed_seconds": 2.8289999999979045,
+          "exit_code": 0,
+          "receipt_sha256": "fa56c15e3c63cb3ed9f46c3e692529d6d6ea93cdefeebde6675e0af60ec8cdfb"
+        },
+        {
+          "name": "23a-a-validate-dmap",
+          "elapsed_seconds": 1.375,
+          "exit_code": 0,
+          "receipt_sha256": "475ada82a6dfe07a52bcb488a54d9c99f4000b04cff89e148018649fa30ed5c0"
+        },
+        {
+          "name": "23b-a-stage-openmvs",
+          "elapsed_seconds": 1.4530000000013388,
+          "exit_code": 0,
+          "receipt_sha256": "f58b02fae4d33db1ae30c2473ce69eb62f3d941d7d5975d6c5be8f2e24365f62"
+        },
+        {
+          "name": "24-a-fuse",
+          "elapsed_seconds": 11.328000000001339,
+          "exit_code": 0,
+          "receipt_sha256": "8803172dc79ac9065c3a394f07096b104971d8d55d8f189f22afe58b5c7ddc02"
+        },
+        {
+          "name": "24a-a-verify-handoff",
+          "elapsed_seconds": 0.4539999999979045,
+          "exit_code": 0,
+          "receipt_sha256": "fb5a8829e33302d87838f8a224738d7cc1e8e35b63050269a7e9871b57c108ac"
+        },
+        {
+          "name": "25-a-reconstruct",
+          "elapsed_seconds": 22.125,
+          "exit_code": 0,
+          "receipt_sha256": "69216d4a40cfd8995abd68d884178f1664d8116663afb392a0c652fcb8c2bd72"
+        },
+        {
+          "name": "26-a-normalize",
+          "elapsed_seconds": 6.109000000004016,
+          "exit_code": 0,
+          "receipt_sha256": "fef01a3f267b28c8cb12e9dcdb44d0364aa80e02e26d53350cf0b90cd64f0978"
+        },
+        {
+          "name": "26-a-texture",
+          "elapsed_seconds": 49.60899999999674,
+          "exit_code": 0,
+          "receipt_sha256": "519469704a2976658921cd02b7df21584c8fb9ecc3f79b64c1f75f8372dd6034"
+        },
+        {
+          "name": "90-validate",
+          "elapsed_seconds": 5.735000000000582,
+          "exit_code": 0,
+          "receipt_sha256": "1619e17afa0d7cdb2bf6588a1e5b6f26df4c0f9d4f94930f64ca7e673223e5c8"
+        }
+      ],
+      "observations": [
+        {
+          "archive_path": "logs/a4-comparison-observer/a4-vs-da3-scan9-49v-20261105-v1/20261105T130618Z/observation.json",
+          "sha256": "8a8c56e599e6b245174081592d3e5bf8310a0dd3359c722be7c0dbaa7374749d",
+          "started_at_utc": "20261105T130618Z",
+          "elapsed_seconds": 337.0,
+          "exit_code": 0,
+          "guard_stop_reason": null,
+          "minimum_available_ram_guard_bytes": 8589934592,
+          "minimum_available_ram_bytes": 14070349824,
+          "peak_process_tree_sum_rss_bytes": 6040965120,
+          "gpu_before": {
+            "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+            "total_mib": 8188.0,
+            "used_mib": 531.0,
+            "utilization_percent": 37.0
+          },
+          "peak_device_wide_gpu_used_mib": 7869.0,
+          "samples": 163,
+          "containment": {
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0,
+            "job_object_kill_on_close": true
+          },
+          "reported_oom_in_log": false
+        }
+      ]
+    }
+  }
+}
