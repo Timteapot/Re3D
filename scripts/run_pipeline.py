@@ -175,8 +175,10 @@ class Pipeline:
         if any(Path(str(value)).name == "normalize_openmvs_output.py" for value in command[1:3]):
             self.normalization_step(name, command, marker)
             return
-        printable = subprocess.list2cmdline([str(value) for value in command])
-        if marker is not None and marker.exists():
+        # Failed validations also produce a report. Recompute it every time:
+        # validate_outputs.py accepts an identical report and never replaces one.
+        is_validation = any(Path(str(value)).name == "validate_outputs.py" for value in command[1:3])
+        if not is_validation and marker is not None and marker.exists():
             print(f"[skip] {name}: {marker}", flush=True)
             return
         self._run_step(name, command, marker)
@@ -188,7 +190,8 @@ class Pipeline:
             return
         self.logs.mkdir(parents=True, exist_ok=True)
         log_path = self.logs / f"{name}.log"
-        with log_path.open("w", encoding="utf-8") as log:
+        mode = "a" if name in {"90-validate", "90-da3-validate"} else "w"
+        with log_path.open(mode, encoding="utf-8") as log:
             log.write(printable + "\n\n")
             process = subprocess.Popen(
                 [str(value) for value in command],
@@ -202,9 +205,10 @@ class Pipeline:
                 bufsize=1,
             )
             assert process.stdout is not None
-            for line in process.stdout:
-                print(line, end="", flush=True)
-                log.write(line)
+            with process.stdout as stdout:
+                for line in stdout:
+                    print(line, end="", flush=True)
+                    log.write(line)
             return_code = process.wait()
         if return_code != 0:
             raise RuntimeError(f"Stage {name} failed with exit code {return_code}; see {log_path}")

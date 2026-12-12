@@ -8,15 +8,22 @@
 - [Python 环境重建说明](environments/README.md)
 - [DA3-Large-1.1 独立离线实验入口](docs/build/da3-offline.md)
 
+## 后续功能规划
+
+2026-10-29 登记了运行中追加图片续建、无真值质量评估、A-v4/B-v2/C 三分支评估与选优。三项仍待实施和验收。手动选择运行路线不提供自动选优。详细范围、依赖与验收条件见兄弟仓库的[平台项目计划阶段 F](../Re3D-platform/PROJECT_PLAN.md)。
+
+无真值评估先于三分支选优，追加图片的最终质量验收复用该评估机制。当前续跑仍按固定输入的阶段断点恢复。更换输入、分支组合或导出策略时，请新建 Scene。已有验证报告会重新核对，内容不符时保留原报告并报错。
+
 ## 当前技术管线
 
-Re3D 是一套面向多视图照片的三分支 3D 重建管线。三个分支共享 COLMAP 相机估计和 OpenMVS 网格/纹理后端，用于比较学习型深度与传统 PatchMatch 深度在同一相机、融合和纹理条件下的结果。
+从 `re3d-pipeline-v1.2.0` 起，仓库同时提供 A/B/C 常规管线和 DA3 离线入口。常规入口 `run.ps1` 仍接收 a、b、c，单独运行 DA3 使用 `run-da3-offline.ps1`。平台由 Worker 组合所选路线，共享 COLMAP 相机估计及 OpenMVS 深度模板。DA3 的权重、运行环境与上游源码需按离线说明另行准备。
 
 | 分支 | 深度来源 | 深度处理 | 几何与纹理后端 |
 |---|---|---|---|
 | **A-v4** | MapAnything 批量推理 | COLMAP 稀疏点逐图尺度校正；跨视角 v4 一致性过滤 | OpenMVS 深度融合、网格重建和纹理化 |
 | **B-v2** | MVSAnywhere hero，7 个源视角，384×384 | COLMAP 稀疏点逐图尺度校正；跨视角 v2 一致性过滤 | OpenMVS 深度融合、网格重建和纹理化 |
 | **C** | COLMAP 相机 + OpenMVS PatchMatch | alpha 前景掩码约束的 OpenMVS 原生稠密化 | OpenMVS 网格重建和纹理化 |
+| **DA3-Large-1.1** | 由相机位姿引导的 Depth Anything 3 | 批量预测、稀疏尺度校正和跨视角过滤 | OpenMVS 深度融合、网格重建和纹理化 |
 
 共享前端与完整执行流：
 
